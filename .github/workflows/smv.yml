@@ -15,6 +15,7 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install requests beautifulsoup4 lxml && sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-spa antiword
       - run: python smv/fase3e.py
+      - run: python smv/fase3d.py
       - name: Guardar resultados en la rama
         run: |
           git config user.name "smv-bot"
