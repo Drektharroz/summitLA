@@ -1,0 +1,54 @@
+{
+ "consultado": "2026-11-29 15:52 UTC",
+ "url": "https://www.smv.gob.pe/SIMV/Frm_hechosdeImportanciaAll?data=38C2EC33FA106691BB5B5039DACFDF50795D8EC3AF",
+ "terminos": [
+  "C\u00e1lidda",
+  "Calidda",
+  "Gas Natural de Lima",
+  "Trasvase",
+  "Primax",
+  "Palmas del Espino",
+  "Conelsur",
+  "Centenario Renta",
+  "Agroindustrial Beta",
+  "Azucarera",
+  "Desarrolladora del Pac",
+  "Eurocapital",
+  "Finanty",
+  "ISA Per\u00fa",
+  "Protisa",
+  "Softys",
+  "San Mart\u00edn Contratistas",
+  "San Martin Contratistas",
+  "Lari Contratistas",
+  "Acu\u00edcola",
+  "Pac\u00edfico EPS",
+  "Entidad Prestadora"
+ ],
+ "periodos": [
+  [
+   "01/01/2020",
+   "31/12/2020"
+  ],
+  [
+   "01/01/2021",
+   "31/12/2021"
+  ],
+  [
+   "01/01/2022",
+   "31/12/2022"
+  ],
+  [
+   "01/01/2023",
+   "31/12/2023"
+  ],
+  [
+   "01/01/2024",
+   "31/12/2024"
+  ],
+  [
+   "01/01/2025",
+   "31/12/2025"
+  ]
+ ]
+}
