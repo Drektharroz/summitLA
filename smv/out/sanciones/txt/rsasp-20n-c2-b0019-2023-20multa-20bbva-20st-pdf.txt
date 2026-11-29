@@ -1,0 +1,2680 @@
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Resolución de Superintendencia Adjunta SMV
+Nº 019-2023-SMV/10
+Lima, 02 de mayo de 2023
+Sumilla:
+
+Se sanciona a BBVA Sociedad Titulizadora S.A.
+con una multa de 8.2365 UIT, equivalente a
+S/ 34,715.70 (Treinta y cuatro mil setecientos
+quince y 70/100 Soles, por haber incurrido en
+trece (13) infracciones de naturaleza leve
+tipificadas en el Anexo I, numeral 3, inciso 3.1 del
+Reglamento de Sanciones, al no haber cumplido
+con presentar información eventual y periódica,
+dentro del plazo establecido por la normativa
+aplicable.
+Asimismo, se declara que no corresponde
+sancionar a BBVA Sociedad Titulizadora S.A.,
+por dos (01) infracciones de naturaleza leve,
+tipificadas en el Anexo I, numeral 3, inciso 3.1 del
+Reglamento de Sanciones, por el hecho de
+importancia referido a los acuerdos adoptados
+en la Asamblea Especial No Presencial de los
+fideicomisarios del 23 de julio de 2020 y el
+referido a la comunicación de la inscripción en
+los Registros Públicos de las modificaciones al
+Acto Constitutivo del FIBRA PRIME y Contrato
+Marco de Emisión, en consecuencia, se da por
+concluido en este extremo el procedimiento
+administrativo sancionador.
+
+Administrado
+
+:
+
+BBVA Sociedad Titulizadora S.A.
+
+Asunto
+
+:
+
+Procedimiento administrativo sancionador
+
+Expediente N°
+
+:
+
+2023007148
+El Superintendente Adjunto de Supervisión Prudencial
+VISTOS:
+
+El expediente administrativo N° 2023007148, y el Informe
+N° 435-2023-SMV/10.3, emitido por la Intendencia General de Cumplimiento Prudencial;
+así como los descargos y alegatos presentados por BBVA Sociedad Titulizadora S.A; y,
+CONSIDERANDO:
+
+Página 1 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+1.
+Conforme al Artículo 1° de la Ley N° 29782, Ley de
+Fortalecimiento de la Supervisión del Mercado de Valores, se sustituye la denominación
+de Comisión Nacional Supervisora de Empresas y Valores (CONASEV) por la de
+Superintendencia del Mercado de Valores (SMV), por lo que toda referencia a
+CONASEV en las normas legales, se entenderá hecha a la SMV;
+I. HECHOS
+2.
+Dentro de las funciones de supervisión asignadas
+a la SMV, se realizó una evaluación del cumplimiento oportuno en la presentación de
+información eventual y periódica por parte de BBVA Sociedad Titulizadora S.A (en
+adelante, BBVA ST) al Registro Público del Mercado de Valores (en adelante, RPMV);
+3.
+Como resultado de dicha evaluación y al amparo de
+lo dispuesto por el Texto Único Ordenado de la Ley del Procedimiento Administrativo
+General, Ley N° 27444, aprobado por Decreto Supremo N° 004-2019-JUS (en adelante,
+TUO DE LA LPAG), mediante Oficio N° 698-2023-SMV/10.3, notificado el 16 de febrero
+de 2023 (en adelante, OFICIO DE CARGOS), se formularon cargos contra BBVA ST por
+infracciones al Texto Único Ordenado de la Ley del Mercado de Valores, Decreto
+Legislativo N° 861 y sus modificatorias, aprobado mediante Decreto Supremo N° 0932002-EF (en adelante, LMV), vigente a la fecha de ocurridos los hechos, al Reglamento
+de Hechos de Importancia e Información Reservada, aprobado por Resolución SMV
+N°005-2014 y sus normas modificatorias (en adelante, RHI), a las Normas para las
+convocatorias y celebraciones de asambleas de fideicomisarios, asambleas de
+partícipes, comités y otros órganos colegiados de las sociedades a las que la SMV
+otorga autorización de funcionamiento, aprobada por Resolución de Superintendente Nº
+052-2020-SMV-02, (en adelante, NORMAS APROBADAS POR LA RESOLUCIÓN 52-2020), al
+Reglamento de los Procesos de Titulización de Activos aprobado por la Resolución
+CONASEV N° 001-97-EF/94.10 y sus normas modificatorias (en adelante,
+REGLAMENTO), y a las “Normas sobre preparación y presentación de Estados
+Financieros y Memoria Anual por parte de las entidades supervisadas por la
+Superintendencia del Mercado de Valores”, aprobadas por Resolución SMV Nº 0162015-SMV/01 (en adelante, NORMAS), al no haber presentado oportunamente lo
+siguiente:
+a) El hecho de importancia referido a la convocatoria a la Asamblea General de Titulares
+de los Certificados de Participación del “Primer Programa de Certificados de
+Participación FIBRA Prime” del FIBRA PRIME, con el objeto de tratar, entre otros, la
+presentación y aprobación de los estados financieros auditados del 2018. Dicho
+hecho debió comunicarse el 18 de marzo de 20191; sin embargo, fue comunicado de
+forma completa el 22 de marzo de 20192.
+b) El hecho de importancia referido a la designación de Caipo y Asociados S. Civil de
+R.L. como sociedad auditora de BBVA ST para el ejercicio 2019, aprobada en la
+Sesión de Directorio del 29 de abril de 2019. Dicho hecho de importancia debió
+comunicarse el 29 de abril de 2019; sin embargo, fue comunicado el 30 de abril de
+20193.
+c) El hecho de importancia referido a la ratificación del señor Javier Balbin Buckley como
+presidente del directorio de BBVA ST, aprobada en Sesión de Directorio del 29 de
+1
+
+Con expediente N° 2019010403, el 18 de marzo de 2019, BBVA ST omitió adjuntar los estados financieros anuales
+auditados correspondientes a la convocatoria a la Asamblea General de Titulares de los Certificados de Participación
+del “Primer Programa de Certificados de Participación FIBRA Prime”.
+2
+Expediente N° 2019011191.
+3
+Expediente N° 2019017595.
+
+Página 2 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+abril de 2019. Dicho hecho de importancia debió comunicarse el 29 de abril de 2019;
+sin embargo, fue comunicado el 30 de abril de 20194.
+d) El hecho de importancia referido a la designación o inscripción del señor Ignacio
+Fernandez Palomero Morales como nuevo miembro del directorio de BBVA ST,
+aprobada en la Sesión de Directorio del 29 de abril de 2019. Dicho hecho de
+importancia debió comunicarse como máximo el 2 de mayo de 20195; sin embargo,
+fue comunicado el 28 de noviembre de 20196
+e) El hecho de importancia referido a la comunicación de la inscripción en Registros
+Públicos de la modificación parcial de estatuto social de BBVA ST relativo al acuerdo
+de cambio de razón social de “Continental Sociedad Titulizadora S.A.” a “BBVA
+Sociedad Titulizadora S.A.”, del 16 de mayo de 2019, y la copia del testimonio de la
+Escritura Pública que contiene dicho acto. Dicha información debió presentarse como
+máximo el 6 de junio de 20197; sin embargo, fue comunicada el 26 de junio de 20198.
+f) El hecho de importancia referido al informe de clasificación de riesgo del “Primer
+Programa de Certificados de Participación FIBRA Prime” del FIBRA PRIME, emitido
+por Moody’s Local Pe Clasificadora de Riesgo S.A., antes Equilibrium Clasificadora
+de Riesgo S.A. (en adelante, MOODY’S), conocido el 10 de julio de 20199. Dicho hecho
+de importancia debió comunicarse el día de haberse tomado conocimiento; no
+obstante, fue informado el 11 de julio de 201910.
+g) Los estados financieros intermedios individuales del patrimonio fideicometido FIBRA
+PRIME correspondientes al tercer trimestre del ejercicio 2019, aprobado el 15 de
+octubre de 2019 y remitidos el 16 de octubre de 201911. No obstante, según la
+normativa aplicable, BBVA ST debió presentar dicha información el día de su
+aprobación.
+h) El hecho de importancia referido a la publicación y aclaración de una Nota
+Periodística vinculada a la operatividad del patrimonio fideicometido FIBRA PRIME.
+Dicho hecho de importancia debió comunicarse el 26 de diciembre de 2019; sin
+embargo, fue comunicado el 27 de diciembre de 201912.
+i) El hecho de importancia referido al registro de la tercera actualización, por variación
+fundamental, del Prospecto Marco correspondiente al “Primer Programa de Emisión
+de Certificados de Participación FIBRA PRIME” del patrimonio fideicometido FIBRA
+PRIME en el RPMV, aprobado mediante la Resolución de Intendencia General de
+Supervisión de Entidades Nº 031-2020-SMV/10.2 notificada a BBVA ST el 10 de
+marzo de 2020. Dicho hecho de importancia debió comunicarse el 10 de marzo de
+
+4
+
+Expediente N° 2019017596.
+De acuerdo al artículo 29, literal e), del REGLAMENTO vigente a la fecha de comisión de los hechos, la sociedad
+titulizadora debe remitir ante la SMV la comunicación de cambios en la plana directoral dentro de los dos (2) días de
+efectuada la designación correspondiente.
+6
+Expediente N° 2019047226.
+7
+Según lo establecido en el numeral 2, inciso iii, del Anexo 1 del RHI, la copia de los testimonios de las Escrituras
+Públicas correspondientes a las modificaciones estatutarias debe remitirse al RPMV dentro de los quince (15) días
+hábiles de su inscripción en los Registros Públicos.
+8
+Expediente N° 2019027241.
+9
+Con Expediente N° 2019029101 del 10 de julio de 2019, M OODY’S remitió a la SMV el referido informe de clasificación.
+Conforme al artículo 32°, numeral 32.3 del Reglamento de Empresas Clasificadoras de Riesgo, aprobado por
+Resolución SMV Nº 032-2015-SMV-01 y modificatorias (en adelante, REGLAMENTO DE CLASIFICADORAS), se considera
+que la empresa clasificadora remitió el mismo a la SMV y al emisor, y lo publicó en su página web, en la fecha de la
+sesión del Comité que lo emitió, realizada el 10 de julio de 2019.
+10
+Expediente N° 2019029240.
+11
+Expediente N° 2019041275.
+12
+Expediente N° 2019050767.
+5
+
+Página 3 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+2020; sin embargo, fue comunicado el 11 de marzo de 202013.
+j) El hecho de importancia referido al informe de clasificación de riesgo del Primer
+Programa de Certificados de Participación del patrimonio fideicometido FIBRA Prime,
+emitido por MOODY’S, conocido el 29 de mayo de 202014. Dicho hecho de importancia
+debió comunicarse el día de haberse tomado conocimiento; no obstante, fue
+informado de forma completa el 30 de mayo de 202015.
+Cabe indicar que mediante Expediente N° 2020018336 del 29 de mayo de 2020,
+BBVA ST informó haber tomado conocimiento sobre el informe de clasificación; sin
+embargo, no adjuntó la copia del documento en el expediente.
+k) El hecho de importancia referido a la convocatoria a la Asamblea Especial No
+Presencial de los fideicomisarios correspondientes a la Primera Emisión del Segundo
+Programa de Bonos de Titulización de Cuentas por Cobrar de Los Portales S.A. –
+Negocio Inmobiliario, con acuerdo de convocatoria de fecha 9 de julio de 2020. Dicho
+hecho de importancia debió comunicarse el 9 de julio de 2020; sin embargo, fue
+comunicado el 10 de julio de 202016.
+l) El hecho de importancia referido a la convocatoria a la Asamblea Especial No
+Presencial de los fideicomisarios correspondientes a la Segunda Emisión del
+Segundo Programa de Bonos de Titulización de Cuentas por Cobrar de Los Portales
+S.A. – Negocio Inmobiliario, con acuerdo de convocatoria de fecha 9 de julio de 2020.
+Dicho hecho de importancia debió comunicarse el 9 de julio de 2020; sin embargo,
+fue comunicado el 10 de julio de 202017.
+m) El hecho de importancia referido a los acuerdos adoptados en la Asamblea Especial
+No Presencial de los fideicomisarios correspondientes a la Segunda Emisión del
+Segundo Programa de Bonos de Titulización de Cuentas por Cobrar de Los Portales
+S.A. – Negocio Inmobiliario, celebrada el 23 de julio de 2020. Dicho hecho de
+importancia debió comunicarse el 23 de julio de 2020; sin embargo, fue comunicado
+el 24 de julio de 202018.
+n) El hecho de importancia referido a la comunicación de la inscripción en Registros
+Públicos de la segunda y tercera modificación al Acto Constitutivo del FIBRA PRIME
+y Contrato Marco de Emisión, del 25 de noviembre de 2020. Dicha información debió
+presentarse el 25 de noviembre de 2020; sin embargo, fue comunicada el 30 de
+noviembre de 202019.
+o) El hecho de importancia referido a la rectificación de emisión de certificados de
+participación y consecuente cambio en el capital del FIBRA PRIME, que tiene efecto
+desde el 20 de enero de 2021. Dicho hecho de importancia debió comunicarse el 20
+de enero de 2021; sin embargo, fue comunicado el 21 de enero de 202120.
+
+13
+
+Expediente N° 2020009701 y Expediente Nº 2020009691.
+Con Expediente N° 2020018314 del 29 de mayo de 2020, MOODY’S remitió a la SMV el referido informe de clasificación.
+Conforme al artículo 32°, numeral 32.3 del REGLAMENTO DE CLASIFICADORAS, se considera que la empresa clasificadora
+remitió el mismo a la SMV y al emisor, y lo publicó en su página web, en la fecha de la sesión del Comité que lo emitió,
+realizada el 29 de mayo de 2020. Si bien el informe de clasificación señala como fecha de sesión de Comité el 29 de
+mayo de 2019, se considera que el año consignado constituye un error dado que el informe se elabora en base a
+información financiera a diciembre del 2019.
+15
+Expediente N° 2020018354.
+16
+Expediente N° 2020022965.
+17
+Expediente N° 2020022971.
+18
+Expediente N° 2020025178.
+19
+Expediente N° 2020043237.
+20
+Expediente N° 2021002312.
+14
+
+Página 4 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+4.
+Los incumplimientos mencionados en el
+considerando precedente se encuentran tipificados en el Anexo I, numeral 3, inciso 3.1
+del Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01 (en
+adelante, REGLAMENTO DE SANCIONES), según el cual constituye infracción “Presentar
+fuera del plazo establecido, o hacerlo de manera incompleta, o, sin observar las
+especificaciones técnicas aprobadas por la SMV o sin comunicar la aprobación por parte
+del órgano societario correspondiente, a la SMV, a la Bolsa, a la entidad encargada del
+mecanismo centralizado de negociación o a cualquier otra entidad o sujeto del mercado
+de valores, la información financiera individual o consolidada auditada, los estados
+financieros intermedios individuales o consolidados, informe de gerencia, informe
+especial de auditoría, hechos de importancia y, memorias anuales”;
+5.
+Por escrito recibido el 1 de marzo de 2023, BBVA
+ST presentó los descargos a las observaciones efectuadas;
+6.
+Los cargos formulados, así como los descargos
+presentados por BBVA ST han sido materia de evaluación por la Intendencia General
+de Cumplimiento Prudencial en el Informe N° 435-2023-SMV/10.3, el cual ha sido
+sometido a conocimiento de esta Superintendencia Adjunta;
+7.
+En observancia del Principio del Debido
+Procedimiento contemplado tanto en el artículo IV, inciso 1, numeral 1.2 del Título
+Preliminar, así como en el artículo 248°, numeral 2, del TUO DE LA LPAG, mediante
+Oficio N° 1230-2023-SMV/10, se puso a disposición de BBVA ST el expediente
+administrativo a que se contrae la presente resolución para su revisión;
+8.
+El 10 de abril de 2023, la sociedad titulizadora
+presentó alegatos adicionales escritos;
+II. CUESTIONES A DETERMINAR
+9.
+En el presente procedimiento administrativo, a
+criterio de esta Superintendencia Adjunta, corresponde determinar lo siguiente:
+a. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 18 de marzo del 2019, referido a la convocatoria a la Asamblea
+General de Titulares de los Certificados de Participación del “Primer Programa de
+Certificados de Participación FIBRA Prime” del “Patrimonio en Fideicomiso – D. Leg.
+N° 861, Título XI – Fideicomiso de Titulización para Inversión en Renta de Bienes
+Raíces – FIBRA – PRIME” (en adelante, FIBRA PRIME), en el plazo establecido en
+el artículo 9°, numeral 9.1 del RHI;
+b. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 29 de abril del 2019, referido a la designación de Caipo y Asociados
+S. Civil de R.L. como sociedad auditora de BBVA ST para el ejercicio 2019, en el
+plazo establecido en el artículo 9°, numeral 9.1 del RHI;
+c. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 29 de abril 2019, referido a la ratificación del señor Javier Balbin
+Buckley como presidente del directorio de BBVA ST, en el plazo establecido en el
+artículo 9°, numeral 9.1 del RHI;
+d. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 29 de abril del 2019, referido a la designación o inscripción del señor
+Ignacio Fernandez Palomero Morales como nuevo miembro del directorio de BBVA
+ST, en el plazo establecido en el artículo 9°, numeral 9.1 del RHI;
+
+Página 5 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+e. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 16 de mayo del 2019, referido a la comunicación de la inscripción en
+Registros Públicos de la modificación parcial de estatuto social de BBVA ST relativo
+al acuerdo de cambio de razón social de “Continental Sociedad Titulizadora S.A.” a
+“BBVA Sociedad Titulizadora S.A.”, en el plazo establecido en el artículo 9°, numeral
+9.1 del RHI;
+f. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 10 de julio de 2019, referido al informe de clasificación de riesgo del
+“Primer Programa de Certificados de Participación FIBRA Prime” del FIBRA PRIME,
+en el plazo establecido en el artículo 9°, numeral 9.1 del RHI;
+g. Si BBVA ST incurrió o no en infracción al no haber presentado los estados financieros
+intermedios individuales del patrimonio fideicometido
+FIBRA PRIME
+correspondientes al tercer trimestre del ejercicio 2019, en el plazo establecido en el
+artículo 5° de las NORMAS
+h. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 26 de diciembre de 2019, referido a la publicación y aclaración de
+una Nota Periodística vinculada a la operatividad del patrimonio fideicometido FIBRA
+PRIME, en el plazo establecido en el artículo 9°, numeral 9.1 del RHI;
+i. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 10 de marzo de 2020, referido al registro de la tercera actualización,
+por variación fundamental, del Prospecto Marco correspondiente al “Primer Programa
+de Emisión de Certificados de Participación FIBRA PRIME” del patrimonio
+fideicometido FIBRA PRIME en el RPMV, en el plazo establecido en el artículo 9°,
+numeral 9.1 del RHI;
+j. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 29 de mayo del 2020, referido al informe de clasificación de riesgo
+del Primer Programa de Certificados de Participación del patrimonio fideicometido
+FIBRA Prime, en el plazo establecido en el artículo 9°, numeral 9.1 del RHI;
+k. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 9 de julio del 2020, referido a la convocatoria a la Asamblea Especial
+No Presencial de los fideicomisarios correspondientes a la Primera Emisión del
+Segundo Programa de Bonos de Titulización de Cuentas por Cobrar de Los Portales
+S.A. – Negocio Inmobiliario, en el plazo establecido en el artículo 9°, numeral 9.1 del
+RHI;
+l. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 9 de julio 2020, referido a la convocatoria a la Asamblea Especial No
+Presencial de los fideicomisarios correspondientes a la Segunda Emisión del
+Segundo Programa de Bonos de Titulización de Cuentas por Cobrar de Los Portales
+S.A. – Negocio Inmobiliario, en el plazo establecido en el artículo 9°, numeral 9.1 del
+RHI;
+m. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 23 de julio de 2020, referido a los acuerdos adoptados en la
+Asamblea Especial No Presencial de los fideicomisarios correspondientes a la
+Segunda Emisión del Segundo Programa de Bonos de Titulización de Cuentas por
+Cobrar de Los Portales S.A. – Negocio Inmobiliario, en el plazo establecido en el
+artículo 9°, numeral 9.1 del RHI;
+
+Página 6 de 38
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+n. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 25 de noviembre de 2020, referido a la comunicación de la inscripción
+en Registros Públicos de la segunda y tercera modificación al Acto Constitutivo del
+FIBRA PRIME y Contrato Marco de Emisión, en el plazo establecido en el artículo 9°,
+numeral 9.1 del RHI;
+o. Si BBVA ST incurrió o no en infracción al no haber presentado el hecho de
+importancia del 20 de enero de 2021, referido a la rectificación de emisión de
+certificados de participación y consecuente cambio en el capital del FIBRA PRIME,
+en el plazo establecido en el artículo 9°, numeral 9.1 del RHI;
+p. Si corresponde o no imponer sanciones a BBVA ST;
+III. ANÁLISIS
+3.1 De la Normativa Aplicable
+10.
+Al respecto, la LMV, vigente a la fecha de ocurridos
+los hechos, establece lo siguiente:
+“Artículo 28°.- Hechos de Importancia
+El registro de un determinado valor o programa de emisión acarrea para su emisor la
+obligación de informar a CONASEV y, en su caso, a la bolsa respectiva o entidad
+responsable de la conducción del mecanismo centralizado, de los hechos de
+importancia, incluyendo las negociaciones en curso, sobre sí mismo, el valor y la oferta
+que de éste se haga, así como la de divulgar tales hechos en forma veraz, suficiente
+y oportuna. La información debe ser proporcionada a dichas instituciones y divulgada
+tan pronto como el hecho ocurra o el emisor tome conocimiento del mismo, según sea
+el caso.
+La importancia de un hecho se mide por la influencia que pueda ejercer sobre un
+inversionista sensato para modificar su decisión de invertir o no en el valor”.
+11.
+
+Sobre el particular el artículo 24 del RHI, establece
+
+lo siguiente:
+“Artículo 24.- Aspectos Generales
+Es de aplicación a las sociedades administradoras lo dispuesto en el presente
+Reglamento en lo que no se oponga a lo señalado en el presente Título y a las normas
+específicas que las regulan.
+Las Sociedades Administradoras están obligadas a comunicar hechos de importancia
+respecto de sí mismas, así como de los patrimonios autónomos bajo su administración
+o dominio fiduciario, siempre que, de conformidad con los artículos 3 y 4 del presente
+Reglamento, puedan generar influencia significativa respecto de los valores de oferta
+pública emitidos por los patrimonios autónomos que administran o cuyo dominio
+fiduciario ejerzan.
+Los hechos de importancia se deben informar de acuerdo con lo dispuesto en el
+presente Reglamento y las normas específicas que las regulan. En todos los casos, el
+plazo para comunicar los hechos de importancia mencionados es el establecido en el
+artículo 9 del presente Reglamento”.
+12.
+Asimismo, con relación
+importancia, el artículo 5° del RHI dispone lo siguiente:
+
+Página 7 de 38
+
+a
+
+los
+
+hechos
+
+de
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+“Artículo 5.- Información que por su naturaleza puede calificar como hecho de
+importancia
+5.1. En el Anexo que forma parte del presente Reglamento, se incluye una lista
+enunciativa de hechos, actos, acuerdos y decisiones, que tiene como finalidad facilitar
+al Emisor la identificación, calificación y clasificación de la información que podría
+calificar como un hecho de importancia.
+5.2. Los supuestos del Anexo deberán comunicarse como hechos de importancia
+cuando tengan la capacidad de influir significativamente tal como se define en los
+artículos 3 y 4. Si algún acto, decisión, acuerdo, hecho o negociación en curso no figura
+en dicho Anexo no implica necesariamente que no califique como hecho de
+importancia, debiendo comunicarse como tal si cumple con lo señalado en los citados
+artículos.
+Lo señalado en el presente numeral, no resulta aplicable a los supuestos específicos
+contenidos en la normativa vigente aprobada por la SMV que califica determinados
+supuestos como hechos de importancia.
+5.3. En todos los casos el Emisor debe actuar de manera diligente para comunicar sus
+hechos de importancia, y en caso de duda sobre si una información califica como
+hecho de importancia, debe optar por revelarla como tal.
+Toda referencia a Anexo en el presente artículo entiéndase referida al Anexo 1”.
+13.
+Además, respecto a los hechos de importancia, el
+artículo 9°, numeral 9.1 y 9.2 del RHI, dispone lo siguiente:
+“Artículo 9°.- Oportunidad para informar los hechos de importancia
+9.1. El Emisor debe informar su hecho de importancia tan pronto como tal hecho ocurra
+o el Emisor tome conocimiento del mismo, y en ningún caso más allá del día en que
+este haya ocurrido o haya sido conocido. Esta información debe ser comunicada a la
+SMV antes que a cualquier otra persona, entidad o medio de difusión, y
+simultáneamente cuando corresponda a la Bolsa o a la entidad administradora del
+mecanismo centralizado de negociación respectivo. Ello, independientemente de que
+la información se haya generado o no en el propio Emisor.
+9.2. Se presume que un Emisor tiene conocimiento de un hecho de importancia
+referido a él cuando dicho hecho se origina en su propia organización o accionista de
+control; cuando es comunicado o informado de la ocurrencia del hecho o es un hecho
+que se ha divulgado o difundido públicamente. Adicionalmente, se considera que un
+Emisor tiene conocimiento de un hecho de importancia referido a él que se origina en
+la entidad controladora de su grupo económico, cuando existen indicios razonables de
+que sus principales funcionarios han tomado conocimiento del hecho o si
+razonablemente el Emisor pudo conocerlo.
+(…)”.
+14.
+Con relación con lo anterior, los hechos de
+importancia descritos en los literales, a), b), d), e), f), j), k), l) y m) del tercer
+considerando, son calificados como tales de acuerdo con el artículo 6 y el Anexo 1 del
+RHI, conforme a lo siguiente:
+“Anexo 1
+1. Convocatoria a juntas de accionistas, junta de acreedores o asamblea de
+obligacionistas, indicando la agenda respectiva y la documentación que se encuentre
+
+Página 8 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+a disposición de los accionistas, acreedores y obligacionistas, según sea el caso, así
+como los acuerdos que se adopten en ellas.
+En el caso de convocatoria a junta obligatoria anual u órgano equivalente, el Emisor
+debe adjuntar copia de la información financiera anual auditada y la memoria anual
+que serán sometidas a aprobación
+(…)
+2. Adopción de acuerdos que impliquen la modificación de estatutos, transformación,
+fusión, escisión y otras formas de reorganización societaria; así como la
+reestructuración, disolución, liquidación y quiebra del Emisor, en cuyos casos, además
+de los acuerdos respectivos, forma parte del hecho de importancia, la información que
+se detalla a continuación:
+(…)
+La información relacionada con los procesos de fusión, escisión o reorganización y
+modificación de estatutos de un Emisor, debe remitirse al RPMV dentro de los quince
+(15) días hábiles de su inscripción en los Registros Públicos, de conformidad con lo
+siguiente
+(…)
+iii. En el caso de todas las modificaciones estatutarias copia de los testimonios de
+las escrituras públicas correspondientes
+(…)
+4. Designación, cese y cambios en los miembros del directorio y gerencia general y/o
+sus órganos equivalentes21.
+(…)
+11. Designación y resolución de contrato con su sociedad de auditoría.
+(…)
+22. Informes de clasificación de riesgo de los valores del Emisor, así como sus
+cambios, actualizaciones o impugnaciones, adjuntando una copia del informe de
+clasificación respectivo.
+(…)”
+15.
+Adicionalmente, el artículo 26, numeral 26.3, de las
+NORMAS APROBADAS POR LA RESOLUCIÓN 52-2020 establece lo siguiente:
+“Artículo 26.- Contenido del aviso de convocatoria para asamblea de partícipes
+y asamblea de fideicomisarios no presenciales y publicidad de la misma
+(…)
+26.3 El aviso y el Documento Informativo, en todos los casos, se debe difundir como
+hecho de importancia desde el día de la convocatoria y adicionalmente en la página
+web de la Entidad.
+
+21
+
+Numeral modificado por el Artículo 4 de la Resolución SMV N° 019-2021-SMV/01, publicada el 30 octubre 2021, cuyo
+texto es el siguiente:
+“4. Designación, cese y cambios en los miembros del directorio y gerencia general y/o sus órganos equivalentes. En
+el caso de la designación de los directores, debe indicarse su calificación de independiente o no, y de ser el caso, su
+calidad de alterno o suplente, así como cualquier cambio en dichas circunstancias.”
+
+Página 9 de 38
+
+SMV
+
+PERÚ Ministerio
+
+Superintendencia del Mercado
+de Valores
+
+de Economía y Finanzas
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+(…)”.
+16.
+La comunicación descrita en el literal h) del tercer
+considerando de la presente resolución, referida a la publicación y aclaración de una
+nota periodística, califica como el hecho de importancia según lo dispuesto por el artículo
+6, numerales 6.1 y 6.5, del RHI:
+“Artículo 6°.- Deber de diligencia
+(…)
+6.5. Aclarar o desmentir, o en su caso comunicar como hecho de importancia, después
+de haber tomado conocimiento, las declaraciones publicadas en medios de
+comunicación, por representantes del propio Emisor o por terceros, que tengan o
+hayan tenido relación con el Emisor, o que debido a su condición, ejercicio de
+funciones o circunstancias particulares tienen o han tenido acceso o conocen
+información referida al Emisor. La aclaración o desmentido constituye un hecho de
+importancia. Tales declaraciones deben cumplir con lo señalado en los artículos 3 y 4.
+(…)”.
+17.
+Respecto a los hechos de importancia detallados
+en los literales c), i), n), y o) del tercer considerando, se debe tener en cuenta lo
+establecido en el numeral 5.2, primer párrafo, y en el numeral 5.3 del artículo 5 y en el
+artículo 6 del RHI antes citado;
+18.
+De otra parte, en relación a la presentación de la
+información financiera intermedia individual del FIBRA PRIME, detallada en el literal g)
+del tercer considerando, se tiene que el REGLAMENTO, dispone lo siguiente:
+“Artículo 53.- Información relativa a los fideicomisos de titulización.
+Sin perjuicio de la obligación de informar los hechos de importancia a que se refiere el
+Artículo 28 de la Ley, la inscripción de un valor respaldado en un patrimonio
+fideicometido en el Registro genera la obligación de presentar al mismo la siguiente
+información:
+a) Estados financieros intermedios y anuales, estos últimos auditados, del patrimonio
+fideicometido;
+(…).”
+“DISPOSICIONES FINALES
+(…)
+SEGUNDA.- Información Financiera
+La información financiera a que se refieren las disposiciones del presente reglamento
+deberá presentarse, en lo pertinente, en el modo y plazos establecidos por las normas
+dictadas por CONASEV para las personas sujetas a su supervisión y control y con
+sujeción a lo establecido en las Normas Contables. Asimismo, dicha información, en
+los casos que corresponda, deberá ser auditada por una sociedad de auditoría
+debidamente inscrita.
+(…)”.
+19.
+
+En adición a lo anterior, el artículo 5 de las NORMAS,
+
+dispone lo siguiente:
+
+Página 10 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+“Artículo 5.- Plazos de presentación de estados financieros intermedios
+individuales o separados y consolidados
+Las sociedades emisoras con valores inscritos en el RPMV, las personas jurídicas
+inscritas en el RPMV y las empresas administradoras de fondos colectivos deben
+presentar los estados financieros intermedios individuales o separados e intermedios
+consolidados, según corresponda, a la SMV y, de ser el caso, a las entidades
+responsables de la conducción de los mecanismos centralizados de negociación, el
+día de haber sido aprobada por el órgano correspondiente
+(…)”
+3.2. De los Cargos Formulados
+20.
+Mediante OFICIO DE CARGOS se formularon cargos
+contra BBVA ST por no comunicar, dentro del plazo establecido por la normativa, la
+información eventual y periódica señalada en el tercer considerando de la presente
+resolución;
+3.3. De los descargos presentados
+Sobre los hechos imputados en los literales a), b), e), f), g), i), j) y o) del tercer
+considerando
+21.
+En relación a los hechos imputados descritos en los
+literales a), b), e), f), g), i), j) y o) del OFICIO DE CARGOS, BBVA ST reconoce que se
+cometieron las infracciones leves al comunicarse de forma tardía los hechos de
+importancia detallados en los literales mencionados. En relación con los hechos
+reconocidos, BBVA ST realiza un análisis de los criterios de gradualidad de la sanción;
+22.
+La sociedad titulizadora indica que las infracciones
+cometidas podrían ser sancionables con amonestación o multa, aplicando lo señalado
+en los criterios de gradualidad de la sanción establecidos en la Ley de Procedimiento
+Administrativo General, en el REGLAMENTO DE SANCIONES y aquellos establecidos en los
+“Criterios Aplicables al Procedimiento Administrativo Sancionador por Incumplimiento
+de las Normas que regulen la Remisión de Información Periódica o Eventual”, aprobados
+por Resolución SMV Nº 006-2012-SMV/01 y sus modificatorias (en adelante, CRITERIOS
+DE SANCIÓN);
+23.
+Asimismo, refiere que la sanción a determinarse
+deberá regirse bajo el principio de razonabilidad establecido en el artículo 248, numeral
+3 del TUO DE LA LPAG, principio que precisa que las sanciones a ser aplicadas deben
+ser proporcionales al incumplimiento calificado como infracción, observando los criterios
+para su graduación señalados el mencionado artículo;
+24.
+En tal sentido, señala que en estas infracciones no
+se ha generado un beneficio económico ni de ninguna otra índole, no han causado
+efectos negativos o daños al interés público ni a los partícipes del mercado, ni perjuicio
+económico a algún partícipe concreto, ni al mercado en general, no se observa
+intencionalidad, y que en ningún momento ha tenido una conducta dolosa o
+premeditada, ya que el retraso de los plazos descritos en estos literales fue producto de
+una omisión involuntaria. Asimismo, en cuanto a las circunstancias señala que las
+infracciones se dieron por un error humano involuntario; sin embargo, afirma que
+cumplió con subsanar voluntariamente la omisión apenas la detectó, mucho tiempo
+antes de recibir la notificación del OFICIO DE CARGOS y ha implementado medidas para
+mitigar el riesgo de que una situación similar vuelva a ocurrir;
+
+Página 11 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+25.
+Sobre la probabilidad de detección de la infracción,
+BBVA ST resalta que detectó el error y una vez detectado, procedió a subsanarlo
+inmediatamente remitiendo o completando la remisión a la SMV de los hechos de
+importancia a que hacen referencia los literales a), b), e), f), g), i), j) y o) del OFICIO DE
+CARGOS sin que haya sido requerido previamente;
+26.
+Adicionalmente a los criterios detallados
+precedentemente, BBVA ST señala que se aplique los CRITERIOS DE SANCIÓN a efectos
+de determinar la sanción a imponer, ya que en éstos se detalla cuáles son los montos
+aplicables a cada tipo de sanción en el marco de un procedimiento administrativo
+sancionador por incumplimiento de normas que regulan la remisión de información
+eventual o periódica, como son los hechos de importancia y la información financiera;
+27.
+En ese sentido, solicita que a la multa determinada
+en aplicación del artículo 4, numeral 4.2 de los referidos CRITERIOS DE SANCIÓN se
+apliquen los criterios de gradualidad considerando los argumentos expuestos;
+Respecto de los hechos imputados en los literales c) y d) del tercer considerando
+28.
+BBVA ST señala que, en el caso de los hechos
+imputados en los literales c) y d) del tercer considerando referidos a supuestas
+comunicaciones tardías respecto al nombramiento del directorio de BBVA ST para el
+ejercicio 2019, es importante resaltar que mediante hecho de importancia de fecha 29
+de marzo de 2019, informó los acuerdos de la Junta General de Accionistas, entre los
+cuales se informó la decisión de “Ratificar al Directorio, por un año más”. En otras
+palabras, la decisión de ratificar al Directorio que venía ejerciendo funciones en BBVA
+ST durante todo el 2018, para que, ese mismo Directorio continúe durante el año 2019,
+se tomó en la Junta General de Accionistas celebrada el 29 de marzo de 2019. Afirma
+que, en esa misma fecha, se remitió vía hecho de importancia la carta informando al
+mercado que se había ratificado al directorio en funciones para que continúe por un año
+más, a través del expediente 2019012933:
+
+29.
+En consecuencia, BBVA ST manifiesta que la
+ratificación del señor Javier Balbín como parte del Directorio a que hace referencia el
+hecho imputado en el literal c) del tercer considerando de la presente resolución fue
+informado oportunamente el 29 de marzo de 2019 ya que se comunicó al mercado que
+
+Página 12 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+la Junta General de Accionistas ratificó al directorio por un año más; es decir, se informó
+como hecho de importancia que tanto el señor Balbín como los demás miembros del
+directorio que ejercieron funciones durante el 2018 fueron ratificados por un año más;
+30.
+Con relación al hecho imputado en el literal d) del
+tercer considerando, BBVA ST señala que en el 2019 todos los miembros que ejercieron
+funciones de directores durante el 2018 fueron ratificados. Manifiesta que, en el 2018,
+la Junta General de Accionistas de BBVA ST nombró como miembros de su directorio
+a los señores Javier Balbín, Ignacio Fernández Palomero, Enriqueta González, Carlos
+Migone y Frank Babarczy, tal como se puede apreciar en la imagen del acuerdo tomado
+por la Junta que se muestra a continuación:
+
+31.
+La sociedad titulizadora indica que, en el 2019, la
+Junta General de Accionistas de BBVA ST decidió ratificar al directorio y uno de sus
+integrantes era el señor Ignacio Fernández Palomero. Por tanto, el señor Fernández
+Palomero fue ratificado en su cargo de director de BBVA ST, no pudiendo atribuirle la
+calidad de “nuevo miembro del directorio” como dice el OFICIO DE CARGOS. BBVA indica
+que, al estar el señor Fernández Palomero dentro de la ratificación del directorio, esta
+información fue oportunamente informada el 29 de marzo de 2019, fecha en que la Junta
+General de Accionistas tomó la decisión;
+32.
+Por los motivos expuestos, BBVA ST alega que los
+hechos imputados en los literales c) y d) del OFICIO DE CARGOS no constituyen una
+infracción, precisando que la información fue oportunamente informada mediante hecho
+de importancia el 29 de marzo de 2019;
+Respecto del hecho imputado en el literal h) del OFICIO DE CARGOS
+33.
+En relación al literal h) del tercer considerando,
+referido a la nota periodística publicada en el diario Gestión, BBVA ST señala que dicha
+nota se escribe a partir de una entrevista al señor Ignacio Mariátegui, quien es el Gerente
+General de Administradora Prime S.A., empresa gestora del patrimonio Fibra Prime y
+persona jurídica distinta a BBVA ST;
+34.
+BBVA ST declara que no tiene conocimiento, ni es
+informada de las entrevistas que otorgan los funcionarios de Administradora Prime S.A.
+a la prensa. Sobre la entrevista otorgada por Ignacio Mariátegui al diario Gestión, BBVA
+
+Página 13 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+ST indica que, al ser el señor Mariátegui una persona ajena a su entidad, no tenía
+conocimiento de que iba a realizar esas declaraciones. BBVA ST afirma que tomó
+conocimiento a raíz de una llamada de la Bolsa de Valores de Lima realizada el 27 de
+diciembre de 2019. Una vez informada de que existía la nota de prensa, BBVA ST refiere
+que la analizó y procedió a hacer las aclaraciones correspondientes, las cuales fueron
+remitidas el mismo día que tomó conocimiento de la publicación, en cumplimiento de lo
+estipulado en el artículo 6.4 del RHI;
+35.
+BBVA ST refiere que no es posible asumir que tiene
+pleno conocimiento de todo lo que hacen los funcionarios de otra persona jurídica,
+tampoco es correcto asumir que Administradora Prime S.A. y BBVA ST funcionan como
+una sola empresa. La sociedad titulizadora precisa que Administradora Prime S.A. es la
+gestora de uno de los muchos patrimonios administrados por BBVA ST y no es posible
+que BBVA ST supervise y esté al tanto – y tome conocimiento en el día - de cada acto
+que realicen los funcionarios de las empresas que prestan servicios a los patrimonios
+que administramos (gestores, servidores, etc.);
+36.
+Por tanto, BBVA ST indica que cumplió con
+comunicar oportunamente las aclaraciones a la nota de prensa brindada por una
+persona ajena a su entidad en el día que tomó conocimiento de la información, esto es
+el 27 de diciembre de 2019, en cumplimiento del artículo 6.4 del RHI;
+Respecto de los hechos imputados en los literales k) y l) del OFICIO DE CARGOS
+37.
+Con relación a los hechos imputados en los literales
+k) y l), BBVA ST menciona que con fecha 20 de agosto de 2015, Los Portales S.A. (en
+su calidad de originador) y BBVA ST suscribieron el Contrato Marco para la Constitución
+de Fideicomisos de Titulización del Segundo Programa de Bonos de Titulización de
+Cuentas por Cobrar de Los Portales S.A. – Negocio Inmobiliario;
+38.
+La sociedad titulizadora precisa que en el artículo
+36, numeral 3, del referido Contrato Marco, aplicable tanto a la primera emisión como a
+la segunda emisión, se regula la “CONVOCATORIA DE LA ASAMBLEA GENERAL Y
+DE LA ASAMBLEA ESPECIAL” y se especifica el plazo para convocar a asamblea, tanto
+para asamblea general como para asamblea especial, como se puede apreciar en la
+siguiente imagen que proviene del Contrato Marco:
+
+39.
+BBVA ST, indica que el literal 1 del Anexo 1 del
+Reglamento de Hechos de Importancia establece que se debe informar como Hecho de
+Importancia: “1. Convocatoria a juntas de accionistas, junta de acreedores o asamblea
+de obligacionistas, indicando la agenda respectiva y la documentación que se
+encuentre a disposición de los accionistas, acreedores y obligacionistas, según sea el
+caso, así como los acuerdos que se adopten en ellas”. (Énfasis propio de BBVA ST);
+40.
+La sociedad titulizadora indica que, en
+consecuencia, el día 9 de julio de 2020, el Originador del patrimonio (Los Portales S.A.)
+solicita a BBVA ST convocar a Asamblea Especial de la Primera y Segunda Emisión del
+Segundo Programa de Bonos de Titulización de Cuentas por Cobrar de Los Portales
+
+Página 14 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+S.A. – Negocio Inmobiliario. Refiere que esta solicitud fue informada en calidad de hecho
+de importancia por BBVA ST el mismo día de recibida. A continuación, las imágenes del
+hecho de importancia remitido por BBVA ST;
+
+41.
+La sociedad titulizadora señala que, al día hábil
+siguiente, el 10 de julio de 2020, dentro del plazo de 15 días calendario establecido en
+el artículo 36 del Contrato Marco, BBVA ST cumplió con convocar a las referidas
+Asambleas Especiales, lo que se hizo a través de la publicación de hechos de
+importancia ese mismo día (expedientes 2020022965 y 2020022971);
+42.
+Por lo tanto, BBVA ST sostiene que cumplió con
+realizar las convocatorias solicitadas, dentro del plazo establecido en el Contrato Marco,
+y comunicó dichos actos como hecho de importancia de forma oportuna, cumpliendo de
+esta forma lo establecido por el numeral 1, del Anexo 1 del RHI;
+Respecto del hecho imputado en el literal m) del OFICIO DE CARGOS
+43.
+BBVA ST señala que el literal m) del tercer
+considerando de la presente resolución indica que no se comunicó oportunamente los
+acuerdos adoptados en la Asamblea Especial No Presencial de fideicomisarios
+correspondiente a la Segunda Emisión del Segundo Programa de Bonos de Titulización
+de Cuentas por Cobrar de Los Portales S.A. – Negocio Inmobiliario;
+44.
+La sociedad titulizadora manifiesta que en esa
+fecha nos encontrábamos en plena epidemia originada por el COVID, en ese sentido
+todo su personal se encontraba trabajando en forma remota. La SMV, a efectos de
+viabilizar la celebración de asambleas de fideicomisarios no presenciales, emitió las
+“Normas para las convocatoria y celebraciones de juntas generales de accionistas y
+asambleas de obligacionistas no presenciales a que se refiere el artículo 5 del Decreto
+de Urgencia Nº056- 2020”, aprobado por Resolución Nº 050-2020-SMV/02, que
+establecían los requisitos mínimos que debían cumplir las entidades autorizadas por
+
+Página 15 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+SMV a efectos de celebrar asambleas de obligacionistas (entre las que se encuentran,
+según BBVA ST las de fideicomisarios). Una de esas exigencias era informar al mercado
+los resultados de la asamblea. Excepcionalmente, el artículo 14 de las Normas permitía
+comunicar como hecho de importancia los acuerdos adoptados hasta el día hábil
+siguiente y antes del inicio de la sesión de negociación del mecanismo centralizado de
+negociación en el que se encuentren listados los valores 22;
+45.
+BBVA ST declara que como dicha norma fue
+publicada el 4 de junio de 2020, las asambleas en mención se realizaron al poco tiempo
+de emitida, poco más de un mes después, y las asambleas del Patrimonio Portales
+fueron las primeras que realizó BBVA ST bajo la modalidad de no presencial;
+46.
+Asimismo, indica que la Asamblea Especial No
+Presencial de los fideicomisarios de la Segunda Emisión del Segundo Programa de
+Bonos de Titulización de Cuentas por Cobrar de Los Portales S.A. terminó a las 10:53
+a.m. A partir de esa hora, su personal solicitó la descarga de la grabación de la sesión,
+hecho que, por lo pesado del archivo, tomó varias horas. Una vez recibida la grabación
+de la asamblea revisó toda la grabación de la Asamblea a fin de llevar cada punto al
+Acta. BBVA ST señala que esta tarea implica ver, retroceder y volver a ver muchas
+veces el video a efectos de transcribir tanto el debate como los acuerdos tomados, que
+en esta asamblea en particular, fueron varios. Luego de ello, refiere que se procedió con
+el envío del video (con las dificultades que ello implica) a las personas correspondientes
+para que realicen la verificación y constatación pertinente (nuevamente ver y volver a
+ver cada parte del video). Agrega que, una vez verificado y con los vistos buenos
+correspondientes, el acta debe ser impresa en papel legalizado para ser incluido en el
+libro de actas, lo cual implica otras dificultades logísticas. Todo esto se realizó con la
+finalidad de cumplir con lo establecido en las Normas;
+47.
+En resumen, la sociedad titulizadora manifiesta que
+la presentación del hecho de importancia de la Asamblea, en plena pandemia, implicó
+una gran logística que trató de realizar en el menor plazo posible, por lo que la
+información fue remitida a las 12:38 a.m;
+48.
+En consecuencia, BBVA ST afirma que cumplió con
+remitir la información dentro del plazo establecido en las Normas, ya que, si bien no
+pudo enviarse en el día, se envió 38 minutos después; es decir, al día siguiente, a las
+12:38 a.m., mucho antes del inicio de la rueda de bolsa, en estricto cumplimiento de lo
+previsto en el artículo 14 de las Normas. Por tanto, considera que no hay incumplimiento
+a la obligación de remitir el hecho de importancia oportunamente;
+Respecto del hecho imputado en el literal n) del OFICIO DE CARGOS
+49.
+Sobre el literal n), referente a la comunicación de
+inscripción en Registros Públicos de la segunda y tercera modificación al Acto
+Constitutivo del FIBRA PRIME y Contrato Marco de Emisión, del 25 de noviembre de
+2020, BBVA ST señala que esta información se asemeja a lo estipulado en el párrafo y
+numeral 2, inciso iii, del Anexo 1 del RHI: “La información relacionada con los procesos
+22
+
+“Artículo 14.- Obligación de informar como hecho de importancia los acuerdos adoptados
+Las Sociedades Emisoras, deberán comunicar como hecho de importancia aquellos acuerdos que hubiesen
+adoptado en las juntas generales de accionistas realizadas al amparo de las Normas. Esta obligación no es exigible
+a las Sociedades Emisoras del Mercado de Inversionistas Institucionales - MII, siempre que no tengan otro valor
+inscrito en el Régimen General.
+Por excepción, las Sociedades Emisoras podrán comunicar como hecho de importancia los referidos acuerdos
+adoptados hasta el día hábil siguiente y antes del inicio de la sesión de negociación del mecanismo centralizado de
+negociación en el que se encuentren listados sus valores”.
+
+Página 16 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+de fusión, escisión o reorganización y modificación de estatutos de un Emisor, debe
+remitirse al RPMV dentro de los quince (15) días hábiles de su inscripción en los
+Registros Públicos, de conformidad con lo siguiente: (…) iii. En el caso de todas las
+modificaciones estatutarias copia de los testimonios de las escrituras públicas
+correspondientes”;
+50.
+La sociedad titulizadora indica que en el caso de la
+modificación de estatutos de emisores el RHI concede un plazo para informar de 15 días
+hábiles. Añade que la modificación al acto constitutivo de un patrimonio fideicometido
+es comparable con la modificación de estatutos de un emisor, ya que en el acto
+constitutivo se establecen las reglas de funcionamiento del patrimonio. Por tanto,
+BBVAT alega que no debe darse un trato diferenciado; es decir, si es un estatuto se le
+concede 15 días hábiles para informar el hecho de importancia, pero si es un acto
+constitutivo o contrato marco tiene que ser informado en el día que se inscribió. Arguye
+que este tratamiento diferenciado carece de un sustento razonable, más aun
+considerando que la sociedad titulizadora es considerada por la regulación como el
+emisor en los fideicomisos de titulización;
+51.
+BBVA ST agrega que es importante contar con un
+plazo razonable para informar la inscripción en registros públicos de modificaciones al
+acto constitutivo ya que, no siempre es posible tomar conocimiento de las inscripciones
+en registros públicos en el día de ocurrido, debido a que no hay una interconexión entre
+Registros Públicos y los administrados. Comenta que al no estar interconectados con
+Registros Públicos sus notificaciones no llegan automáticamente a una bandeja y
+muchas veces las notarías tampoco toman conocimiento a tiempo como para
+informarlos oportunamente, refiere que esa dificultad es el motivo por el cual el RHI
+otorga un plazo razonable para informar la inscripción, ese plazo es de 15 días hábiles;
+52.
+BBVA ST concluye que el RHI ha establecido un
+plazo de 15 días hábiles para informar inscripciones en Registros Públicos, plazo que
+es aplicable a los actos constitutivos de patrimonios fideicometidos por ser asimilable a
+un estatuto de persona jurídica. En ese sentido, la sociedad indica la información
+detallada en el literal n) del OFICIO DE CARGOS fue informada oportunamente al mercado
+en aplicación del RHI;
+3.4 Evaluación de los descargos
+53.
+Se debe iniciar el presente análisis manifestando
+que BBVA ST ha reconocido su responsabilidad en las infracciones imputadas descritas
+en los literales a), b), e), f), g), i), j) y o) del OFICIO DE CARGOS, indicando que la
+información se presentó de forma tardía debido a un error involuntario. Al respecto, debe
+indicarse que dicho reconocimiento será considerado al momento de realizar la
+evaluación de la sanción a imponerse;
+54.
+Respecto a las infracciones reconocidas, BBVA ST
+indica que, una vez detectado su error, procedió a subsanar las omisiones remitiendo
+los hechos de importancia a la SMV sin que ello sea requerido, sosteniendo,
+posteriormente, que cumplió con subsanar voluntariamente sus omisiones antes de la
+notificación del OFICIO DE CARGOS. Al respecto, cabe señalar que es materialmente
+imposible revertir las infracciones materia de cargos, ya que los elementos constitutivos
+de dichas infracciones aluden a la entrega de información y/o documentación en un
+plazo determinado, en este tipo específico de infracción no podría subsanarse la falta
+de presentación oportuna con una presentación extemporánea, debido a que su
+presentación extemporánea afecta de forma inmediata a la transparencia del mercado,
+que es el bien jurídico tutelado;
+
+Página 17 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+55.
+De otro lado, cabe indicar que la evaluación de lo
+mencionado por BBVA ST en relación al principio de razonabilidad y a los CRITERIOS DE
+SANCIÓN, así como la aplicación de atenuantes, será considerando al momento de
+realizar la evaluación de la sanción a imponerse;
+Del hecho imputado en el literal c) del OFICIO DE CARGOS
+56. BBVA ST señala que el hecho imputado en el literal
+c) del OFICIO DE CARGOS hace referencia a la ratificación del señor Javier Balbín como
+parte del directorio y afirma que dicho hecho fue informado oportunamente como hecho
+de importancia el 29 de marzo de 2019, mediante el expediente N° 2019012933, en la
+medida que se comunicó al mercado que la Junta General de Accionistas ratificó al
+directorio por un año más;
+57. Al respecto, se debe precisar que el hecho de
+importancia contenido en el literal c) del OFICIO DE CARGOS está referido a la ratificación
+del señor Javier Balbin Buckley como presidente del directorio de BBVA ST y no
+únicamente a la ratificación de dicha persona como miembro del directorio de la
+sociedad titulizadora como señala BBVA ST. En otras palabras, el hecho de importancia
+observado está referido a la ratificación del señor Javier Balbín Buckley en el cargo
+especial que dicha persona desempeña en el directorio y no a su ratificación como
+miembro del mismo;
+58. En ese sentido, se debe advertir que no resulta
+relevante, para la evaluación de los hechos imputados, que del hecho de importancia
+comunicado el 29 de marzo de 2019 puede entenderse que se decidió la ratificación del
+directorio que venía ejerciendo funciones durante el año 2018, como alega BBVA ST,
+puesto que tal información es diferente a la información comunicada como hecho de
+importancia mediante el expediente N° 2019017596, materia de cargos;
+59. Además, es importante indicar que la ratificación
+del señor Javier Balbin Buckley como presidente del directorio de BBVA ST, conforme
+al hecho de importancia comunicado el 30 de abril de 2019, fue aprobada con el acuerdo
+adoptado en la Sesión de Directorio del 29 de abril del 2019; mientras que, la decisión
+de ratificar al directorio de BBVA ST del año 2018, por un año más, fue adoptada dentro
+de los acuerdos de la Junta Universal de accionistas de BBVA ST del 29 de marzo de
+2019, conforme a la documentación contenida en el expediente N° 2019012933. En
+concreto, el hecho de importancia observado mediante el OFICIO DE CARGOS y el hecho
+de importancia mencionado por BBVA ST corresponden a acuerdos adoptados por
+diferentes órganos de la sociedad titulizadora. Esta circunstancia reafirma que el hecho
+de importancia materia de cargos está referido a hechos o información diferente a
+aquella comunicada como hecho de importancia mediante el expediente 2019012933,
+por lo que la presentación de este último hecho de importancia no desvirtúa el cargo
+imputado en el literal c) del OFICIO DE CARGOS;
+60. Complementariamente, cabe destacar que, en el
+presente caso, toda vez que BBVA ST calificó como hecho de importancia a la
+ratificación del señor Javier Balbin Buckley como presidente del directorio de BBVA ST,
+acordada el 29 de abril de 2019, debió enviar dicha información el mismo día, conforme
+lo establecido en el artículo 9°, numeral 9.1 del RHI;
+61. Cabe indicar que si bien los artículos 3° y 4° del RHI
+definen qué puede entenderse como hecho de importancia, y el Anexo del RHI contiene
+una lista de hechos, actos, acuerdos y decisiones, que tiene como finalidad facilitar la
+identificación, calificación y clasificación de la información que podría calificar como un
+
+Página 18 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+hecho de importancia, debe señalarse que dicho anexo mantiene su carácter referencial
+y enunciativo; por lo que los supervisados – dentro de su debida diligencia- pueden
+determinar aquellas situaciones que si bien no están enunciadas en las normas
+precitadas, sí podrían calificar como hecho de importancia, tal como lo establece el
+artículo 5°, numerales 5.2 y 5.3 del RHI y como la propia sociedad titulizadora determinó
+respecto del hecho descrito en el literal c) del OFICIO DE CARGOS;
+62.
+En sus alegatos adicionales escritos del 10 de abril
+de 2023, BBVA ST señala el hecho imputado se encuentra referido al cargo que ejerció
+el señor Balbín en el Directorio del año 2019, hecho que no califica como hecho de
+importancia, pero que se encontraba dentro de un hecho de importancia que actualizaba
+la información del directorio en el MVNet, información que ya había sido informada
+oportunamente al mercado el 29 de marzo de 2019. En tal sentido, indica que querer
+sancionar a un emisor por volver a enviar información al mercado que ya era de
+conocimiento público o por informar que uno de los directores para el año 2019 sería el
+presidente del directorio, sería desnaturalizar el objeto de la norma de hechos de
+importancia y además genera una carga pesada en el administrado ya que “informar en
+exceso” también puede ser sancionado, incluso aquello que no califica como hecho de
+importancia. Adicionalmente, BBVA ST refiere que de acuerdo con el numeral 4 del
+Anexo 1 del RHI, la designación, cese y cambios en los miembros del Directorio y
+gerencia general y/o órganos equivalentes califica como hecho de importancia, sin que
+se califique como hecho de importancia en el Anexo 1 la designación de presidente del
+Directorio;
+63.
+Al respecto, se debe reiterar que la entidad que
+calificó como hecho de importancia lo reportado mediante expediente N° 2019017596
+fue la propia BBVA ST, por tanto, en el marco de su deber de diligencia, tenía la
+obligación de informar el hecho de importancia el 29 de abril de 2019 y no el 30 de abril
+de 2019. En tal sentido, el cargo imputado está referido a la falta de oportunidad en la
+presentación de dicha información, y no por informar en exceso como alega la sociedad
+titulizadora. Además, como se indicara precedentemente, la informado por los
+expedientes N° 2019012933 y 2019017596 corresponden a acuerdos adoptados por
+diferentes órganos de la sociedad titulizadora y en diferentes fechas, aspecto sobre el
+cual no se pronuncia en sus alegatos BBVA ST, debiéndose precisar que la información
+comunicada por dichos expedientes se consideró veraz, suficiente y oportuna, caso
+contrario estaríamos ante una situación en la cual se comunicó al mercado información
+inexacta, falsa o tendenciosa; lo cual está tipificada como infracción muy grave y en
+consecuencia sería sancionada de forma más severa que la presentación no oportuna
+de la información;
+64.
+Adicionalmente a lo señalado, en sus alegatos,
+BBVA ST señala que no se ha vulnerado ningún bien jurídico, ni se ha afectado a la
+integridad del mercado, ni a la protección del inversionista, y que de acuerdo al TUO
+LPAG, la autoridad administrativa debe aplicar el principio de razonabilidad cuando
+impongan sanciones, manteniendo la debida proporción entre los medios a emplear y
+los fines públicos que deba tutelar, a fin de que respondan a lo estrictamente necesario
+para la satisfacción de su cometido. Asimismo, añade que en el presente caso no habría
+fin público que se esté tutelando;
+65.
+Cabe indicar que los alegatos
+precedentemente, serán evaluados al determinarse la sanción a imponerse;
+Del hecho imputado en el literal d) del OFICIO DE CARGOS
+
+Página 19 de 38
+
+referidos
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+66. Respecto al hecho descrito en el literal d) del
+OFICIO DE CARGOS, BBVA ST señala que: “en el 2019, la Junta General de Accionistas
+de BBVA ST decidió ratificar al directorio y uno de sus integrantes era el señor Ignacio
+Fernández Palomero. Por tanto, el señor Fernández Palomero fue ratificado en su cargo
+de director de BBVA ST, no pudiendo atribuirle la calidad de ‘nuevo miembro del
+directorio’ como dice el Oficio de Cargos”;
+67. Al respecto, se debe señalar que la aseveración de
+BBVA ST no se ajusta a la realidad de los hechos, en tanto no es el OFICIO DE CARGOS
+el cual le atribuye la calidad de “nuevo miembro del directorio” al señor Ignacio
+Fernandez Palomero al describir el hecho de importancia objeto de cargos;
+68. Contrariamente a lo indicado por BBVA ST, es la
+propia sociedad titulizadora, mediante expediente N° 2019047226, la que informa que
+señor Fernandez se incorporó como Director de la titulizadora a partir del 29 de abril de
+2019. Asimismo, se debe resaltar que la información fue comunicada por BBVA ST
+como “Hecho de Importancia: Comunicación de Cambios en la Participación y Cargos
+de los Relacionados” a través del formato estructurado denominado “Cambios en la
+participación y Elección y Remoción de Relacionados”, establecido en las
+Especificaciones Técnicas del Sistema de Información de Registro y Supervisión –
+SIRYS, aprobadas por Resolución de Superintendente N° 080-2014-SMV/02 (en
+adelante, ESPECIFICACIONES TÉCNICAS), siendo difundido de esa manera al mercado por
+medio del Portal de la SMV, el 28 de noviembre de 2019;
+69. De acuerdo con el formato estructurado utilizado y
+a las ESPECIFICACIONES TÉCNICAS, se advierte que el Directorio de BBVA ST fue el
+órgano societario que adoptó la decisión de designar al señor Ignacio Fernández
+Palomero como miembro del directorio mediante el acuerdo de fecha 29 de abril de
+2019, fecha que también corresponde al día en el que el relacionado inició sus
+funciones, según lo informado. Asimismo, dicha información se consideró para fines de
+registro en el RPMV, por lo que el señor Fernández figura como Director de BBVA ST
+en el RPMV a partir del 29 de abril de 2019;
+70. Conforme a lo expuesto, debe considerarse que el
+hecho de importancia descrito en el literal d) del OFICIO DE CARGOS está referido a la
+designación de un nuevo miembro del directorio de BBVA ST y no a la ratificación de un
+miembro del directorio, como podría entenderse de los argumentos vertidos por la
+sociedad titulizadora en su escrito de descargos;
+71. Bajo ese orden de ideas, resulta irrelevante el
+argumento de BBVA ST referido a la comunicación como hecho de importancia de la
+ratificación de los miembros de su directorio, con expediente N° 2019012933, puesto
+que tal hecho de importancia está referido a información distinta e independiente a
+aquella contenida en el hecho de importancia materia de cargos analizado en este
+punto;
+72. La sociedad titulizadora declara que, en el año
+2018 (sin precisar el día exacto), su Junta General de Accionistas nombró miembro del
+directorio de BBVA ST, entre otros, al señor Ignacio Fernández Palomero y afirma que
+tal hecho puede apreciarse en la imagen extraída del acuerdo tomado por la Junta
+General de Accionistas;
+73. En vista del argumento citado, se revisó la
+información remitida por BBVA ST, entre los años 2017 y 2019, relativa a los
+relacionados de la sociedad titulizadora, contenida en el Sistema de Información de
+
+Página 20 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Registro y Supervisión – SIRYS. Asimismo, en el Portal de la SMV que es público, por
+el periodo 2017 al 2019 se puede comprobar que, excepto por el hecho materia de
+cargos, no se cuenta con algún hecho de importancia del tipo “Cambios en el directorio
+y gerencia general y/o sus órganos equivalentes” en el que se informe el nombramiento
+como director del señor Ignacio Fernández Palomero;
+74. De dicha manera se verificó que durante el año
+2018 la sociedad titulizadora no comunicó algún hecho de importancia referido a la
+designación o cambio de algún miembro de su directorio. En consecuencia, se tiene que
+no existe en el SYRIS o en el RPMV algún registro de la designación del señor Ignacio
+Fernández Palomero como miembro del directorio BBVA ST previo al hecho de
+importancia comunicado mediante el expediente N°2019047226;
+75. Por su parte, es preciso señalar que conforme al
+primer párrafo del artículo 623 del Reglamento del MVNet, aprobado por Resolución de
+Superintendencia N° 010-2013-SMV/01 del 02 de mayo de 2013 y sus modificatorias
+(en adelante REGLAMENTO MVNet), vigente al momento de ocurridos los hechos, las
+entidades obligadas serán responsables por la veracidad de la información remitida a la
+SMV, vía MVNet;
+76. Asimismo, el artículo 10 de la LMV establece que
+toda información que por disposición de esta ley deba ser presentada a la SMV, a la
+bolsa, a las entidades responsables de los mecanismos centralizados o a los
+inversionistas, deberá ser veraz, suficiente y oportuna y que una vez recibida la
+información por dichas instituciones deberá ser puesta inmediatamente a disposición
+del público;
+77. De acuerdo a ello, es obligación permanente de los
+administrados observar la mayor diligencia posible en la revelación de información al
+mercado, asegurándose que la información que difundan sea veraz, clara, suficiente y
+oportuna de tal forma que no resulte confusa o engañosa;
+78. Que en este orden de ideas, y dada la importancia
+de la veracidad e integridad de la información que deben remitir los sujetos obligados,
+la presentación de información inexacta, falsa o tendenciosa; o la divulgación de dicha
+información en el mercado está tipificada como infracción muy grave y en consecuencia
+es sancionada de forma más severa que la presentación no oportuna de la información.
+79. En ese sentido, el hecho de importancia presentado
+a la SMV mediante expediente N° 2019047226 fue considerada y entendida tanto por el
+supervisor como por el mercado como veraz y suficiente, pues suponer o percibir lo
+contrario implicaría que tal información no cumplió con tales requisitos, es decir, podría
+ser considerada como confusa o engañosa;
+80. Por su parte, se debe señalar que cuando una
+sociedad titulizadora informa un cambio de director, el documento estructurado que se
+genera presenta la composición de su directorio de manera actualizada, así por ejemplo,
+mediante expediente N° 2019008098, BBVA ST comunicó como hecho de importancia
+del 28 de febrero de 2019 la incorporación como director del señor Jorge Moisés Yataco
+Huaman a partir de dicha fecha, por lo que en el documento estructurado que BBVA ST
+remitió a la SMV presentaba como composición actualizada de su directorio el cuadro
+que se presenta a continuación;
+23
+
+Cabe indicar que dicha disposición legal ha sido recogida en el artículo 5 del Reglamento del Sistema
+MVNet y SMV Virtual, aprobado por Resolución de Superintendente N° 092-2020-SMV/02.
+
+Página 21 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+81. En el cuadro precedente, no se incluye al señor
+Fernandez como director de BBVA ST, por lo que ante dicha evidencia, y no obstante
+que conocía cómo hacerlo bajo las normas legales establecidas y al amparo del MVNet,
+la información nunca fue objeto de rectificación o precisión por parte de BBVA ST,
+inclusive hasta la fecha de la presente resolución; por lo que como se señalara, según
+información que consta en el RPMV y para el mercado, el señor Fernández se incorporó
+como director de BBVA ST a partir del 29 de abril de 2019; comunicándose dicha
+información como hecho de importancia el 28 de noviembre de 2019;
+82. En cuanto la sociedad titulizadora afirma que la
+designación del señor Ignacio Fernández Palomero como miembro del directorio se
+aprecia en la imagen extraída del acuerdo tomado por la Junta, copiada en sus
+descargos, debe advertirse que la mencionada imagen no acredita fehacientemente lo
+señalado por BBVA ST, pues dicha imagen, por si misma, no resulta suficiente para
+determinar o establecer que el texto que figura en ella compone los acuerdos adoptados
+por alguno de los órganos de la sociedad titulizadora en el año 2018. Asimismo, se debe
+indicar que el artículo, numeral 7.3 del RHI señala que “La obligación de informar un
+hecho de importancia solamente se entenderá cumplida si el Emisor ha observado los
+requisitos establecidos en el presente Reglamento y en las especificaciones técnicas
+correspondientes que establezca la SMV.”;
+83.
+Con relación a lo señalado, en sus alegatos
+adicionales escritos del 10 de abril de 2023, reitera lo afirmado en sus descargos, esto
+es que señalar que el señor Fernández fue nombrado como nuevo director a partir del
+29 de abril de 2019 no es consistente con lo acordado en Junta General de Accionistas
+de 2018 y 2019, que obra en las actas correspondientes y que fue informado al mercado
+en el día de acordado; sin embargo, no precisa en qué fecha y con qué número de
+expediente dicha información fue comunicada, sin perjuicio de las medidas
+rectificatorias que pudo haber adoptado en su oportunidad conforme se ha indicado
+previamente;
+84. En base a lo indicado, no resultan amparables los
+argumentos de la sociedad titulizadora, en tanto los hechos alegados no han sido
+acreditados fehacientemente;
+85. En dicho contexto, se puede concluir que, conforme
+se informó a la SMV y fue difundido al mercado, la designación del señor Ignacio
+Fernández Palomero como nuevo miembro del directorio de BBVA ST se efectuó el 29
+de abril de 2019, con el acuerdo adoptado en Sesión de Directorio. No obstante, el hecho
+de importancia correspondiente fue comunicado por BBVA ST el 28 de noviembre de
+2019, es decir, fuera del plazo establecido en el RHI;
+86.
+De otro lado, en sus alegatos adicionales
+escritos, BBVA ST señala no queda claro si lo imputado corresponde a una infracción
+por oportunidad de presentación de hechos de importancia o a un incumplimiento de la
+obligación señalada en el literal e) del artículo 29 del REGLAMENTO. La sociedad
+titulizadora indica que en el OFICIO DE CARGOS no se especifica la base legal incumplida
+específicamente para este cargo imputado, en un pie de página se hace referencia al
+
+Página 22 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+REGLAMENTO, el plazo del incumplimiento detallado en el cargo hace referencia a un
+plazo para comunicar de 3 días, lo que parece hacer referencia al REGLAMENTO; sin
+embargo, la base legal citada como sustento de los cargos no recoge esa base legal;
+87. Al respecto, se debe indicar que en la sección I del
+OFICIO DE CARGOS, “I. De los hechos ocurridos”, se señala a BBVA ST que se había
+observado que no habría cumplido con presentar dentro del plazo establecido por la
+normativa aplicable, la información descrita en los literales del a) al o) del tercer
+considerando de la presente resolución;
+88. Asimismo, en la sección II del OFICIO DE CARGOS, “III.
+Infracciones que habría cometido BBVA ST” se indica claramente que “Los
+incumplimientos señalados en la sección I se encuentran tipificados como infracciones
+de naturaleza leve, de acuerdo con lo establecido en el Anexo I, numeral 3, inciso 3.1
+del REGLAMENTO DE SANCIONES, según el cual constituye infracción: “Presentar fuera del
+plazo establecido, o hacerlo de manera incompleta, o, sin observar las especificaciones
+técnicas aprobadas por la SMV o sin comunicar la aprobación por parte del órgano
+societario correspondiente, a la SMV, a la Bolsa, a la entidad encargada del mecanismo
+centralizado de negociación o a cualquier otra entidad o sujeto del mercado de valores,
+la información financiera individual o consolidada auditada, los estados financieros
+intermedios individuales o consolidados, informe de gerencia, informe especial de
+auditoría, hechos de importancia y, memorias anuales”. “
+89. Por su parte, en la sección II del OFICIO DE CARGOS,
+“II. de la Normativa Aplicable”, se precisa que la oportunidad de presentación de los
+hechos de importancia está definido en el artículo 9°, numeral 9.1 y 9.2 del RHI, sin
+perjuicio de ello, se debía considerar lo dispuesto por el artículo 29, literal e), del
+REGLAMENTO vigente a la fecha de comisión de los hechos, que establece que la
+sociedad titulizadora debe remitir ante la SMV la comunicación de cambios en la plana
+directoral dentro de los dos (2) días de efectuada la designación correspondiente
+adjuntando la información requerida en el mencionado reglamento, lo cual se indicó
+como parte de la nota de pie de página número 5 del OFICIO DE CARGOS, ello para
+explicar el hecho del por qué el hecho de importancia descrito en el literal d) tenía como
+plazo máximo de presentación el 02 de mayo de 2019 y no el 29 de abril de 2019;
+90. De lo señalado precedentemente, queda claro cuál
+fue el tipo infractorio imputado, que el mismo está referido a falta de oportunidad en la
+presentación de hechos de importancia y que la nota de pie de página a que hace
+referencia en sus descargos BBVA ST está referida a una precisión respecto al plazo
+máximo de presentación del literal d) del tercer considerando, con lo cual queda
+desvirtuado lo señalado por BBVA ST;
+Del hecho imputado en el literal h) del OFICIO DE CARGOS
+91. Con relación al hecho de importancia referido a la
+publicación y aclaración de una nota periodística vinculada a la operatividad del FIBRA
+PRIME, del 26 de diciembre de 2019, la sociedad titulizadora señala que la nota se
+escribe a partir de una entrevista al señor Ignacio Mariátegui, quien es el Gerente
+General de Administradora Prime S.A., que BBVA ST no tiene conocimiento, ni es
+informada de las entrevistas que otorgan los funcionarios de Administradora Prime S.A.,
+y que BBVA ST tomó conocimiento de la información mediante la llamada efectuada por
+la Bolsa de Valores de Lima el 27 de diciembre de 2019. Por tanto, la sociedad
+titulizadora alega que cumplió con comunicar oportunamente el hecho de importancia
+materia de análisis el día que tomo conocimiento del mismo, el 27 de diciembre de 2019;
+
+Página 23 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+92. Con relación a ello, cabe precisar que de acuerdo
+con el numeral 9.2 del artículo 9 del RHI se presume que un emisor tiene conocimiento
+de un hecho de importancia referido a él, cuando dicho hecho se origina en su propia
+organización, cuando es comunicado o informado de la ocurrencia del hecho o es un
+hecho que se ha divulgado o difundido públicamente;
+93.
+En tal sentido, se debe precisar que el hecho de
+importancia materia de observación está constituido por una nota periodística publicada
+por el diario Gestión, diario difundido a nivel nacional, enfocado en la cobertura de
+medios de economía, negocios y finanzas, que cuenta con el portal web público bajo la
+dirección electrónica https://gestion.pe/. Por tanto, razonablemente BBVA ST pudo
+tomar conocimiento de la existencia del hecho de importancia el día de su ocurrencia,
+es decir, el día de la publicación de la nota periodística en el medio de comunicación
+antes mencionado. Consecuentemente, la sociedad titulizadora debió comunicar el
+hecho de importancia referido a la publicación y aclaración de la nota periodística ante
+la SMV el día 26 de diciembre de 2019;
+94. Adicionalmente, se debe tener en cuenta que es
+responsabilidad de la BBVA ST remitir la información eventual respecto de si misma, así
+como de los patrimonios fideicometidos bajo su dominio fiduciario de forma oportuna y
+en base a su deber de diligencia, por lo que debe adoptar las medidas adecuadas a fin
+de comunicar y presentar dentro del plazo establecido los hechos de importancia,
+independientemente de que la información se haya generado o no en el propio emisor
+o en la sociedad titulizadora;
+95. Asimismo, BBVA ST como sociedad emisora y
+entidad autorizada y supervisada por un regulador, que presta sus servicios en un
+mercado que se rige por principios como la protección al inversionista, la transparencia
+e integridad del mercado, como parte de su deber de diligencia, debe tener conocimiento
+de la información que se difunde públicamente al mercado sobre los patrimonios
+fideicometidos bajo su dominio fiduciario a través de los diferentes medios de
+comunicación, más aun cuando dicha información es generada por las personas
+relacionadas a la gestión de los mencionados patrimonios fideicometidos;
+96. Por otra parte, dado que la sociedad titulizadora
+indica que no es posible asumir que tiene pleno conocimiento de todo lo que hacen los
+funcionarios de otra persona jurídica y que tampoco es correcto asumir que
+Administradora Prime S.A. y BBVA ST funcionan como una sola empresa, resulta
+necesario precisar que tales presunciones no han sido efectuadas mediante el OFICIO
+DE CARGOS o algún otro documento emitido por la SMV, ni resultan relevantes en el
+presente caso;
+97. Asimismo, debe señalarse que los argumentos
+expuestos por BBVA ST no contradicen que el emisor es responsable de aclarar o
+desmentir, o en su caso comunicar como hecho de importancia, después de haber
+tomado conocimiento, las declaraciones publicadas en medios de comunicación, por
+terceros, que tengan o hayan tenido relación con el emisor, o que, debido a su condición,
+ejercicio de funciones o circunstancias particulares tienen o han tenido acceso o
+conocen información referida al emisor;
+98. En el presente caso, el hecho de importancia
+observado está referido a una nota periodística vinculada a la operatividad del FIBRA
+PRIME en base a las declaraciones del Gerente General de Administradora Prime S.A,
+empresa gestora del FIBRA PRIME, por lo que las aclaraciones correspondientes, así
+
+Página 24 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+como la publicación de dicha nota periodística, debía comunicarse como hecho de
+importancia, conforme al plazo establecido en el artículo 9, numeral 9.1, del RHI;
+99.
+En sus alegatos adicionales escritos del 10 de abril
+de 2023, BBVA ST señala que presumir que pudo tomar conocimiento de la existencia
+del hecho de importancia el día de su ocurrencia es contrario a lo establecido en el TUO
+LPAG, el cual, en el artículo que regula los principios de la potestad sancionadora
+administrativa señala expresamente la aplicación del principio de “Presunción de licitud”;
+100. Al respecto, de acuerdo al artículo 248°, numeral 9,
+del TUO LPAG, conforme al principio de presunción de licitud las entidades deben
+presumir que los administrados han actuado apegados a sus deberes mientras no
+cuenten con evidencia en contrario, lo cual no sucede en el presente caso, porque
+conforme se ha expuesto precedentemente, existen situaciones concretas que acreditan
+la infracción materia de cargos;
+De los hechos imputados en los literales k) y l) del OFICIO DE CARGOS
+101. En principio, cabe señalar que los hechos de
+importancia descritos en los literales k) y l) del OFICIO DE CARGOS están referidos a la
+convocatoria a la Asamblea Especial No Presencial de los fideicomisarios
+correspondientes a la Primera Emisión del Segundo Programa de Bonos de Titulización
+de Cuentas por Cobrar de Los Portales S.A. – Negocio Inmobiliario (en adelante,
+PROGRAMA DE BONOS LOS PORTALES) y a la convocatoria a la Asamblea Especial No
+Presencial de los fideicomisarios correspondientes a la Segunda Emisión del PROGRAMA
+DE BONOS LOS PORTALES, respectivamente, en los cuales se indicó que estos hechos de
+importancia debieron ser comunicados el 9 de julio de 2020, y no el 10 de julio de 2020,
+como lo realizó BBVA ST;
+102. Sobre el particular, BBVA ST cita el artículo 36,
+numeral 3, del Contrato Marco para la Constitución de Fideicomisos de Titulización del
+PROGRAMA DE BONOS LOS PORTALES), y refiere que el 9 de julio de 2020 recibió la
+solicitud efectuada por Los Portales S. A. (en su calidad de originador) para que BBVA
+ST convoque a Asamblea Especial de la Primera y Segunda Emisión del PROGRAMA DE
+BONOS LOS PORTALES y que comunicó dicha solicitud como hecho de importancia ese
+mismo día;
+103. En ese sentido, la sociedad titulizadora sostiene
+que cumplió con convocar las asambleas especiales mencionadas dentro del plazo
+establecido en el Contrato Marco, el 10 de julio de 2020, a través de los hechos de
+importancia presentados ese día, comunicados de forma oportuna conforme al Anexo
+1, numeral 1, del RHI.
+104. En principio, se debe señalar que el artículo 36,
+numeral 3 del Contrato Marco citado por BBVA ST establece el plazo para la realización
+de la asamblea general o la asamblea especial, y no el plazo para efectuar la
+convocatoria a estas asambleas como lo ha manifestado la sociedad titulizadora. En tal
+sentido se debe indicar que el artículo 25, numeral 3 de las NORMAS APROBADAS POR LA
+RESOLUCIÓN 52-2020 sobre la convocatoria a reuniones no presenciales, establece que
+“Una vez adoptada la decisión de convocar a una asamblea no presencial de partícipes
+o de fideicomisarios, las respectivas Entidades deben enviar por el Sistema MVNet el
+aviso de que trata el artículo 26”. Asimismo, el artículo 26, numeral 3 establece “El aviso
+y el Documento Informativo, en todos los casos, se debe difundir como hecho de
+importancia desde el día de la convocatoria y adicionalmente en la página web de la
+Entidad”;
+
+Página 25 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+105. Al respecto, cabe añadir que la propia sociedad
+titulizadora indicó en los hechos de importancia materia de cargos, que dicho acuerdo
+de convocatoria se realizó el 9 de julio de 2019, lo cual se consideró por la SMV y el
+mercado como una información veraz. Adicionalmente, sin perjuicio de lo establecido en
+el Anexo 1, numeral 1, del RHI, que refiere como hecho de importancia a las
+convocatorias a juntas de accionistas, junta de acreedores o asamblea de
+obligacionistas, entre otros; BBVA ST debió tener en cuenta lo establecido en el artículo
+26 de las NORMAS APROBADAS POR LA RESOLUCIÓN 52-2020, -referido al contenido del
+aviso de convocatoria para asamblea de partícipes y asamblea de fideicomisarios no
+presenciales y publicidad de la misma-, el que indica que una convocatoria a la
+Asamblea Especial No Presencial de fideicomisarios debe comunicarse como hecho de
+importancia desde el día de la convocatoria;
+106. Por lo tanto, los hechos de importancia referidos a
+las Convocatorias a la Asambleas Especiales No Presenciales de los fideicomisarios
+correspondientes a la Primera y Segunda Emisión del PROGRAMA DE BONOS LOS
+PORTALES debieron comunicarse el 9 de julio de 2020, fecha en la que se acordaron
+dichas convocatorias, como se aprecia en las comunicaciones presentadas por BBVA
+ST mediante los expedientes N° 2020022965 y N° 2020022971 del 10 de julio de 2019
+y en sus descargos;
+107. Adicionalmente, cabe indicar que la comunicación
+del 9 de julio de 2020, respecto a la solicitud efectuada por Los Portales a BBVA ST
+para que convoque a las asambleas especiales no presenciales, constituye información
+distinta a aquella contenida en los hechos de importancia materia de cargos, por lo que
+la comunicación de tal información efectuada como hecho de importancia mediante el
+expediente 2020022916 no desvirtúa las imputaciones objeto de análisis en este
+extremo;
+108. En sus alegatos adicionales escritos del 10 de abril
+de 2023. BBVA ST indica que en el presente procedimiento administrativo se comete el
+error de considerar que el acuerdo del originador de solicitar al fiduciario que se
+convoque a asamblea califica como “el acuerdo de convocatoria” o como la “decisión
+adoptada”, cuando en realidad, quien tiene dicha facultad es el fiduciario;
+109. Al respecto, debe reiterarse lo señalado
+precedentemente, que fue BBVA ST en su calidad de fiduciario el que indicó en los
+hechos de importancia materia de cargos, que dicho acuerdo de convocatoria se realizó
+el 9 de julio de 2019; por tanto al calificar dicha información como hecho de importancia,
+debió comunicarse en dicha fecha;
+110. Adicionalmente a lo señalado, en sus alegatos,
+BBVAST indica que el artículo 36, numeral 4 del Contrato Marco24 suscrito el 20 de
+agosto de 2015 citado por BBVA ST, se precisa que la convocatoria debe realizarse por
+lo menos tres (03) días hábiles antes de la fecha de celebración;
+“36.4 La convocatoria a Asamblea General o a Asamblea Especial será realizada por
+el Fiduciario, según sea el caso, mediante la publicación en el mismo día de dos avisos,
+uno en el diario oficial "El Peruano" y el otro en un diario de mayor circulación de Lima
+con indicación del día, hora, lugar de reunión y agenda a tratar, sin que por ningún
+motivo sea necesaria una mayor gestión del Fiduciario (con excepción de lo indicado
+
+24
+
+Expediente N° 2015033624.
+
+Página 26 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+en la última oración del párrafo siguiente), ni que dichos avisos puedan ser tachados
+de insuficientes.
+Los avisos antes mencionados deberán publicarse con una anticipación no menor de
+tres (3) Días Hábiles para la celebración de la Asamblea General o la Asamblea
+Especial, y deberán contener la fecha de la segunda convocatoria en caso de no
+contarse en primera convocatoria con el quórum correspondiente establecido en el
+presente Contra-to, debiendo mediar no menos de tres (3) Días Hábiles ni más de diez
+(10) Días Hábiles entre la fecha establecida para la primera convocatoria y la
+establecida para la segunda convocatoria. Además, el Fiduciario enviará por correo
+electrónico a cada uno de los Titulares con derecho a estar representados en cualquier
+Asamblea General o Asamblea Especial, una copia de dichos avisos en la fecha de su
+publicación. Para estos efectos, queda establecido que si bien el envío de los correos
+electrónicos antes mencionados es obligación contractual del Fiduciario, el envío de
+los mismos no es requisito para la validez de la convocatoria a la Asamblea General o
+Asamblea Especial.”
+111. Conforme se desprende de lo expuesto
+precedentemente, se debe precisar que referido numeral 36.4 lo que regula son
+aspectos referidos a la publicación de los avisos en medios de difusión nacional y local,
+en tal sentido, el plazo de tres (03) días del mencionado numeral 4, está referido a la
+publicación con la debida anticipación de dos (02) avisos, uno en el diario oficial “El
+Peruano”, y otro de mayor circulación en la ciudad de Lima; debiéndose indicar que la
+tercer disposición complementaria y transitoria de las NORMAS APROBADAS POR LA
+RESOLUCIÓN 52-2020 estableció que excepcionalmente y en tanto dure el Estado de
+Emergencia Nacional o existan restricciones al libre tránsito, no era exigible la obligación
+de publicación del aviso de convocatoria a asamblea de partícipes o de fideicomisarios
+en los diarios;
+Del hecho imputado en el literal m) del OFICIO DE CARGOS
+112. BBVA ST afirma que cumplió con remitir la
+información dentro del plazo establecido en las “Normas para las convocatoria y
+celebraciones de juntas generales de accionistas y asambleas de obligacionistas no
+presenciales a que se refiere el artículo 5 del Decreto de Urgencia Nº056- 2020”,
+aprobado por Resolución Nº 050-2020-SMV/02” (en adelante, NORMAS APROBADAS POR
+LA RESOLUCIÓN 50-2020), ya que si bien no pudo enviarse la información en el día, se
+envió 38 minutos después; es decir, al día siguiente, a las 12:38 a.m.25, mucho antes
+del inicio de la rueda de bolsa, en estricto cumplimiento de lo previsto en el artículo 14
+de las NORMAS APROBADAS POR LA RESOLUCIÓN 50-202026;
+113. Al respecto, cabe señalar que si bien las NORMAS
+APROBADAS POR LA RESOLUCIÓN 52-2020, por ser especiales son las que rigen a las
+sociedades titulizadoras a los fines de convocar y celebrar asambleas de
+fideicomisarios, la Resolución de Superintendente Nº 052-2020-SMV-02, señala que ello
+25
+
+26
+
+De acuerdo con la bitácora, el archivo que contiene el registro cronológico de todos los eventos realizados en el
+Sistema MVNet y en el SMV Virtual, la hora correspondiente a la presentación del hecho de importancia son las
+00:38 horas del 24 de julio de 2020.
+“Artículo 14.- Obligación de informar como hecho de importancia los acuerdos adoptados
+Las Sociedades Emisoras, deberán comunicar como hecho de importancia aquellos acuerdos que hubiesen
+adoptado en las juntas generales de accionistas realizadas al amparo de las Normas. Esta obligación no es exigible
+a las Sociedades Emisoras del Mercado de Inversionistas Institucionales - MII, siempre que no tengan otro valor
+inscrito en el Régimen General.
+Por excepción, las Sociedades Emisoras podrán comunicar como hecho de importancia los referidos acuerdos
+adoptados hasta el día hábil siguiente y antes del inicio de la sesión de negociación del mecanismo centralizado de
+negociación en el que se encuentren listados sus valores”.
+
+Página 27 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+no perjudica que las sociedades titulizadoras puedan acogerse a las N ORMAS
+APROBADAS POR LA RESOLUCIÓN 50-2020 mientras dichas normas se encuentren vigente;
+114. Del mismo modo, mediante la primera disposición
+complementaria final de las NORMAS APROBADAS POR LA RESOLUCIÓN 50-2020 se
+establece que las asambleas de fideicomisarios de instrumentos de deuda emitidos por
+oferta pública por sociedades titulizadoras podrán acogerse a lo dispuesto en los
+artículos sobre asambleas de obligacionistas contenidos en las tales normas;
+115. En ese sentido, se tiene que, mientras estuvieron
+vigentes la NORMAS APROBADAS POR LA RESOLUCIÓN 50-2020, los artículos contenidos
+en las mismas referidos a las asambleas de obligacionistas le resultaban aplicables a
+las sociedades titulizadoras para convocar y celebrar asambleas de fideicomisarios;
+116. Ahora bien, aunque el artículo 14 de las NORMAS
+RESOLUCIÓN 50-2020, citado por BBVA ST, no está referido
+expresamente a las asambleas de obligacionistas, este resulta aplicable a las
+asambleas bajo lo establecido en artículo 17 de las normas, según el cual en las
+asambleas de obligacionistas no presenciales se debe observar, en lo que fuere
+aplicable, lo dispuesto en las NORMAS APROBADAS POR LA RESOLUCIÓN 50-2020 para las
+juntas generales de accionistas;
+APROBADAS POR LA
+
+117. Por tanto, por excepción, las sociedades
+titulizadoras podían comunicar como hecho de importancia los acuerdos adoptados en
+las asambleas de fideicomisarios no presenciales hasta el día hábil siguiente y antes del
+inicio de la sesión de negociación del mecanismo centralizado de negociación en el que
+se encuentren listados los valores;
+118. En consecuencia, se debe considerar que BBVA
+ST cumplió con remitir oportunamente el hecho de importancia referido a los acuerdos
+adoptados en la Asamblea Especial No Presencial de los fideicomisarios
+correspondientes a la Segunda Emisión del PROGRAMA DE BONOS LOS PORTALES,
+celebrada el 23 de julio de 2020, dentro del plazo establecido en el artículo 14 de las
+NORMAS APROBADAS POR LA RESOLUCIÓN 50-2020, esto es hasta el día hábil siguiente y
+antes del inicio de la sesión de negociación del mecanismo centralizado de negociación
+en el que se encuentran listados sus valores27, es decir, el 24 de julio de 2020 a las
+00:38 horas, dado que las referidas normas resultan aplicables al caso y se encontraban
+vigentes a la fecha de ocurridos los hechos;
+Del hecho imputado en el literal n) del OFICIO DE CARGOS
+119. Sobre el particular, BBVA ST considera que la
+modificación al acto constitutivo de un patrimonio fideicometido es comparable o se
+asemeja con la modificación de estatutos de un emisor, por lo cual alega que, si se
+conceden 15 días hábiles para comunicar el hecho de importancia referido a la
+inscripción en Registros Públicos de la modificación del estatuto de un emisor, se debe
+conceder el mismo plazo para informar como hecho de importancia la inscripción en
+Registros Públicos de la modificación del acto constitutivo o contrato marco de un
+patrimonio fideicometido;
+120. Asimismo, en sus alegatos adicionales escritos
+BBVA ST señala que quería ser transparente con la información, asemejando el
+tratamiento que se le da a los estatutos de una persona jurídica, hecho de importancia
+27
+
+Los valores del programa en mención se encontraban listados en la Bolsa de Valores de Lima. Asimismo el horario
+de negociación del 24 de julio de 2020 inició a las 9:00 am.
+
+Página 28 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+que sí se encuentra expresamente recogido en el RHI; y que calificó como hecho de
+importancia información que no está expresamente calificada como tal en el Reglamento
+respectivo, pero que es asimilable a la obligación de información que aplica a estatutos
+de emisores;
+121. Con relación a ello, debe precisarse que BBVA ST
+fue quien calificó como hecho de importancia la inscripción en Registros Públicos de la
+segunda y tercera modificación al Acto Constitutivo del FIBRA PRIME y Contrato Marco
+de Emisión, ello en concordancia con la definición de hechos de importancia contenida
+en el reglamento de la materia, por lo que, en principio, debió comunicar dicha
+información el día de su ocurrencia, 25 de noviembre de 2020, conforme lo establecido
+en el artículo 9°, numeral 9.1 del RHI;
+122. Cabe reiterar que si bien los artículos 3° y 4° del
+RHI definen qué puede entenderse como hecho de importancia, y el Anexo del RHI
+contiene una lista de hechos, actos, acuerdos y decisiones, que tiene como finalidad
+facilitar la identificación, calificación y clasificación de la información que podría calificar
+como un hecho de importancia, debe señalarse que dicho anexo mantiene su carácter
+referencial y enunciativo; por lo que los supervisados – dentro de su debida diligenciapueden determinar aquellas situaciones que si bien no están enunciadas en las normas
+precitadas, sí podrían calificar como hecho de importancia, tal como lo establece el
+artículo 5°, numerales 5.2 y 5.3 del RHI y como la propia sociedad titulizadora determinó
+respecto del hecho materia de cargos descrito en el literal n) del OFICIO DE CARGOS;
+123. En ese sentido, es necesario tener en cuenta que
+la obligación de comunicar como hecho de importancia la información descrita en el
+literal n) del OFICIO DE CARGOS parte de la calificación de dicha información como hecho
+de importancia por BBVA ST, dentro de su debida diligencia y en el marco de la
+definición de un hecho de importancia contenida en la normativa;
+124. Sin embargo, se debe indicar que la normativa ha
+establecido un plazo adicional para informar las inscripciones de determinados actos
+jurídicos en los Registros Públicos teniendo en cuenta que los emisores, incluyendo las
+sociedades titulizadoras, no necesariamente pueden tener conocimiento inmediato de
+que dicha inscripción se produjo En consecuencia corresponde levantar el cargo
+imputado en este extremo.;
+125. Por su parte, resulta necesario indicar que BBVA
+ST es una empresa supervisada por la SMV, con autorización de funcionamiento vigente
+desde el 26 de febrero de 1999, otorgada mediante Resolución CONASEV Nº 028-1999EF/94.10, y tiene conocimiento de la normativa aplicable para la presentación de
+información eventual y periódica correspondiente a sí misma como a los patrimonios
+fideicometidos bajo su dominio fiduciario, por lo cual tiene la obligación de actuar
+diligentemente en la comunicación de la mencionada información. No obstante, ello no
+ocurrió, dado que dicha falta de diligencia conllevó a que BBVA ST incurriera en trece
+(13) infracciones materia del presente procedimiento administrativo;
+126. En efecto, en el presente caso, se verifica que
+BBVA ST presentó la información descrita en los literales a), b), c), d), e), f), g), h), i), j),
+k), l), y o) del OFICIO DE CARGOS fuera del plazo dispuesto por la normativa aplicable:
+
+Página 29 de 38
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Literales del
+tercer
+considerando
+
+Fecha
+ocurrencia o
+aprobación
+
+Fecha límite de
+presentación
+
+Fecha de
+presentación
+
+Retraso
+(días)
+
+a)
+
+18/03/2019
+
+18/03/2019
+
+22/03/2019
+
+4
+
+b)
+
+29/04/2019
+
+29/04/2019
+
+30/04/2019
+
+1
+
+c)
+
+29/04/2019
+
+29/04/2019
+
+30/04/2019
+
+1
+
+d)
+
+29/04/2019
+
+2/05/2019
+
+28/11/2019
+
+210
+
+e)
+
+16/05/2019
+
+6/06/2019
+
+26/06/2019
+
+20
+
+f)
+
+10/07/2019
+
+10/07/2019
+
+11/07/2019
+
+1
+
+g)
+
+15/10/2019
+
+15/10/2019
+
+16/10/2019
+
+1
+
+h)
+
+26/12/2019
+
+26/12/2019
+
+27/12/2019
+
+1
+
+i)
+
+10/03/2020
+
+10/03/2020
+
+11/03/2020
+
+1
+
+j)
+
+29/05/2020
+
+29/05/2020
+
+30/05/2020
+
+1
+
+k)
+
+9/07/2020
+
+9/07/2020
+
+10/07/2020
+
+1
+
+l)
+
+9/07/2020
+
+9/07/2020
+
+10/07/2020
+
+1
+
+o)
+
+20/01/2021
+
+20/01/2021
+
+21/01/2021
+
+1
+
+127. En consecuencia, teniendo en cuenta las
+consideraciones antes señaladas, BBVA ST ha incurrido en trece (13) infracciones
+calificadas como leves, tipificadas en el Anexo I, numeral 3, inciso 3.1, del REGLAMENTO
+DE SANCIONES, vigente a la fecha de la comisión de los hechos, según el cual constituye
+infracción: “Presentar fuera del plazo establecido, o hacerlo de manera incompleta, o,
+sin observar las especificaciones técnicas aprobadas por la SMV o sin comunicar la
+aprobación por parte del órgano societario correspondiente, a la SMV, a la Bolsa, a la
+entidad encargada del mecanismo centralizado de negociación o a cualquier otra
+entidad o sujeto del mercado de valores, la información financiera individual o
+consolidada auditada, los estados financieros intermedios individuales o consolidados,
+informe de gerencia, informe especial de auditoría, hechos de importancia y, memorias
+anuales”;
+IV. EVALUACIÓN DE LA SANCIÓN
+128. De conformidad con lo establecido en el artículo
+35° del REGLAMENTO DE SANCIONES, la comisión de una infracción de naturaleza leve es
+pasible de una sanción correspondiente a amonestación o multa no menor a una (1) y
+hasta veinticinco (25) Unidades Impositivas Tributarias (UIT);
+129. Considerando que en el presente caso se evalúan
+infracciones tipificadas como leves referidas al incumplimiento del plazo de presentación
+de información eventual y periódica, se debe tener en cuenta el inciso 1 de los CRITERIOS
+DE SANCIÓN, que establece que la finalidad de los mismos es “establecer los parámetros
+de sanción que dentro del marco de la Ley del Procedimiento Administrativo General, la
+Ley del Mercado de Valores y el Decreto Ley sobre Empresas Administradoras de
+Fondos Colectivos permitan aplicar sanciones a los emisores con valores inscritos en el
+Registro Público del Mercado de Valores, personas jurídicas inscritas en los Registros
+a cargo de la SMV, y demás personas obligadas a presentar información periódica o
+eventual por los incumplimientos en la remisión oportuna de dicha información que se
+
+Página 30 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+encuentren tipificados como infracción leve en los anexos del Reglamento de
+Sanciones, aprobado por Resolución CONASEV Nº 055-2001-EF-94.10. Los criterios
+que a continuación se desarrollan se aplican exclusivamente para los incumplimientos
+de las normas que regulan la remisión de información periódica o eventual y no se
+aplican extensivamente a los demás casos investigados por esta Superintendencia”;
+130. Por lo tanto, para evaluar la sanción que debe
+imponerse a BBVA ST por el incumplimiento del plazo de presentación de información
+periódica y eventual descrita en la presente resolución corresponde aplicar los
+CRITERIOS DE SANCIÓN;
+131. Asimismo, se debe mencionar que la aplicación de
+dichos criterios observa el principio de proporcionalidad establecido en el TUO DE LA
+LPAG, puesto que permite determinar de manera predecible para el administrado, las
+sanciones a imponer a los emisores de valores, y a las personas inscritas en el RPMV
+por incumplimientos en los plazos de remisión de información a los que se encuentran
+obligados por las normas y por omisión en la remisión de aquella información que sea
+requerida por la SMV;
+132. En tal sentido, se debe indicar que el marco
+normativo y la evaluación de la sanción que considera los CRITERIOS DE SANCIÓN
+aplicados en el presente caso, garantizan el desarrollo de un procedimiento razonable
+y justo, en la medida en que la sanción se basa en causal objetiva, garantizando el
+ejercicio del derecho de defensa y el uso de criterios de proporcionalidad para la
+graduación y establecimiento de la sanción; debiéndose indicar además que los
+CRITERIOS DE SANCIÓN se aplican solo para casos de infracciones a las normas de
+oportunidad. Asimismo, el numeral 4 de dichos criterios señala que el objetivo de los
+mismos es establecer los parámetros que deben aplicar los órganos competentes de la
+SMV a fin de evitar que no resulte más ventajoso para el infractor cometer la conducta
+sancionable y asumir la sanción, que cumplir las normas infringidas; precisándose que
+la evaluación debe realizarse respecto de cada infracción sancionable;
+133. A efectos de determinar la sanción que
+corresponde a las infracciones descritas en los literales a), b), c), d), e), f), g), h), i), j),
+k), l), y o) del tercer considerando de la presente resolución, y de acuerdo con lo
+establecido en el inciso 3.2 de los CRITERIOS DE SANCIÓN, se debe tener en cuenta los
+criterios de evaluación dispuestos en el artículo 348° de la LMV, en el artículo 248°,
+numeral 3, del TUO DE LA LPAG, en el artículo 25° del REGLAMENTO DE SANCIONES, así
+como en el inciso 4.1 de los CRITERIOS DE SANCIÓN, cuya observancia es obligatoria.
+Dentro de este marco, la evaluación de la sanción debe considerar: a) La gravedad del
+daño al interés público y/o bien jurídico protegido; b) El perjuicio económico causado y
+la repercusión en el mercado; c) Antecedentes de sanción; d) Reincidencia 28; e) Las
+circunstancias de la comisión de la infracción; f) El beneficio ilícito resultante por la
+comisión de la infracción; g) La existencia o no de intencionalidad en la conducta del
+infractor; y, h) La probabilidad de detección de la infracción;
+134. Respecto a la gravedad del daño al interés público
+y/o bien jurídico protegido, se debe tener en consideración que tratándose de la remisión
+de información periódica o eventual, todo incumplimiento a la normativa sobre su
+presentación oportuna, esto es, la inobservancia de los plazos establecidos para
+presentar dicha información, afecta la transparencia del mercado de valores, en tanto
+esta cautela el derecho de los inversionistas (reales como potenciales) y público en
+28
+
+Los criterios de sanción referidos a la Reincidencia y la Probabilidad de detección de la infracción, fueron introducidos
+por el artículo 2° del Decreto Legislativo N° 1272 que modificó, entre otros, el artículo 230°; numeral 3 de la LPAG.
+
+Página 31 de 38
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+general, a acceder a dicha información de manera oportuna a fin de adoptar decisiones
+de inversión o realizar determinada evaluación; así como afecta a la SMV en la
+implementación de sus actividades de supervisión y control que buscan proteger la
+integridad del mercado;
+135. Por lo tanto, puede afirmarse que BBVA ST ha
+afectado al bien jurídico protegido que es la transparencia del mercado, dado que
+presentó extemporáneamente la información eventual y financiera respecto de si misma,
+como de los patrimonios fideicometidos bajo su dominio fiduciario, descritas en el tercer
+considerando de la presente resolución;
+136. Con relación al perjuicio económico causado y la
+repercusión en el mercado, en el presente caso, no se ha evidenciado que las
+infracciones en las que ha incurrido BBVA ST hayan producido un perjuicio concreto
+cuantificable en el mercado, es decir, no se ha determinado que se haya afectado de
+manera concreta o causado un daño económico a uno o más inversionistas, por lo que
+tampoco se ha evidenciado que haya habido repercusión en el mercado;
+137. Con relación a los antecedentes de sanción, se
+debe señalar que de acuerdo con los CRITERIOS DE SANCIÓN y con el artículo 25°, literal
+a) del REGLAMENTO DE SANCIONES, constituyen antecedentes las sanciones firmes
+impuestas por la SMV dentro del plazo de cuatro (4) años anteriores a la comisión de la
+infracción por sancionar, y no se consideran antecedentes la comisión de la misma
+infracción en el año previo a la infracción por sancionar;
+138. En tal sentido, de la revisión efectuada en dicho
+periodo se ha verificado que BBVA ST presenta los siguientes antecedentes de sanción
+en los cuatro (4) años anteriores a la comisión de las infracciones observadas:
+Nº
+
+i
+
+Resolución
+
+Resolvió
+
+Se sanciona a BBVA ST con multa de una (01) UIT
+ascendente a S/ 3 700,00 (Tres mil setecientos y 00/100
+Soles) por haber incurrido en una (01) infracción de
+naturaleza muy grave tipificada en el Anexo V, literal A),
+Resolución de
+numeral 1, inciso 1.2 del Reglamento de Sanciones, por no
+Superintenden
+cumplir con lo dispuesto por el Acto Constitutivo del
+cia Adjunta
+Patrimonio en Fideicomiso – D. Leg. N° 861, Título XI, Los
+SMV N° 014Portales S.A. – Negocio Inmobiliario – Primera Emisión y
+29
+2017-SMV/10
+con lo establecido por el Contrato Marco para la
+Constitución de Fideicomisos de Titulización celebrado
+entre Los Portales S.A. en su calidad de originador y BBVA
+ST como fiduciario.
+
+Firmeza
+
+Antecedente
+(*)
+
+10/04/2017
+
+a), b), c), d), e),
+f), g), h), i), j),
+k), l), y o)
+
+(*) Literal del tercer considerando de la presente resolución.
+
+139. Con relación a la reincidencia por la comisión de la
+misma infracción, se tiene en cuenta aquella sanción firme impuesta por la SMV dentro
+del plazo de un (1) año anterior a la comisión de la infracción por sancionar, se debe
+mencionar que BBVA ST no presenta sanciones por la comisión de las infracciones
+materia de análisis en el presente procedimiento administrativo sancionador en el plazo
+señalado, por lo que no se configura este criterio de sanción;
+140. En cuanto a las circunstancias de la comisión de la
+infracción, debe mencionarse que BBVA ST, en su condición de empresa supervisada
+por la SMV, conoce las normas que regulan el mercado de valores y, en ese sentido,
+29
+
+Notificada el 20 de marzo de 2017.
+
+Página 32 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+las normas que la obligan a presentar a la SMV información eventual y periódica dentro
+de los plazos establecidos en las mismas. Sin embargo, BBVA ST no presentó
+oportunamente la información detallada en los literales a), b), c), d), e), f), g), h), i), j), k),
+l), y o) del tercer considerando de la presente resolución, materia de evaluación en el
+presente procedimiento sancionador. La sociedad titulizadora indicó que las infracciones
+descritas en los literales a), b), e), f), g), i), j) y o) se debieron a errores humanos
+involuntarios, que fueron corregidos tan pronto como se detectaron, antes de recibir la
+notificación del OFICIO DE CARGOS y que ha implementado medidas para mitigar el riesgo
+de que una situación similar vuelva a ocurrir;
+141. En lo concerniente al beneficio ilícito resultante por
+la comisión de las infracciones, se debe señalar que no se ha llegado a acreditar que
+BBVA ST haya obtenido un beneficio que guarde relación directa con las infracciones
+materia de análisis en el presente procedimiento administrativo;
+142. En cuanto a la existencia o no de intencionalidad
+en la conducta del infractor, no se ha evidenciado que BBVA ST haya actuado con
+intencionalidad en la comisión de las infracciones materia de análisis;
+143. Con relación a la probabilidad de la detección de
+las infracciones, se debe indicar que en el presente caso las infracciones en la que ha
+incurrido BBVA ST fueron evidenciadas como resultado de las actividades de
+supervisión y control que realiza la SMV respecto del cumplimiento de la presentación
+oportuna de la información periódica y eventual, de acuerdo con lo establecido en la
+normativa aplicable; es decir, se trata de infracciones que tienen su origen en una causal
+objetiva, concretamente identificable; en consecuencia la probabilidad de detección fue
+alta; por lo que el hecho de que BBVA SAT haya informado voluntariamente los hechos
+que han generado las infracciones imputadas antes del inicio del procedimiento
+sancionador, en cuanto tomó conocimiento de ellos y sin necesidad de requerimiento
+alguno de la SMV, no contribuye a la detección de la infracción ;
+144. Siguiendo con el análisis, corresponde determinar
+la sanción a imponerse a BBVA ST. En ese sentido, los CRITERIOS DE SANCIÓN
+establecen que se podrá imponer una sanción de amonestación cuando se cumplan
+concurrentemente las siguientes pautas establecidas en el inciso 4.2, numeral (ii) de los
+referidos criterios: (i) la afectación a la transparencia en el mercado sea mínima; (ii) la
+infracción cometida no haya ocasionado un perjuicio concreto a los inversionistas o
+asociados; (iii) el sujeto infractor no cuente con antecedentes o teniéndolos se trate de
+infracciones tipificadas como faltas leves impuestas en los cuatro (4) años anteriores a
+la comisión de la infracción que se evalúa; (iv) el sujeto infractor no haya obtenido un
+beneficio por su conducta ilegal; y, (v) no se haya acreditado que el infractor actuó con
+dolo en la comisión de la infracción;
+145. Así también, dichos CRITERIOS DE SANCIÓN
+establecen que en caso no corresponda aplicar una sanción de amonestación, se
+deberá imponer una sanción de multa;
+146. Sobre el particular, de conformidad a la evaluación
+realizada, se corrobora que respecto a las infracciones materia de evaluación no es
+posible aplicar una sanción de amonestación debido a que no se ha cumplido con el
+requisito establecido en el inciso 4.2, numeral ii), literal iii) de los CRITERIOS DE SANCIÓN,
+puesto que BBVA ST cuenta con un antecedente de sanción de naturaleza muy grave,
+en los cuatro (4) años anteriores a la comisión de las infracciones que se evalúan; por
+lo tanto corresponde imponer una sanción de multa;
+
+Página 33 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+147. En ese sentido, de acuerdo a las pautas
+establecidas en el inciso 4.2, numeral (iv) y (v) de los CRITERIOS DE SANCIÓN, tratándose
+de los incumplimientos en la remisión de información periódica y eventual,
+correspondería aplicar a las infracciones descritas en los literales a), b), c), d), e), f), g)
+h), i), j), k), l), y o) del tercer considerando de la presente resolución, una sanción de
+multa ascendente a 12.189 UIT; ello considerando que todas las infracciones materia
+de cargos están tipificadas como faltas leves; en la que cada una, al ser independientes,
+son evaluadas de manera separada realizándose una valoración de la multa a
+imponerse por cada infracción; así en el presente caso, las multas han fluctuado como
+mínimo entre 0.306 UIT y como máximo, 2.091 UIT, sumando en su conjunto las 13
+infracciones los referidos 13.719 UIT
+148. De otro lado, cabe señalar que en el presente
+procedimiento no se ha determinado la existencia de agravantes contempladas en el
+inciso 4.2, numeral (vi) de los referidos CRITERIOS DE SANCIÓN;
+149. En adición a lo anterior, corresponde analizar los
+supuestos eximentes y atenuantes de responsabilidad establecidos en el artículo 257°
+del TUO DE LA LPAG30 así como las condiciones atenuantes y eximentes de
+responsabilidad establecidos en los artículos 26° y 27° del REGLAMENTO DE SANCIONES;
+150. De conformidad con lo determinado en el artículo
+257°, numeral 1 del TUO DE LA LPAG y artículo 27° del REGLAMENTO DE SANCIONES, no
+se observa que en el presente caso se haya configurado alguno de los supuestos que
+constituyen condiciones eximentes de responsabilidad. Asimismo, se debe indicar que
+de acuerdo al artículo 28, literal c) del REGLAMENTO DE SANCIONES, no es pasible de
+subsanación para los fines de lo dispuesto en el literal f) del artículo 27° mencionado, la
+presentación extemporánea de hechos de importancia e información financiera;
+151. Con relación a la declaración voluntaria de la
+comisión de las infracciones y la contribución del infractor para su esclarecimiento,
+establecidos en el artículo 257°, numeral 2, inciso a) del TUO DE LA LPAG y en el artículo
+26°, literales a) y b) del REGLAMENTO DE SANCIONES, se debe señalar que BBVA ST ha
+reconocido su responsabilidad por las infracciones descritas en los literales a), b), e), f),
+g), i), j) y o) del OFICIO DE CARGOS materia de evaluación, de manera expresa y por
+escrito, dentro del plazo otorgado para la presentación de descargos, y de forma precisa,
+concisa, clara, e incondicional, sin expresiones ambiguas o contradictorias, así como no
+ha obstaculizado el esclarecimiento de las mismas; por lo que de acuerdo a lo
+establecido en el referido artículo 26°31, literal a), numeral 1 y cuarto párrafo del mismo
+30
+
+31
+
+“Artículo 257.- Eximentes y atenuantes de responsabilidad por infracciones
+1.- Constituyen condiciones eximentes de la responsabilidad por infracciones las siguientes:
+a) El caso fortuito o la fuerza mayor debidamente comprobada.
+b) Obrar en cumplimiento de un deber legal o el ejercicio legítimo del derecho de defensa.
+c) La incapacidad mental debidamente comprobada por la autoridad competente, siempre que esta afecte la
+aptitud para entender la infracción.
+d) La orden obligatoria de autoridad competente, expedida en ejercicio de sus funciones.
+e) El error inducido por la Administración o por disposición administrativa confusa o ilegal.
+f) La subsanación voluntaria por parte del posible sancionado del acto u omisión imputado como constitutivo de
+infracción administrativa, con anterioridad a la notificación de la imputación de cargos a que se refiere el inciso
+3) del artículo 235.
+2.- Constituyen condición es atenuantes de la responsabilidad por infracciones las siguientes:
+a) Si iniciado un procedimiento administrativo sancionador el infractor reconoce su responsabilidad de forma
+expresa y por escrito.
+En los casos en que la sanción aplicable sea una multa esta se reduce hasta un monto no menor de la mitad de
+su importe.
+b) Otros que se establezcan por norma especial.”
+“Artículo 26.- ATENUANTES DE RESPONSABILIDAD
+Constituyen condiciones atenuantes de responsabilidad por infracciones las siguientes:
+
+Página 34 de 38
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+artículo, correspondería reducir el monto de la multa aplicable en un cincuenta por ciento
+(50%) para cada una de las infracciones reconocidas;
+152. En tal sentido, considerando lo expuesto
+anteriormente, y que el presente procedimiento sancionador está relacionado con
+infracciones cuya determinación y probanza es objetiva sobre la base de una fecha
+límite en la cual se tiene que presentar la información, además que la detección de la
+misma es evidenciada como resultado de las actividades de supervisión y control que
+realiza la SMV de manera continua respecto del cumplimiento de la presentación
+oportuna de información dispuesta por la LMV, el REGLAMENTO, las NORMAS, las
+NORMAS APROBADAS POR LA RESOLUCIÓN 52-2020 y el RHI; corresponde aplicar la
+reducción del 50% en la multa a imponer a BBVA ST respecto a las infracciones
+reconocidas, de acuerdo con lo establecido en el artículo 26°, inciso a), numeral 1 del
+REGLAMENTO DE SANCIONES, por lo que se reduce la sanción de multa determinada de
+12.189 UIT a 8.2365 UIT, equivalente a S/ 34,715.70 (Treinta y cuatro mil setecientos
+quince y 70/100 Soles);
+Estando a lo dispuesto por el artículo 32°, numeral 17, del
+Reglamento de Organización y Funciones de la SMV, aprobado por Decreto Supremo
+Nº 216-2011-EF y sus modificatorias, así como a los CRITERIOS DE SANCIÓN y su
+modificatoria;
+RESUELVE:
+Artículo 1º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 18 de marzo del 2019, referido a la convocatoria a la Asamblea General de Titulares
+de los Certificados de Participación del “Primer Programa de Certificados de
+Participación FIBRA Prime” del FIBRA PRIME.
+Artículo 2º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 29 de abril del 2019, referido a la designación de Caipo y Asociados S. Civil de R.L.
+como sociedad auditora de BBVA ST para el ejercicio 2019.
+Artículo 3º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 29 de abril 2019, referido a la ratificación del señor Javier Balbin Buckley como
+presidente del directorio de BBVA ST.
+a)
+Reconocimiento de responsabilidad del infractor de forma expresa y por escrito, una vez iniciado el
+procedimiento administrativo sancionador.
+Cuando la sanción aplicable sea una multa, ésta se reduce, teniendo en cuenta lo siguiente:
+1. Si el reconocimiento de la infracción se presenta dentro del plazo otorgado para la presentación de descargos,
+el monto de reducción será de cincuenta por ciento (50%).
+(…)
+El reconocimiento de responsabilidad respecto a una infracción debe efectuarse de forma precisa, concisa, clara,
+expresa e incondicional, y no debe contener expresiones ambiguas o contradictorias; caso contrario, no se entenderá
+como un reconocimiento. De presentarse descargos, a pesar de haber efectuado un reconocimiento de
+responsabilidad, se entenderá como un no reconocimiento, procediendo la autoridad a evaluar los descargos”.
+
+Página 35 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Artículo 4º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 29 de abril del 2019, referido a la designación o inscripción del señor Ignacio
+Fernandez Palomero Morales como nuevo miembro del directorio de BBVA ST.
+Artículo 5º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 16 de mayo del 2019, referido a la comunicación de la inscripción en Registros
+Públicos de la modificación parcial de estatuto social de BBVA ST relativo al acuerdo de
+cambio de razón social de “Continental Sociedad Titulizadora S.A.” a “BBVA Sociedad
+Titulizadora S.A.”
+Artículo 6º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 10 de julio de 2019, referido al informe de clasificación de riesgo del “Primer
+Programa de Certificados de Participación FIBRA Prime” del FIBRA PRIME.
+Artículo 7º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente los estados financieros
+intermedios individuales del patrimonio fideicometido FIBRA PRIME correspondientes
+al tercer trimestre del ejercicio 2019.
+Artículo 8º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 26 de diciembre de 2019, referido a la publicación y aclaración de una Nota
+Periodística vinculada a la operatividad del patrimonio fideicometido FIBRA PRIME.
+Artículo 9º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 10 de marzo de 2020, referido al registro de la tercera actualización, por variación
+fundamental, del Prospecto Marco correspondiente al “Primer Programa de Emisión de
+Certificados de Participación FIBRA PRIME” del patrimonio fideicometido FIBRA PRIME
+en el Registro Público del Mercado de Valores.
+Artículo 10º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 29 de mayo del 2020, referido al informe de clasificación de riesgo del Primer
+Programa de Certificados de Participación del patrimonio fideicometido FIBRA Prime.
+Artículo 11º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+
+Página 36 de 38
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 9 de julio del 2020, referido a la convocatoria a la Asamblea Especial No Presencial
+de los fideicomisarios correspondientes a la Primera Emisión del Segundo Programa de
+Bonos de Titulización de Cuentas por Cobrar de Los Portales S.A. – Negocio
+Inmobiliario.
+Artículo 12º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 9 de julio 2020, referido a la convocatoria a la Asamblea Especial No Presencial de
+los fideicomisarios correspondientes a la Segunda Emisión del Segundo Programa de
+Bonos de Titulización de Cuentas por Cobrar de Los Portales S.A. – Negocio
+Inmobiliario.
+Artículo 13º.- Declarar que BBVA Sociedad Titulizadora
+S.A. ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no presentado oportunamente el hecho de importancia del 20
+de enero de 2021, referido a la rectificación de emisión de certificados de participación
+y consecuente cambio en el capital del FIBRA PRIME.
+Artículo 14º.- Declarar que BBVA Sociedad Titulizadora
+S.A. no ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 23 de julio de 2020, referido a los acuerdos adoptados en la Asamblea Especial No
+Presencial de los fideicomisarios correspondientes a la Segunda Emisión del Segundo
+Programa de Bonos de Titulización de Cuentas por Cobrar de Los Portales S.A. –
+Negocio Inmobiliario, de acuerdo con lo señalado en la parte considerativa de la
+presente resolución; y, en consecuencia proceder al archivo del presente procedimiento
+administrativo sancionador en este extremo.
+Artículo 15º.- Declarar que BBVA Sociedad Titulizadora
+S.A. no ha incurrido en una (1) infracción de naturaleza leve tipificada en el Anexo I,
+numeral 3, inciso 3.1 del Reglamento de Sanciones, aprobado por la Resolución SMV
+N° 035-2018-SMV/01, por no haber presentado oportunamente el hecho de importancia
+del 25 de noviembre de 2020, referido a la comunicación de la inscripción en Registros
+Públicos de la segunda y tercera modificación al Acto Constitutivo del FIBRA PRIME y
+Contrato Marco de Emisión, de acuerdo con lo señalado en la parte considerativa de la
+presente resolución; y, en consecuencia proceder al archivo del presente procedimiento
+administrativo sancionador en este extremo.
+Artículo 16º.- Sancionar a BBVA Sociedad Titulizadora
+S.A. con una multa de 8.2365 UIT, equivalente a S/ 34,715.70 (Treinta y cuatro mil
+setecientos quince y 70/100 Soles), por lo dispuesto en los artículos 1°, 2°, 3°, 4°, 5°,
+6°, 7°, 8°, 9°, 10°, 11°, 12°, y 13° de la presente resolución.
+Artículo 17º.- La presente resolución no agota la vía
+administrativa, salvo que sea consentida, pudiendo ser impugnada ante la
+Superintendencia Adjunta de Supervisión Prudencial mediante la interposición del
+recurso de reconsideración, presentado ante la misma, dentro del plazo de quince (15)
+días hábiles contados a partir del día siguiente de su notificación.
+
+Página 37 de 38
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Artículo 18º.- En el caso de que la presente resolución no
+sea objeto de impugnación mediante recurso de reconsideración en el plazo de quince
+(15) días hábiles de notificada y quede consentida, deberá ser publicada en el Portal de
+la Superintendencia del Mercado de Valores, en observancia de lo dispuesto por el
+numeral 1, artículo 7º de la Política sobre difusión de proyectos normativos, normas
+legales de carácter general, agenda regulatoria y otros actos administrativos de la SMV,
+aprobadas por Resolución SMV Nº 014-2014-SMV/01 y su modificatoria, y por lo
+dispuesto en el artículo 14° del Reglamento de Sanciones, aprobado por Resolución
+SMV N° 035-2018-SMV/01.
+Artículo 19º.- Transcribir la presente resolución a BBVA
+Sociedad Titulizadora S.A.
+Regístrese, comuníquese y publíquese.
+
+Omar Gutiérrez Ochoa
+Superintendente Adjunto
+Superintendencia Adjunta de Supervisión Prudencial
+
+Página 38 de 38
+
+

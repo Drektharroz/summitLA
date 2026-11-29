@@ -1,0 +1,1486 @@
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Resolución de Superintendente
+Nº 020-2023-SMV/02
+Lima, 20 de marzo de 2023
+El Superintendente del Mercado de Valores
+VISTOS:
+El Expediente Nº 2021008327 que contiene, entre otros, el
+recurso de apelación interpuesto por Exsa S.A., (en adelante, “Exsa”), contra la
+Resolución de Superintendencia Adjunta SMV N° 034-2022-SMV/11, (en adelante, la
+Resolución de Sanción), el Informe N° 245-2023-SMV/06 emitido por la Oficina de
+Asesoría Jurídica (en adelante, el “Informe Legal”), así como el escrito de alegatos de
+Exsa; y realizado el informe oral por parte de los representantes de Exsa;
+CONSIDERANDO:
+Que, mediante la Resolución de Sanción, el
+Superintendente Adjunto de Supervisión de Conductas de Mercados sancionó a Exsa
+con una multa de cincuenta (50) UIT, por haber incurrido en dos infracciones graves,
+dos infracciones muy graves y dos infracciones leves, de acuerdo al siguiente orden:
+a) No comunicó a la Superintendencia del Mercado de Valores - SMV el inicio del
+proceso de due diligence realizado por Corporación Breca S.A.C. (accionista
+controlador de Breca Soluciones de Voladura S.A.) a Exsa S.A., infringiendo lo
+dispuesto en el numeral 2.10, inciso 2 del Anexo I del Reglamento de Sanciones,
+aprobado por Resolución SMV N° 035-2018-SMV/01 (en adelante, el
+“Reglamento de Sanciones”);
+b) No comunicó a la SMV el inicio del proceso de due diligence realizado por Orica
+Limited (accionista controlador de Orica Mining Services Perú S.A.) a Exsa S.A.,
+infringiendo lo dispuesto en el numeral 2.10, inciso 2 del Anexo I del Reglamento
+de Sanciones;
+c) Presentó a la SMV información inexacta en el hecho reservado comunicado el
+28 de enero de 2020 respecto a la oferta no vinculante de Orica Limited para
+adquirir de manera directa o indirecta la participación de Breca Soluciones de
+Voladura S.A. en Exsa (en adelante, la “Transacción”), infringiendo lo dispuesto
+en el numeral 1.4, inciso 1 del Anexo I del Reglamento de Sanciones;
+d) Presentó a la SMV información inexacta en el hecho de importancia del 29 de
+mayo de 2020, en el que informó respecto a la orden de compra abierta (OCA)
+instruida por Orica Mining Services Perú S.A. (en adelante, “Orica Perú”),
+infringiendo lo dispuesto en el numeral 1.4, inciso 1 del Anexo I del Reglamento
+de Sanciones;
+
+1
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+e) Presentó a la SMV información incompleta en el hecho de importancia del 30 de
+abril de 2020, en el cual informó el precio que se pagó en el marco del contrato
+de compraventa de acciones por el cual Orica Perú adquirió Exsa S.A.,
+infringiendo lo dispuesto en el numeral 3.1 del inciso 3 del Anexo I del
+Reglamento de Sanciones; y,
+f)
+
+Presentó a la SMV información fuera del plazo establecido respecto al
+conocimiento de planes en el cambio de su unidad de control y las negociaciones
+en curso, infringiendo lo dispuesto en el numeral 3.1 del inciso 3 del Anexo I del
+Reglamento de Sanciones.
+
+Que, mediante escrito presentado el 6 de mayo de 2022,
+Exsa interpuso recurso de apelación contra la Resolución de Sanción, cuestionando la
+comisión de las infracciones de naturaleza muy grave señaladas en los incisos c) y d)
+del considerando anterior y solicitando que respecto a dicho extremo se declaren
+infundados los cargos formulados en su contra, procediéndose a imponerle una sanción
+por la comisión de las demás infracciones de naturaleza grave y leve, cuya comisión ha
+reconocido en anteriores escritos, previa aplicación del concurso de infracciones
+respectivo y de los criterios de sanción;
+Que, por escrito remitido el 27 de febrero de 2023, Exsa
+presentó sus alegatos sobre el Informe Legal emitido por la Oficina de Asesoría Jurídica,
+solicitando además que el informe oral de sus representantes se realice de manera
+virtual;
+Que, el 7 de marzo de 2023 se realizó, de manera virtual,
+el informe oral por parte de los representantes de Exsa ante el Superintendente del
+Mercado de Valores;
+ARGUMENTOS DE DEFENSA DE EXSA
+Que, a continuación se exponen de forma sucinta los
+argumentos contenidos en el recurso de apelación interpuesto por Exsa, su escrito de
+alegatos, así como los señalados en el informe oral realizado por sus representantes:
+A. Respecto a la presentación de información inexacta en el hecho reservado del
+28 de enero de 2020.
+Que, Exsa señala que la inexactitud que le imputa la
+Superintendencia Adjunta de Supervisión de Conductas de Mercado (en adelante, la
+“SASCM”) por el hecho reservado del 28 de enero de 2020, referido a la oferta no
+vinculante de Orica Limited (en adelante, el “Hecho Reservado”), se circunscribe en el
+siguiente extracto de dicha solicitud:
+“Debe considerarse que el indicado proceso se encuentra en una etapa
+inicial de evaluación, y la posibilidad real de su continuación y conclusión
+resultan aún muy inciertas. Por la misma razón, los resultados que pudieran
+derivarse de la Oferta son, a la fecha, impredecibles.”
+
+2
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, Exsa agrega que la SASCM ha concluido luego de
+evaluar la evidencia del caso, que:
+“(…) Exsa conoció de los planes de Orica Limited, mucho antes del 28 de
+enero de 2020, periodo en el que se llevaron a cabo diversas reuniones en
+las que participaron representantes de Orica Limited, Orica Perú y la propia
+Exsa, representada por su entonces Gerente General y que, por lo tanto, el
+proceso de compraventa de acciones no se encontraba en una etapa inicial
+de evaluación y menos aún, que la posibilidad real de su continuación y
+conclusión, al 28 de enero de 2020, resultaban ser inciertas, sin embargo,
+ello fue afirmado por Exsa en su hecho de importancia reservado del 28 de
+enero de 2020, por lo que brindó información inexacta a la SMV;1”
+Que, al respecto, Exsa indica que lo sostenido por la
+SASCM se fundamenta en una interpretación errada del numeral 9.2 del artículo 9 del
+Reglamento de Hechos de Importancia e Información Reservada, aprobado por
+Resolución SMV N° 005-2014-SMV/01 (en adelante, Reglamento de Hechos de
+Importancia):
+“Artículo 9.- Oportunidad para informar los hechos de importancia
+(:..)
+9.2. Se presume que un Emisor tiene conocimiento de un hecho de
+importancia referido a él cuando dicho hecho se origina en su propia
+organización o accionista de control; cuando es comunicado o informado
+de la ocurrencia del hecho o es un hecho que se ha divulgado o difundido
+públicamente. Adicionalmente, se considera que un Emisor tiene
+conocimiento de un hecho de importancia referido a él que se origina en la
+entidad controladora de su grupo económico, cuando existen indicios
+razonables de que sus principales funcionarios han tomado conocimiento del
+hecho o si razonablemente el Emisor pudo conocerlo. (Negritas agregadas).”
+Que, Exsa sostiene que en base a lo señalado en el citado
+artículo, la SASCM concluye que respecto de la oferta no vinculante de Orica Limited,
+Exsa tenía el mismo conocimiento del desarrollo de dicha transacción que su accionista
+controlador Breca Soluciones de Voladura S.A. (en adelante, “Breca Soluciones”) o el
+grupo económico Breca, al cual se dirigía la oferta de Orica Limited para adquirir su
+participación en Exsa;
+Que, Exsa indica que el error de la SASCM parte de
+interpretar la presunción señalada en el numeral 9.2 del artículo 9 del Reglamento de
+Hechos de Importancia de una manera absoluta y sin admitir prueba en contrario, lo
+cual, además de ser contraria al derecho, es incongruente con las presunciones de
+acceso a información privilegiada señaladas en la Ley del Mercado de Valores – LMV,
+Decreto Legislativo N° 861, que sí admiten la prueba en contrario;
+
+1
+
+Página 50 de la Resolución de Sanción.
+
+3
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, Exsa señala que la interpretación de la SASCM se
+limita a la primera oración del numeral 9.2 en evaluación, ignorando el sentido del
+párrafo en su conjunto. En efecto, agrega que la interpretación sostenida por la SASCM
+vaciaría de contenido lo indicado en la segunda oración del numeral 9.2 antes citado,
+debido a que no tendría sentido que la norma establezca criterios concretos que deben
+verificarse para llegar a la conclusión de que el emisor tiene conocimiento de la
+información referida a él que se origina en la entidad controladora de su grupo
+económico, como que los principales funcionarios del emisor han tomado conocimiento
+del hecho en cuestión o si razonablemente el emisor pudo conocerlo;
+Que, en este sentido, Exsa indica que las presunciones,
+por naturaleza, admiten prueba en contrario, independientemente de que el texto de la
+norma señale “salvo prueba en contrario”. Por el contrario, Exsa sostiene que las
+presunciones de carácter absoluto deben decirlo expresamente. Exsa agrega que
+interpretar que, por defecto, las presunciones legales no admiten prueba en contrario
+atenta directamente contra el derecho de defensa de los administrados;
+Que, además, Exsa señala que la interpretación que
+realiza la SASCM no tiene relación con la información contenida en el hecho reservado,
+pues indica que lo que sucede en este tipo de transacciones es que el accionista
+controlador que busca vender su participación y el potencial comprador, desean
+mantener la confidencialidad de la operación, ya que revelar la misma podría generar
+inestabilidad en los órganos de administración de la sociedad objetivo, por lo que ésta
+es informada de la transacción en una fecha lo más cercana al cierra de la misma;
+Que, Exsa agrega que no niega que no haya tomado
+conocimiento alguno de la Transacción, pues claramente su principal funcionario tenía
+conocimiento de que se estaba realizando los respectivos procesos de due diligence de
+cara a una potencial venta de acciones, que significaría un cambio en la unidad de
+control de la compañía, sin embargo, no se puede presumir, sin admitir prueba en
+contrario, que Exsa tenía exactamente el mismo nivel de conocimiento respecto a la
+Transacción que sus accionistas controladores;
+Que, al respecto, Exsa indica que existen actos en el
+marco de la negociación de la Transacción para cuya ejecución no se necesitaba de la
+participación de Exsa y que, por tanto, ni en abstracto ni en el caso en concreto requieren
+de su conocimiento, como vendría a ser, por ejemplo, el contenido de las ofertas,
+vinculantes o no, que se cursen entre comprador y vendedor;
+Que, en su escrito de alegatos así como en el informe oral
+de sus representes, Exsa señala que respecto a la presunción contenida en el numeral
+9.2 del artículo del Reglamento de Hechos e Importancia, el Informe Legal no se
+pronuncia expresamente respecto de la naturaleza de dicha presunción, limitándose a
+afirmar que las evidencias presentadas por la SASCM son suficientes para demostrar la
+comisión de la infracción, independientemente de la aplicación de dicha presunción;
+Que, Exsa agrega que en las operaciones de compraventa
+de una compañía, existen diferentes roles y diferentes niveles de acceso a la
+información según el rol que cada parte desempeña. En ese sentido, señala que el rol
+de Exsa en la Transacción se limitaba a su colaboración con el due diligence que se
+realizaba de la compañía, por lo que antes del envío del hecho reservado del 28 de
+
+4
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+enero de 2020, el conocimiento de Exsa sobre la Transacción debe limitarse a todo lo
+vinculado a dicho due diligence y a la existencia de negociaciones para una potencial
+compra. Sin embargo, Exsa indica que no puede extenderse su conocimiento a todos
+los aspectos de la Transacción en su conjunto;
+Que, por otro lado, Exsa alega que la SMV realiza una
+interpretación errada del lenguaje empleado en el hecho reservado del 28 de enero de
+2020. En ese sentido, indica que en el párrafo 125 de la Resolución de Sanción se
+señala para justificar la configuración de la infracción que:
+“(…) se evidenció que, al 28 de enero de 2020, las negociaciones para
+adquirir el control del Emisor, no se encontraba en: « (…) una etapa inicial
+de evaluación, y la posibilidad real de su continuación y conclusión resultan
+aún muy inciertas. Por la misma razón, los resultados que pudieran
+derivarse de la Oferta son, a la fecha, impredecibles.», como de manera
+inexacta se informó expresamente en el citado hecho reservado del 28 de
+enero de 2020;”
+Que, al respecto, Exsa sostiene que en su solicitud de
+hecho reservado del 28 de enero de 2020 nunca utilizó el término “negociaciones”; así,
+Exsa señala que en el hecho reservado no se afirma que las negociaciones hayan
+estado en una etapa inicial sino que se afirma que lo que se encontraba en etapa inicial
+era el proceso de venta que se iniciaría a partir, específicamente, de la oferta de Orica
+Limited, en la que se ofrecía una precio concreto a pagar por las acciones de Breca
+Soluciones en Exsa (binding offer), sin perjuicio de que el proceso de debida diligencia
+y las negociaciones en general de otros aspectos comerciales que, coadyuvan a poder
+formular la oferta, se encontraban más avanzadas a dicha fecha. Debe agregarse, que
+en el informe oral, los representes de Exsa enfatizaron dicha argumentación, indicando
+que el proceso de venta se iniciaba recién con la presentación del binding offer;
+Que, conforme a lo anterior, Exsa concluye que no
+presentó información inexacta en el hecho reservado del 28 de enero de 2020, ya que
+lo afirmado en esa comunicación sí se condice con la realidad, dado que el proceso de
+venta y su evaluación recién se iniciaba con la oferta de Orica Limited, es decir, dicho
+proceso se encontraba en una etapa inicial, sin que esto implique desconocer o negar
+la existencia de posibles coordinaciones, reuniones, planes o procesos previos.
+Que, asimismo, Exsa indica que la SASCM no solo
+cuestiona que se haya afirmado que el proceso de venta se encontraba “en etapa
+inicial”, sino que también se justifica la sanción en que la compañía haya manifestado
+que la conclusión de la operación era “incierta” y que su resultado era “impredecible”.
+Exsa considera inadmisible que se le atribuya una inexactitud por usar dicho lenguaje,
+debido a que desde el punto de vista de un emisor, que no se encuentra negociando
+directamente los términos de la operación, no tiene el mismo nivel de acceso a la
+información, y no puede garantizarse, ni mucho menos sugerirse, que existe certeza
+respecto al cierre de la compra;
+Que, Exsa también señala que en ningún momento ha
+indicado que los cargos que se le han imputado se basen únicamente en lo comunicado
+en el Hecho Reservado, o que su fundamento se reduzca al poco tiempo transcurrido
+entre la comunicación del mismo y la suscripción del contrato de compraventa o que no
+
+5
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+se hayan evaluado otros hechos que evidencien que existieron negociaciones previas
+relacionadas a la Transacción, conforme se sostiene en el considerando 126, numerales
+(ii) y (iii) de la Resolución de Sanción;
+Que, en ese sentido, Exsa ha reconocido expresamente la
+existencia de actos previos, como la realización de los correspondientes due diligence,
+que estaban dirigidos a ejecutar una posible adquisición de la compañía por alguna
+entidad del grupo económico de Orica Limited. Sin embargo, lo que cuestiona es que en
+base a dichos hechos se pretenda atribuir a Exsa un conocimiento mayor al que
+efectivamente tenía y, como consecuencia de ello, justificar que el Hecho Reservado
+contenía información inexacta;
+Que, finalmente, Exsa señala que contra el argumento
+referido al tiempo transcurrido entre la comunicación del Hecho Reservado y la
+suscripción del contrato de compraventa, ha formulado sus descargos en los numerales
+1.17, 1.18 y 1.19 de su escrito de alegatos, los cuales desvirtúan el cargo en dicho
+extremo, sin pretender, como sugiere la Resolución de Sanción, que para Exsa ello es
+suficiente para desvirtuar en su integridad el cargo formulado en su contra, para lo cual
+la compañía ha indicado argumentos adicionales que también deben ser
+adecuadamente valorados;
+B. Respecto a la presentación de información inexacta en el hecho de importancia
+del 29 de mayo de 2020
+Que, Exsa indica que la Resolución de Sanción hace
+referencia a la existencia de tres (3) inexactitudes en el hecho de importancia del 29 de
+mayo de 2020 (en adelante, el “Hecho de Importancia”):
+a) El Hecho de Importancia omitió hacer referencia a la Oferta Pública de
+Adquisición – OPA, que Orica Perú se encontraba obligada a realizar sobre
+las acciones comunes de Exsa, habiéndose hecho referencia únicamente
+a las Ofertas Públicas de Compra por Exclusión y la Oferta Pública de
+Redención – OPR sobre las acciones de inversión de dicha compañía.
+Asimismo, el hecho de importancia del 25 de mayo de 2020 no es suficiente
+para clarificar dicha omisión, ya que la misma pudo haber llevado a inferir
+erróneamente a los accionistas que la SMV había otorgado la excepción
+solicita por Exsa y Orica Perú para realizar una Oferta Pública de Compra
+por Exclusión en lugar de una OPA.
+b) El Hecho de Importancia señala que “una” entidad valorizadora determinará
+el precio de las ofertas públicas a las que se hace referencia en dicho
+comunicado, cuando debió haber hecho referencia al menos a tres (3)
+entidades valorizadoras, es decir, una (1) por cada oferta (siendo que en la
+OPR incluso podía participar una cuarta a pedido de los titulares de esos
+valores). Dicha omisión podía llevar a inferir que la SMV había otorgado la
+excepción solicitada por Exsa y Orica Perú referida a que sea solo una
+entidad valorizadora la encargada de determinar los precios mínimos de las
+ofertas que realizaría Orica Perú.
+
+6
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+c) El Hecho de Importancia señala que la entidad valorizadora podía
+determinar un precio “diferente” para las ofertas que realizaría Orica Perú
+que el ofrecido en la Oferta de Compra Abierta (OCA), dando a entender
+que el precio podría ser mayor o menor que el ofrecido por Orica Perú en
+la OCA.
+Que, en relación con la omisión a la referencia de la OPA,
+Exsa señala que la SASCM no ha tomado en cuenta dos (2) elementos que hacen que
+el Hecho de Importancia sea exacto a la fecha en que fue difundido: i) la mención al
+inicio del texto al hecho de importancia publicado el 25 de mayo de 2020 y, ii) el uso de
+la palabra “planean realizar”. En ese sentido, agrega que la mención al inicio del texto
+del hecho de importancia del 25 de mayo de 2020, implica que el texto siguiente es una
+paráfrasis o resumen del hecho de importancia de dicha fecha. En ese sentido, lo
+indicado en el hecho de importancia del 29 de mayo de 2020 materia de cuestionamiento
+no puede leerse de manera aislada de la información difundida en el hecho de
+importancia del 25 de mayo de 2020;
+Que, Exsa agrega que en el hecho de importancia del 25
+de mayo se señala expresamente que tanto ésta como Orica Perú, presentaron el 20 de
+mayo de 2020 una solicitud de excepción al Directorio de la SMV y que la consecuencia
+de dicha solicitud podría ser, sujeto a lo que decidiera el Directorio de la SMV, la
+sustitución de la OPA que debía formular Orica Perú, por mandato legal y, según ya se
+había anunciado en anteriores hecho de importancia, por una OPC;
+Que, Exsa indica que en línea con el criterio adoptado en
+la Resolución de Superintendente N° 027-2021-SMV/02, los hechos de importancia que
+se encuentren estrechamente vinculados no pueden leerse de manera asilada para
+determinar si hubo o no información inexacta, lo cual es aplicable al presente caso, ya
+que incluso en el Hecho de Importancia se hizo referencia expresa al hecho de
+importancia del 25 de mayo de 2020;
+Que, Exsa agrega que en el Hecho de Importancia se
+utilizó la palabra “planean realizar”, lo que significa que las ofertas que se describen a
+continuación de dichas palabras son aquellas que la compañía y Orica Perú tenía entre
+sus planes y objetivos realizar, no habiéndose indicado en ningún momento que serían
+las únicas a realizar o que la SMV autorizó que se realizarían únicamente dichas ofertas;
+Que, por otro lado, en relación con la afirmación de la
+SASCM de que, del texto del Hecho de Importancia los inversionistas podían inferir
+equivocadamente que la SMV había otorgado la excepción para reemplazar la
+obligatoriedad de realizar una OPA por una OPC, Exsa considera que la misma no
+resulta razonable por los siguientes motivos:
+a) Conforme se ha señalado, en ningún momento Exsa afirma que las ofertas
+que se indican en el Hecho de Importancia serán las únicas que se realizarán
+o que la SMV ha resuelto y/o aprobado su solicitud de excepción. Asimismo,
+entre el hecho de importancia del 25 de mayo de 2020 y el Hecho de
+Importancia, hay solo tres (3) días de diferencia, en los cuales no hubo ninguna
+información adicional de la compañía que sugiera que el pedido de excepción
+había sido resuelto.
+
+7
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+b) Cualquier análisis en abstracto que se haga sobre la interpretación que harían
+los inversionistas o el mercado de la información contenida en el Hecho de
+Importancia, debe realizarse en base al estándar del inversionista razonable o
+sensato, desarrollado en varias resoluciones por parte del Tribunal
+Administrativo de la SMV.
+c) No se ha tomado conocimiento de que algún accionista o inversionista haya
+efectivamente interpretado lo que señala la SASCM, por lo que no hay
+evidencia que demuestre que se haya presentado dicha supuesta confusión.
+d) La OCA se ingresó en la Rueda de Bolsa de la Bolsa de Valores de Lima –
+BVL, lo que implica la necesaria intervención de sociedades agentes de bolsa
+cuyo deber es asesorar a sus comitentes. Debido a esto, en el negado
+supuesto que se haya presentado la confusión señalada por la SASCM, ésta
+pudo haber sido disipada por las sociedades agentes de bolsa
+correspondientes, que tienen un conocimiento especializado del mercado de
+valores.
+Que, en su escrito de alegatos, Exsa reafirma que ni la
+SASCM ni la OAJ han aportado pruebas que permitan concluir que un inversionista
+sensato podría inferir, a partir de la información difundida al mercado, que su solicitud
+de excepción para reemplazar la OPA que estaba obligado a realizar Orica Perú por una
+OPC había resuelto favorablemente, más aún cuando Exsa en ningún momento lo había
+señalado. En ese sentido, agrega que la administración debe probar aquello que alega,
+de lo contraría se estaría vulnerando la presunción de inocencia del administrado;
+Que, conforme a lo anterior, Exsa alega que: i) no recibió
+ninguna consulta de sus accionistas o algún tercero solicitando aclarar el Hecho de
+Importancia, y ii) no recibió ningún oficio de la SMV o de la BVL, solicitando aclarar el
+Hecho de Importancia en su oportunidad;
+Que, con relación a la mención de “una” entidad
+valorizadora señalada en el Hecho de Importancia, Exsa señala que utilizó dicho
+lenguaje de manera general a efectos de hacer referencia a que sería una entidad
+valorizadora, según corresponda de acuerdo al marco normativo aplicable a las
+respectivas ofertas, y no Orica Perú o la propia Exsa, la que determinaría el precio
+mínimo aplicable;
+Que, Exsa agrega que en ningún momento señaló que
+“una sola valorizadora” o “una entidad valorizadora para todas las ofertas” sería la que
+fije el precio mínimo aplicable, por el contrario, el lenguaje que utilizó permite interpretar
+que se refiere a una entidad valorizadora para cada oferta, según corresponda. Además,
+en el hecho de importancia del 25 de mayo de 2020 se hace referencia a “los informes
+de valorización correspondientes en el marco de tales ofertas”, haciéndose referencia
+de manera plural a los informes de valorización, por lo que es difícil argumentar que el
+mercado haya entendido que sólo una entidad valorizadora intervendría en la ofertas
+que realizarían Exsa y Orica Perú;
+Que, asimismo, el argumento de la SASCM de que dicha
+información pudo dar a entender a los inversionistas de que la SMV había aceptado la
+solicitud de excepción de Exsa y Orica Perú para la designación de una única entidad
+
+8
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+valorizadora para todas las ofertas que se tenían planeado realizar, no resulta posible
+ya que dicha parte de la solicitud no fue difundida al mercado, siendo que sólo se informa
+la parte referida a que se sustituya la obligación de realizar una OPA por una OPC sobre
+las acciones comunes de Exsa;
+Que, respecto a que el precio que determinase la entidad
+valorizadora para las ofertas que realizaría Orica Perú, podía ser diferente al precio
+ofrecido en la OCA, y que esto podía llevar a confusión de que el precio ofrecido en la
+futura OPA que debía realizar Orica Perú, podía ser menor que el precio ofrecido en la
+OCA, Exsa señala que en dicha oferta se ofreció un precio de S/ 2.25, tanto por sus
+acciones comunes como por sus acciones de inversión. En este sentido, agrega que si
+bien Orica Perú había ofrecido voluntariamente un precio idéntico para las acciones
+comunes y las acciones de inversión de Exsa, legalmente esto no era obligatorio, por lo
+que el precio de S/ 2.25 por acción no resultaba un precio mínimo de observancia
+obligatoria para la OPC o la OPR que Orica Perú planeaba realizar sobre las acciones
+de inversión de Exsa;
+Que, Exsa agrega que en el Hecho de Importancia la
+palabra “diferente” es empleada en la misma oración donde se hace referencia a todas
+las ofertas que planeaba realizar de forma general, lo que incluye a las acciones de
+inversión, siendo que en el caso de una oferta pública sobre acciones de inversión, el
+precio no se encuentra condicionado por el precio pagado previamente por las acciones
+comunes, por lo que el uso de la palabra “diferente” no resulta inexacto;
+Que, Exsa alega que en el supuesto negado de que se
+considere que se debió dar información más detallada sobre cada oferta de manera
+individual, no haber hecho dicha distinción no es materia del presente procedimiento
+administrativo sancionador, ni se ha imputado en el marco del mismo que se haya
+presentado información incompleta (infracción leve);
+Que, Exsa indica que en el caso de las acciones comunes
+sí resultaba aplicable lo establecido en el artículo 48 del Reglamento de Oferta Pública
+de Adquisición y de Compra de Valores por Exclusión, aprobado por Resolución
+CONASEV N° 009-2006-EF/94.10 (en adelante, el “Reglamento OPA”). Sin embargo,
+Exsa señala que en el caso de la OCA, se informó al mercado que el precio final
+anunciado el 30 de abril de 2020 se encontraba sujeto a ajustes posteriores al cierre de
+dicha adquisición;
+Que, Exsa indica que los ajustes señalados en el párrafo
+anterior fueron anunciados e informados como hechos de importancia de fecha 15 de
+mayo, 1 de junio, 2 de setiembre y 8 de setiembre de 2020 y se derivaron de cambios
+en los niveles de deuda neta y capital de trabajo de la compañía (debido a que el precio
+inicial fue calculado en base a estimación financieras que debían ser confirmadas
+posteriormente).
+Que, Exsa agrega que, según lo explicado en el hecho de
+importancia del 2 de setiembre de 2020, aclarado por el hecho de importancia del 8 de
+setiembre de 2020, el precio final pagado en la Transacción se redujo de S/ 2.25 a S/
+2.24 por acción. Al ser dicho precio de S/ 2.24 el precio final pagado por Orica Perú a
+los accionistas controladores de Exsa en el marco de la Transacción, este era el precio
+
+9
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+mínimo a ser ofrecido posteriormente en la OPA, por lo que la entidad valorizadora sí
+podía determinar un precio inferior al originalmente indicado en la OCA (S/ 2.25);
+Que, debido a esta posibilidad y a los ajustes que podían
+darse al precio de S/ 2.25 ofrecido originalmente en el marco de la Transacción, Exsa
+consideró que no podía afirmarse categóricamente que el precio de una eventual
+valorización podía ser igual o mayor que el ofrecido en la OCA (S/ 2.25), razón por la
+cual se juzgó por conveniente usar la palabra “diferente”;
+Que, Exsa alega que no está de acuerdo con lo señalado
+en la Resolución de Sanción respecto a que contrariamente a lo señalado en el Hecho
+de Importancia, los accionistas sí hubieran podido reclamar por una diferencia en el
+precio, es decir, en caso de que el precio ofrecido en la OPA hubiera sido mayor que el
+de la OCA. Exsa señala que dicha afirmación carece de sustento y que la Resolución
+de Sanción se limita a citar como argumento el artículo 48 del Reglamento OPA, pero
+no explica por qué un ofrecimiento de compra que es independiente de la OPA, como
+es el caso de la OCA, estaría sujeto a un reclamo posterior en caso de que el precio de
+la OPA resultase mayor;
+Que, en su escrito de alegatos y en el informe oral
+realizado por sus representantes, Exsa sostiene que en los hechos sucedidos con
+posterioridad a la OCA, han demostrado que sí fue necesario utilizar la palabra
+“diferente” para referirse al precio que podía ofrecer Orica Perú a los accionistas de Exsa
+en el marco de la OPC que podría efectuar en sustitución de una OPA, en comparación
+con el precio ofrecido en la OCA;
+Que, en ese sentido, Exsa agrega que la valorización
+efectuada por una entidad independiente seleccionada por la SMV, para la realización
+de la OPA, arrojó un precio por acción inferior al de S/ 2.24 finalmente pagado en la
+Transacción. En consecuencia, correspondía utilizar dicho último valor como precio
+mínimo en el marco de la oferta, el cual es objetivamente inferior al precio de S/ 2.25
+ofrecido en la OCA. Exsa agrega que, únicamente debido al tiempo transcurrido, la
+entidad valorizadora tuvo que aplicar un factor de actualización al precio de S/ 2.24 por
+acción, sin embargo señala que si se compararan ambos valores a valor presente a una
+misma fecha, el precio de la OPA fue inferior (no igual o mayor) al de la OCA;
+Que, finalmente, Exsa señala como un argumento
+transversal a toda su defensa, que la SASCM no ha tenido en cuenta el estándar del
+inversionista sensato para su interpretación del Hecho de Importancia. El inversionista
+sensato, indica, es una persona que tiene cierto conocimiento y experiencia sobre el
+comportamiento del mercado, es suficientemente consciente de sus riesgos y dedica un
+tiempo prudencial a la obtención de información (esto implica la lectura de todos los
+hechos de importancia respectivos). Debido a lo anterior, Exsa rechaza que un
+inversionista sensato hubiera sido capaz de llegar a las conclusiones que, respecto al
+Hecho de Importancia, la SASCM atribuye a Exsa;
+EVALUACIÓN DE LOS ARGUMENTOS DE EXSA
+Que, de la evaluación efectuada, se aprecia que el recurso
+de apelación interpuesto por Exsa cumple con los requisitos establecidos en los artículos
+
+10
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+124, 218, 220 y 221 del TUO LPAG2, dado que fue interpuesto dentro del plazo de
+quince (15) días de notificado el acto administrativo, señala el acto que recurre y se
+encuentra fundamentado;
+A. Respecto a la presentación de información inexacta en el hecho reservado del
+28 de enero de 2020
+Que, debe tenerse en cuenta que, mediante comunicación
+del 28 de enero de 2020, remitido por Exsa a la SMV, ésta señaló que cumplía con
+informar con carácter reservado, que en sesión de su Directorio de la misma fecha,
+había tomado conocimiento de una comunicación remitida por Breca Soluciones —
+quien fuera su accionista controlador en ese momento— indicando que había recibido
+una oferta no vinculante por parte de Orica Limited —sociedad australiana y accionista
+controlador de Orica Perú—, para la adquisición directa o indirecta de su participación
+en Exsa. Asimismo, en dicha comunicación, Breca Soluciones señaló que la oferta sería
+debidamente analizada y podría dar pie a la eventual celebración de un contrato de
+compraventa de acciones;
+Que, asimismo, en relación con la fundamentación para la
+solicitud del hecho reservado señalado en el considerando anterior, Exsa, transcribiendo
+el acuerdo de su directorio del 28 de enero de 2020, señaló:
+“3. Fundamentación del Acuerdo de Reserva.
+El acuerdo de reserva adoptado por el Directorio encuentra justificación
+en el hecho que la existencia de la Oferta y del proceso de venta que
+podría iniciarse a partir de ella constituye información extremadamente
+sensible que, de ser revelada prematuramente, puede tener impacto
+significativo en el precio de las acciones de nuestra empresa y generar
+2
+“Artículo 124.- Requisitos de los escritos
+Todo escrito que se presente ante cualquier entidad debe contener lo siguiente:
+1. Nombres y apellidos completos, domicilio y número de Documento Nacional de Identidad o carné de extranjería del
+administrado, y en su caso, la calidad de representante y de la persona a quien represente.
+2. La expresión concreta de lo pedido, los fundamentos de hecho que lo apoye y, cuando le sea posible, los de derecho.
+3. Lugar, fecha, firma o huella digital, en caso de no saber firmar o estar impedido.
+4. La indicación del órgano, la entidad o la autoridad a la cual es dirigida, entendiéndose por tal, en lo posible, a la
+autoridad de grado más cercano al usuario, según la jerarquía, con competencia para conocerlo y resolverlo.
+5. La dirección del lugar donde se desea recibir las notificaciones del procedimiento, cuando sea diferente al domicilio
+real expuesto en virtud del numeral 1. Este señalamiento de domicilio surte sus efectos desde su indicación y es
+presumido subsistente, mientras no sea comunicado expresamente su cambio.
+6. La relación de los documentos y anexos que acompaña, indicados en el TUPA.
+7. La identificación del expediente de la materia, tratándose de procedimientos ya iniciados.
+
+Artículo 218. Recursos administrativos
+(...)
+218.2 El término para la interposición de los recursos es de quince (15) días perentorios, y deberán resolverse en el
+plazo de treinta (30) días.
+Artículo 220.- Recurso de apelación
+El recurso de apelación se interpondrá cuando la impugnación se sustente en diferente interpretación de las pruebas
+producidas o cuando se trate de cuestiones de puro derecho, debiendo dirigirse a la misma autoridad que expidió el acto
+que se impugna para que eleve lo actuado al superior jerárquico.
+Artículo 221.- Requisitos del recurso
+El escrito del recurso deberá señalar el acto del que se recurre y cumplirá los demás requisitos previstos en el artículo
+124.”
+
+11
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+movimientos especulativos a partir de la falta de certeza respecto a la
+posibilidad de que dicha transacción llegue a concretarse.
+Debe considerarse al respecto que el indicado proceso se encuentra
+en una etapa inicial de evaluación, y la posibilidad real de su
+continuación y conclusión resultan aún muy inciertas. Por la misma
+razón, los resultados que pudieran derivarse de la Oferta son, a la fecha,
+impredecibles.
+(…)» (Subrayado y negritas agregadas).
+Que, teniendo en cuenta lo anterior, así como los
+fundamentos señalados en la Resolución de Sanción respecto a la comisión de la
+infracción y los argumentos de defensa indicados por Exsa en sus escritos de apelación
+y alegatos, así como los señalados en el informe oral realizado por sus representantes,
+este Despacho considera que sí se ha presentado información inexacta a la SMV, en la
+solicitud del hecho reservado del 28 de enero de 2020, debido a las siguientes razones:
+a) Conforme se indica en la Resolución de Sanción, el numeral 9.2 del artículo
+9 del Reglamento de Hechos de Importancia señala que se presume que el
+emisor tiene conocimiento de un hecho de importancia referido a él, que se
+origina en su propia organización o accionista de control o en la entidad
+controladora de su grupo económico:
+“Artículo 9.- Oportunidad para informar los hechos de importancia
+(…)
+9.2. Se presume que un Emisor tiene conocimiento de un hecho
+de importancia referido a él cuando dicho hecho se origina en su
+propia organización o accionista de control; cuando es
+comunicado o informado de la ocurrencia del hecho o es un hecho que
+se ha divulgado o difundido públicamente. Adicionalmente, se
+considera que un Emisor tiene conocimiento de un hecho de
+importancia referido a él que se origina en la entidad controladora
+de su grupo económico, cuando existen indicios razonables de que
+sus principales funcionarios han tomado conocimiento del hecho o si
+razonablemente el Emisor pudo conocerlo.” (Subrayado y negritas
+agregadas).
+De acuerdo a la presunción antes señalada, consideramos correcto lo
+señalado en la Resolución de Sanción respecto a que toda la información
+relacionada con la decisión de venta del accionista controlador de Exsa,
+Breca Soluciones y/o el grupo económico BRECA, se presume que era de
+conocimiento de la propia Exsa, más aún cuando Breca Soluciones tenía un
+control casi total de Exsa, ya que poseía el 98.3% de sus acciones comunes.
+b) Respecto a la aplicación de la presunción antes citada, Exsa ha señalado
+reiteradamente que la misma tiene carácter relativo y no absoluto y que por
+tanto admite la prueba en contrario. Sin embargo, debe señalarse que Exsa
+no ha indicado en documento alguno ni de manera verbal, cuál sería la
+prueba en contrario que, conforme a su propia argumentación, dejaría sin
+efecto la presunción contenida en el numeral 9.2 del artículo 9 del
+Reglamento de Hechos de Importancia, limitándose en señalar que existía
+
+12
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+información sobre la Transacción que su accionista controlador no le informó
+y a la que no tuvo acceso para su conocimiento.
+Cabe destacar que en el informe oral realizado por los representantes de
+Exsa, el Superintendente del Mercado de Valores solicitó se indique cuál
+sería la prueba en contrario que deje sin efecto la presunción señalada en el
+numeral 9.2 del artículo 9 del Reglamento de Hechos de Importancia, que,
+de acuerdo con la opinión de los representantes de Exsa, habría sido
+aplicada de manera incorrecta por parte de la SMV, sin obtenerse respuesta.
+c) En ese sentido, este Despacho considera que los argumentos de defensa de
+Exsa resultan insuficientes, ya que se sostienen solo en sus afirmaciones,
+además existen otros elementos de prueba que permiten apreciar con
+presidencia de dicha presunción, que las negociaciones en curso de la
+Transacción eran de conocimiento de los principales funcionarios de Exsa.
+d) En efecto, debe tenerse en cuenta que la SASCM no fundamenta la
+configuración de la infracción en evaluación, únicamente en la presunción
+contenida en el numeral 9.2 del artículo 9 del Reglamento de Hechos de
+Importancia, conforme lo reconoce la propia Exsa en su escrito de apelación,
+sino que existen otros elementos de prueba que permiten apreciar el
+conocimiento de Exsa sobre la Transacción. En efecto, el nuevo accionista
+controlador indirecto de Exsa, Orica Limited (accionista controlador de Orica
+Perú) en su comunicación del 18 de junio de 2020, informó a la SMV, entre
+otros hechos, los siguientes, los mismos que demuestran una participación
+directa del Gerente General de Exsa en aspectos trascendentales de la
+Transacción como el due diligence3:
+(i)
+
+Desde febrero de 2019 hasta julio de 2019, representantes de Orica
+Limited y del grupo económico BRECA, sostuvieron reuniones no
+vinculantes; coordinaron y realizaron visitas a la planta de Exsa en
+Lurín, a efectos de conocer sobre las operaciones de la sociedad y sus
+activos; todo ello en el marco de una potencial operación de adquisición.
+
+(ii) Luego, sobre la base de las reuniones preliminares, el 11 de setiembre
+de 2019, Orica Limited suscribió el documento denominado
+«Confidentiality Agreement» con Corporación Breca (del grupo
+económico BRECA), la cual suscribió dicho contrato en nombre y en
+representación de Breca Soluciones y sus afiliadas.
+(iii) El 15 de setiembre de 2019, Orica Limited recibió por parte de Bank of
+America Merrill Lynch (en adelante, BAML), asesor financiero del grupo
+económico BRECA, un «Confidential Information Memorandum»
+(Memorándum de Información Confidencial). Asimismo, ha señalado
+que en virtud de dicho memorándum, BAML requirió a Orica Limited
+expresar su interés en adquirir la Participación Breca en Exsa mediante
+una oferta no vinculante.
+
+3
+
+Debe tenerse en cuenta que la relación de hechos que a continuación se detallan, se encuentran señalados en el
+considerando 123 de la Resolución de Sanción.
+
+13
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+(iv) El 1 de octubre de 2019 —en palabras de Orica Limited— se inició el
+proceso de venta de manera formal con una reunión preparatoria de
+debida diligencia (due diligence), en las oficinas de Exsa, la cual incluyó
+la revisión del «Confidential Information Memorandum» entre
+representantes de ambas partes, incluyendo sus asesores legales en el
+proceso de la adquisición.
+(v) El 14 de octubre de 2019, Orica Limited envió a BAML una oferta
+indicativa no vinculante para adquirir el 100% de las acciones que Breca
+Soluciones, Minsur S.A. y Futura Consorcio Inmobiliaria S.A. mantenían
+en Exsa. Asimismo, se ha señalado que dicha oferta estaba sujeta a la
+culminación satisfactoria del proceso de due diligence, acordar la
+documentación correspondiente, obtener los consentimientos de
+terceros necesarios y a la aprobación final del Directorio de Orica
+Limited.
+(vi) El 28 de octubre de 2019, Orica Limited conjuntamente con sus
+asesores legales, ambientales, financieros, tributarios y otros inició un
+proceso de due diligence de Exsa y las compañías de su grupo.
+(vii) El 17 de diciembre de 2019, Orica Limited remitió al grupo económico
+BRECA por intermedio de BAML una versión revisada de la carta de
+intención no vinculante, indicando que el precio a ser pagado por las
+acciones de Exsa se mantenía respecto de la oferta indicativa no
+vinculante del 14 de octubre de 2019, así como que la oferta final
+solamente sería remitida después que los ítems pendientes del due
+diligence fueran resueltos y el Directorio de Orica Limited lo aprobará,
+lo cual estaba estimado que sucedería en enero de 2020.
+(viii) El 27 de enero de 2020, Orica Limited remitió una carta de intención no
+vinculante final al gerente general de Breca Soluciones para adquirir
+directa e indirectamente las acciones de ésta en Exsa. El precio ofrecido
+en esta carta confirmaba las cartas de intención no vinculante previas,
+sujeto a un acuerdo sobre los términos comerciales y la aprobación del
+Directorio de Orica Limited. No se enviaron ofertas adicionales por parte
+de Orica Limited al grupo económico BRECA después de esta fecha.
+(ix) El 28 de enero de 2020, Exsa comunicó a la SMV, con carácter de hecho
+reservado, la comunicación recibida por su accionista controlador Breca
+Soluciones sobre haber recibido una oferta no vinculante por parte de
+Orica Limited.
+e) En ese sentido, se puede apreciar que las negociaciones para adquirir la
+participación de Breca Soluciones en Exsa por parte de Orica Limited se
+realizaron varios meses antes del 28 de enero de 2020 y que a dicha fecha
+la Transacción se encontraba bastante avanzada, existiendo ya una oferta
+en firme (sujeta a la aprobación del Directorio de la ofertante), luego de haber
+realizado el respectivo due diligence de Exsa. Asimismo, conforme se señala
+en la Resolución de Sanción, del listado de reuniones que fue enviado por
+Orica Limited conjuntamente con su comunicación del 18 de junio de 2020,
+
+14
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+dicha compañía dio cuenta de hasta veinticuatro (24) reuniones que se
+llevaron a cabo entre el 22 de febrero de 2019 al 28 de enero de 2020, diez
+(10) de las cuales se realizaron en las oficinas de Exsa y con presencia de
+su entonces Gerente General, el señor Mario Matuk Chijner.
+f)
+
+Conforme a lo anterior, además de la presunción contenida en el numeral 9.2
+del artículo 9 del Reglamento de Hechos de Importancia, existe evidencia
+que demuestra que diversas reuniones para la negociación de la Transacción
+se realizaron en las oficinas de Exsa y que contaron con la presencia del
+principal funcionario ejecutivo (Gerente General) de dicha empresa. Por
+tanto, de los elementos de prueba antes enumerados puede concluirse, con
+prescindencia de la presunción contenida en el numeral 9.2 del artículo 9 del
+Reglamento de Hechos de Importancia, que Exsa tenía conocimiento directo
+de las negociaciones que venían realizándose para la adquisición por parte
+de Orica Perú de la participación accionaria de Breca Soluciones en Exsa,
+esto es, de la Transacción, mucho tiempo antes de la remisión del Hecho
+Reservado.
+Cabe señalar que contra las evidencias antes señaladas, se tiene sólo las
+afirmaciones de Exsa de que hubo información que su accionista controlador
+no le informó. Sin embargo, aceptar dicha argumentación vaciaría de
+contenido a la presunción señalada en el numeral 9.2 del artículo 9 del
+Reglamento de Hechos de Importancia, ya que conforme se señala en la
+Resolución de Sanción, bastaría que el emisor alegará dicho
+desconocimiento para eximirse de su responsabilidad y de informar al
+mercado, aduciendo simplemente que lo que hace su accionista controlador
+respecto de él, no es de su conocimiento.
+
+g) Adicionalmente, debe tenerse en cuenta, conforme se señala en la
+Resolución de Sanción, que con anterioridad a la solicitud del hecho
+reservado del 28 de enero de 2020, Exsa no había difundido como hecho de
+importancia, y tampoco había comunicado a la SMV como un hecho
+reservado, ninguna información, acto o hecho directamente relacionado con
+la Transacción. La propia Exsa ha aceptado en el presente procedimiento
+administrativo sancionador, la comisión de dos infracciones relacionadas a
+no informar a la SMV el inicio de los procesos de due diligence realizados por
+Orica Limited y Breca Soluciones sobre la compañía.
+Conforme a lo anterior, teniendo en cuenta que Exsa ya había incumplido con
+presentar información a la SMV relacionada con la Transacción, debía tener
+una mayor diligencia en la información que presentaba en su solicitud de
+hecho reservado del 28 de enero de 2020. Sin embargo, a pesar de esto,
+Exsa presentó información inexacta en dicha solicitud, pues hizo referencia
+a que las negociaciones relacionadas con la Transacción se encontraban en
+etapa inicial, lo que no se ajustaba a la realidad teniendo que a dicha fecha
+ya se habían realizado diversos actos para el cierre de la misma, como
+suscripción de acuerdos de confidencialidad, ofertas previas no vinculantes,
+due diligence, entre otros.
+
+15
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+h) Exsa ha señalado que nunca afirmó que las negociaciones relacionadas con
+la Transacción se encontraban en una etapa inicial, sino que lo que se
+encontraba en etapa inicial era el proceso de venta que se iniciaría,
+específicamente, a partir de la oferta de Orica Limited en la que se ofrecía un
+precio concreto a pagar por las acciones de Breca Soluciones (binding offer),
+sin perjuicio de que el proceso de due diligence y las negociaciones en
+general sobre otros aspectos comerciales, se encontraban más avanzadas.
+Al respecto, este Despacho considera que la argumentación de Exsa en este
+punto carece de fundamento ya que buscaría aislar del proceso de venta de
+una compañía, etapas relevantes como el due diligence de la sociedad
+objetivo, relevancia de la cual Exsa era consciente, ya que ha reconocido en
+el presente procedimiento administrativo sancionador, la comisión de la
+infracción referida a no informar a la SMV del inicio de los procesos de due
+diligence relacionados con la Transacción, la misma que califica como una
+infracción de naturaleza grave.
+Asimismo, contrariamente a lo afirmado por Exsa, Orica Limited en su
+comunicación a la SMV del 18 de junio del 2020, antes señalada, indicó que
+el 1 de octubre de 2019 se inició el proceso de venta de manera formal con
+una reunión preparatoria de debida diligencia (due diligence), en las oficinas
+de Exsa, la cual incluyó la revisión del «Confidential Information
+Memorandum» entre representantes de ambas partes, incluyendo sus
+asesores legales en el proceso de la adquisición.
+Sin perjuicio de lo anterior, este Despacho considera necesario hacer
+referencia a lo señalado respecto a los binding offer (ofertas vinculantes) en
+la Resolución de Superintendencia Adjunta N° 069-2019-SMV/11 (página
+16), recogida posteriormente por la Resolución de Superintendente N° 0092022-SMV/02:
+“Es posible considerar que en una etapa inicial y muy incipiente de
+negociación puede ocurrir que todavía no exista una materialidad o la
+posibilidad de una capacidad de influencia significativa o trascendencia.
+Sin embargo, esto no ocurre en la presentación de ofertas vinculantes
+(binding offer) puesto que aun cuando esta oferta se encuentre sujeta a
+condicionantes o presupuestos del postor, el REGLAMENTO DE HECHOS
+DE IMPORTANCIA, como hemos advertido previamente, comprende y
+considera la posibilidad de la divulgación de un hecho de importancia
+consistente en una negociación en curso en la cual ocurra un evento
+que esté sujeto a la autorización, aprobación o ratificación de un tercero.
+Incluso esta obligación alcanza a las decisiones o acuerdos bajo
+condición suspensiva.”. Subrayado agregado.
+i)
+
+Por otro lado, debe tenerse en cuenta que luego de apenas tres (3) semanas
+de la solicitud a la SMV del hecho reservado del 28 de enero de 2020, Exsa,
+mediante hecho de importancia difundido el 18 de febrero de 2020
+(Expediente N° 2020006653), comunicó que en esa misma fecha había sido
+informado que su accionista controlador, Breca Soluciones, había suscrito un
+
+16
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+contrato de compraventa, por el cual transferiría la totalidad de sus acciones
+representativas del capital social a favor de Orica Perú.
+En ese sentido, puede apreciarse de lo anterior que, contrariamente a lo
+informado por Exsa a la SMV el 28 de enero de 2020, el proceso de venta de
+las acciones de Breca Soluciones no se encontraba en una etapa inicial de
+evaluación o que la posibilidad real de su continuación y conclusión
+resultaban aún muy ciertas. Como puede apreciarse, el lenguaje utilizado por
+Exsa no se condice con la realidad de la Transacción a dicha fecha, ya que
+el mismo podía llevar a pensar que la oferta remitida a Breca Soluciones se
+trataba de una oferta inicial de compra, cuando las ofertas iniciales ya se
+habían remitido varios meses antes, e incluso ya se había realizado el due
+diligence que, precisamente en las operaciones de fusiones y adquisiciones
+de empresas (M&A por sus siglas en inglés), tiene como finalidad determinar,
+entre otras, los posibles ajustes que deben realizarse al precio final de
+compra. Así, respecto a dicho proceso Aguirre Vidaurre señala que:
+“El Due Diligence de adquisición jugará un rol crítico en el proceso de
+M&A, ya que a través de él se obtendrá una “fotografía” del target que
+no sólo revelará posibles ajustes al precio base, sino que también
+determinará o cuantificará contingencias o situaciones que podrían
+frustrar la adquisición (…)
+Si las partes están de acuerdo con los resultados del Due Diligence,
+los ajustes del valor referencial y las retenciones del precio en la
+cuenta escrow, en esta última etapa del proceso de adquisición, se
+suscribirán todos los documentos necesarios para perfeccionar la
+transferencia del target y el comprador tomará el control de la empresa
+adquirida4”. (Subrayado agregado)
+j) En este sentido, contrariamente a lo señalado por Exsa, no puede
+desconocerse que el plazo de solo tres (3) semanas desde que se informa a
+la SMV el hecho reservado relacionado con la Transacción y el cierre final de
+la misma, resulta un elemento adicional de prueba que permite apreciar que
+al momento de la solicitud del Hecho Reservado, la Transacción se
+encontraba en una etapa avanzada, casi final, más aún si se tiene en cuenta
+que la Transacción involucraba un monto total de US$ 203 millones5.
+Además, a la fecha en que se informó el Hecho Reservado (28 de enero de
+2020), ya se habían suscritos los respectivos acuerdos de confidencialidad
+respectivos, se habían remitido precios iniciales de venta y
+fundamentalmente, se habían realizado los due diligence correspondientes,
+por lo que el precio final de Orica Limited al que se hace referencia en el hecho
+reservado del 28 de enero de 2020, no se trataba de un precio inicial o base,
+sino de un precio al que se había llegado luego de todo un proceso de revisión
+de los activos, pasivos, contingencias y operaciones de Exsa.
+4
+
+AGUIRRE VIDAURRE, Walter. “Etapas de una adquisición empresarial desde la óptica del comprador y el impacto de
+la Ley de Control de Fusiones & Adquisiciones”. EDM – Revista de Actualidad Mercantil N° 6, Lima, 2019, pp. 20 y 22.
+5
+Conforme es informado por Exsa en el hecho de importancia del 18 de febrero de 2020: “(…) considerando un valor
+de empresa de Exsa y subsidiarias ascendentes a US$ 203,000,000.00, sujeto a determinados ajustes contractuales
+que serán efectuados en la fecha de cierre.”
+
+17
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+C. Respecto a la presentación de información inexacta en el hecho de
+importancia del 29 de mayo de 2020
+Que, respecto a la omisión de la mención de la oferta
+pública de adquisición en el Hecho de Importancia, Exsa señala que dicha comunicación
+debe leerse de manera conjunta con el hecho de importancia del 25 de mayo de 2020,
+en el que sí hace referencia a la oferta pública de adquisición que se encontraba
+pendiente de realizar por parte de Orica Perú. Al respecto, debe tenerse en cuenta que
+en el hecho de importancia del 25 de mayo de 2020, Exsa señala, entre otros, que:
+“(…)
+
+2. Aprobar el deslistado de las acciones comunes con derecho a voto y
+acciones de inversión emitidas por Exsa del Registro de Valores de la Bolsa de
+Valores de Lima, así como su exclusión del Registro Público del Mercado de
+Valores. En relación a este punto, también se aprobó que la Oferta Pública de
+Compra por Exclusión sobre las acciones comunes con derecho a voto, sería
+efectuada por el accionista Orica Mining Services Peru S.A. en caso su solicitud
+al Directorio de la Superintendencia del Mercado de Valores para efectuar tal
+oferta en sustitución de una Oferta Pública de Adquisición sea resuelta
+favorablemente. Caso contrario, sería Exsa la sociedad que efectuaría las
+correspondientes Ofertas Públicas de Compra por Exclusión sobre ambos tipos
+de acciones.
+(…)
+Respecto a los planes de Exsa en relación al deslistado y exclusión de sus
+valores, la compañía aclara al mercado que su plan es efectuar la Oferta
+Pública de Compra por Exclusión sobre acciones de inversión y la Oferta de
+Redención a la que alude el numeral 3 anterior de manera simultánea a la
+Oferta Pública de Compra por Exclusión sobre acciones comunes con derecho
+a voto a ser efectuada por Orica Mining Services Peru S.A., en sustitución de
+una Oferta Pública de Adquisición. (…). Sin embargo, la conveniencia, el orden
+y momento de efectuar estas ofertas serán reevaluados una vez que se
+obtenga el pronunciamiento correspondiente del Directorio de la
+Superintendencia del Mercado de Valores respecto a la solicitud de excepción
+mencionada en el numeral 2 anterior, la misma que Exsa y Orica Mining
+Services Peru S.A. presentaron conjuntamente con fecha 20 de mayo de 2020.”
+(…).”.
+Que, conforme puede apreciarse del texto citado del hecho
+de importancia difundido por Exsa el 25 de mayo de 2020, la compañía no se refiere
+directamente a la obligación de realizar una OPA por parte de Orica Limited, sino que
+alude a ésta de manera indirecta, haciendo referencia a la solicitud de excepción
+solicitada a la SMV para realizar una OPC sobre las acciones comunes de Exsa, en
+lugar de una OPA;
+Que, en ese sentido, en opinión de la SMV,
+contrariamente a lo sostenido por Exsa, la difusión del hecho de importancia del 25 de
+mayo 2020, obligaba a que la compañía actúe con mayor diligencia respecto a la
+
+18
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+información que difundiera al mercado sobre las ofertas que tenía pensando realizar
+conjuntamente con Orica Perú, en especial respecto a la OPA, ya que previamente se
+había informado al mercado sobre la existencia de una solicitud de excepción para
+reemplazar la obligación de realizar una OPA por una OPC.
+Que, debido a lo anterior, este Despacho concuerda con lo
+señalado en el Informe N° 719-2021-SMV/11.2 emitido por la Intendencia General de
+Cumplimiento Conductas, que evalúa los argumentos de defensa indicados por Exsa en
+la primera instancia administrativa, respecto a que los accionistas que hubieran seguido
+de cerca los hechos de importancia en los que se daba cuenta de la Transacción, de un
+lectura de lo informado en el Hecho de Importancia, pudieron haber inferido
+erróneamente que la SMV ya había concedido la excepción a Exsa y Orica Perú de
+reemplazar la OPA por una OPC sobre las acciones comunes de Exsa, cuando esto no
+había sucedido en la realidad, pues la solicitud de excepción se encontraba pendiente
+de respuesta;
+Que, debe tenerse en cuenta que el argumento de Exsa
+referido a que la inferencia señalada en el párrafo anterior no era posible debido a que
+sólo había transcurrido tres (3) días desde la difusión de ambos hechos de importancia,
+y que, por tanto, era un tiempo muy corto para que los inversionistas consideren que la
+SMV ya había resuelto su pedido de excepción, no resulta atendible dado que implicaría
+suponer lo que los inversionistas pudieran considerar, de manera subjetiva, como un
+plazo prudente para la resolución de dicha solicitud en particular, cuando la obligación
+del emisor es presentar la información contenida en los hechos de importancia en un
+lenguaje claro y transparente, evitando la posibilidad de ambigüedades o posibles
+confusiones que puedan llevar a error a los inversionistas, lo que este Despacho
+considera que no se cumplió en el Hecho de Importancia, ya que se omitió señalar la
+obligación de Orica Perú de realizar una OPA, más aún cuando previamente se había
+informado de la existencia de una solicitud de excepción para reemplazar dicha oferta
+por una OPC sobre las acciones de Exsa, solicitud que, como se ha indicado, aún no
+había sido resuelta;
+Que, asimismo, respecto al argumento de Exsa referido a
+que en el Hecho de Importancia, únicamente señaló las ofertas que tanto ella como
+Orica Perú tenían en sus planes6 y objetivos realizar, no habiéndose indicado en ningún
+momento que serían las únicas que realizaría o que la SMV autorizó que se realizarían
+únicamente dichas ofertas, este Despacho considera que el mismo resulta insuficiente
+para descartar la comisión de la infracción en este extremo, ya que como se ha
+señalado, Exsa debía actuar con mayor diligencia respecto a la información que
+difundiera sobre la OPA a la que se encontraba obligada a realizar Orica Perú, ya que
+previamente había informado al mercado sobre una solicitud para reemplazar la misma
+por una OPC, por lo que una omisión a la OPA, como ocurrió en el Hecho de
+Importancia, podía llevar a confusión a un inversionista razonable de que dicha oferta
+no se realizaría por haberse otorgado la solicitud de excepción por parte de la SMV;
+
+6
+
+Debe tenerse en cuenta además que respecto a la OPA no resulta exacto señalar que Orica Perú “planeaba” realizar
+dicha oferta, ya que la realización de ésta era de obligatorio cumplimiento, teniendo en cuenta que Orica Perú había
+adquirido el control sobre Exsa. Sin embargo, teniendo en cuenta que esta no fue una materia imputada inicialmente en
+el Oficio de Cargos a Exsa, no será de evaluación en esta etapa recursiva.
+
+19
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, debe tenerse en cuenta que el hecho de que ningún
+accionista haya presentado un reclamo ante la SMV, tampoco exime de responsabilidad
+a Exsa, ya que la infracción de difusión de información inexacta se configura desde el
+momento en que se difunde dicha información inexacta al mercado,
+independientemente de que exista o no un reclamo concreto por parte de uno o más
+inversionistas. De la misma manera, el hecho de que las sociedades agentes de bolsa
+puedan asesorar a sus comitentes en la realización de sus operaciones, tampoco exime
+a Exsa de su responsabilidad de difundir información inexacta al mercado, por cuanto
+dicha obligación es independiente de los asesores con los que puedan contar o no los
+inversionistas a los que se dirige la comunicación;
+Que, debe señalarse que el tipo infractor por el que se
+sanciona a Exsa en este extremo, contenido en el numeral 1.4, inciso 1 del Anexo I del
+Reglamento de Sanciones, se encuentra referido a divulgar información inexacta al
+mercado, por lo que la SMV debe evaluar objetivamente si el Hecho de Importancia
+difundido por Exsa contiene o no información inexacta, independientemente de que
+algún accionista o inversionista haya presentado un reclamo o una denuncia por un daño
+concreto, lo que en todo caso, de existir, debe ser evaluado al momento de determinar
+la sanción a imponer, pero no para definir la configuración de la infracción;
+Que, por otro lado, con relación a la inexactitud contenida
+en el Hecho de Importancia por haberse señalado que “una entidad valorizadora sería
+quien fije el precio mínimo aplicable”, debe tenerse en cuenta que de acuerdo con la
+información contenida en los hechos de importancia difundidos por la propia Exsa, el 27
+de febrero y 25 de mayo de 2020, los accionistas habían sido informados que se tendrían
+que realizar hasta cuatro (4) ofertas públicas, siendo éstas: (1) la OPA posterior sobre
+las acciones comunes de Exsa; (2) la OPC por exclusión sobre las acciones comunes
+de Exsa; (3) la OPC por exclusión sobre las acciones de inversión de Exsa; y, (4) la
+OPR sobre las acciones de inversión de EXSA;
+Que, conforme a lo anterior y sobre la base de lo previsto
+en la normativa aplicable, correspondía la designación de, al menos, tres (3) entidades
+valorizadoras para la OPA posterior, las OPC sobre acciones comunes y de inversión y
+la OPR de acciones de inversión, siendo que incluso en este último caso podía contarse
+con la participación de una cuarta entidad valorizadora, a pedido del emisor o de los
+titulares de las acciones de inversión, conforme al artículo 7 de la Ley N° 28739, Ley
+que promueve el Canje o Redención de las Acciones de Inversión7;
+Que, no obstante lo anterior, si bien la información
+difundida por Exsa en el Hecho de Importancia podría, bajo una lectura literal,
+considerarse que no fue exacta, este Despacho considera que es posible también
+asumir que no existió tal inexactitud, esto último considerando que el vocablo
+valorizadora, alude no al número de valorizadoras que participarían de las ofertas sino
+a una referencia general, tomando en cuenta además que no se aprecia la intención de
+Exsa de generar confusión en los accionistas. Debido a estas razones, este Despacho
+7
+
+“Artículo 7 ° .- DETERMINACIÓN DE VALOR DE CANJE O REDENCIÓN PARA LA OFERTA
+El valor de canje o redención es determinado en función a lo siguiente:
+(…)
+2. Después de la primera valorización y antes de cerrar la Oferta, a pedido de la empresa o de los titulares accionistas
+de inversión, CONASEV podrá designar a otra entidad valorizadora (…).
+(…):”
+
+20
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+considera atendible el argumento de Exsa referido a que utilizó dicho lenguaje para
+hacer referencia a que sería una entidad valorizadora externa la que fije el precio mínimo
+de cada oferta y no ella misma u Orica Perú;
+Que, asimismo, debe tenerse en cuenta, como
+efectivamente señala Exsa, que la solicitud de excepción a la SMV para que sea una
+sola la entidad valorizadora la que fije el precio mínimo en las ofertas que realizarían
+Orica y Exsa, no había sido difundido al mercado, por lo que no podía generarse
+confusión respecto a este punto en los accionistas por la referencia a “una entidad
+valorizadora”, utilizada por Exsa;
+Que, respecto a la afirmación contenida en el Hecho de
+Importancia de que la entidad valorizadora podía determinar un precio “diferente” para
+las ofertas que realizaría Orica Perú que el ofrecido en la Oferta de Compra Abierta
+(OCA), resulta atendible el argumento de Exsa referido a que: i) informó al mercado que
+el precio pagado en la Transacción se encontraba sujeto ajustes post-cierre de la
+operación8, y ii) el informe final presentado por la valorizadora determinó que el precio
+mínimo para la realización de la OPA fue de S/ 2.24 por acción común9, el mismo que
+producto del ajuste del tiempo transcurrido entre la fecha en la que se genera la
+obligación de la OPA y la presentación del informe final de valorización, se estableció
+en S/ 2.27 por acción común de Exsa;
+Que, en ese sentido, no resulta adecuado sostener que
+Exsa debió señalar en el Hecho de Importancia que el precio determinado por la entidad
+valorizadora sería igual o mayor que el ofrecido en la OCA;
+Que, sin perjuicio de lo anterior, resulta pertinente tener
+presente que en relación con este tipo de operaciones realizadas por los emisores en la
+rueda de bolsa (sobre recompra de sus acciones y otros), la Resolución de
+Superintendente N° 007-2021-SMV/02, vigente desde el 27 de enero de 2021, modificó
+el inciso b) del artículo 16 del Reglamento de Operaciones en Rueda de Bolsa de la
+Bolsa de Valores de Lima, aprobado por Resolución Conasev N° 021-99-EF/94.10,
+prohibiendo “la difusión de cualquier tipo de información o aviso sobre las propuestas,
+los comitentes o las Sociedades, aun cuando dichas propuestas deriven o sean
+consecuencia de acuerdos societarios u otros.”. En ese sentido, salvo algunas
+excepciones, actualmente se encuentra prohibida la difusión de información sobre
+propuestas de compra como la contenida en la OCA;
+Que, conforme a lo anterior, corresponde ponderar la
+sanción que debe imponerse a Exsa S.A., teniendo en cuenta que su recurso de
+apelación ha sido determinado fundado en parte, respecto a la presentación de
+información inexacta en el hecho de importancia del 29 de mayo de 2020, únicamente
+respecto a: i) haber señalado que una entidad valorizadora determinaría el precio de las
+ofertas públicas a las que se hace referencia en dicho comunicado, y ii) que la entidad
+valorizadora podía determinar un precio diferente al de la OCA;
+
+8
+
+Esto se aprecia de los Hechos de Importancia difundidos por Exsa el 18 de febrero, 30 de abril y el 15 de mayo de 2020,
+los mismos que se informaron con anterioridad al aviso de la OCA, publicado el 29 de mayo de 2020.
+9
+Debe tenerse en cuenta que el informe de valorización del 6 de enero de 2021, realizado por Alkia Capital S.A.C. ha
+sido difundido al mercado de manera pública.
+
+21
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, luego de una evaluación de la Sección V de la
+Resolución de Sanción, referido a la Determinación de la Sanción, este Despacho si
+bien reconoce la prohibición de la reforma in peius, la cual de conformidad con lo
+establecido por el Tribunal Constitucional también resulta de aplicación en sede
+administrativa (STC N° 1803-2004-AA/TC)10, es de opinión que la multa a imponer a
+Exsa por la comisión de las infracciones debió ser superior a las cincuenta (50) UIT que
+se le impusieron, teniendo en cuenta la comisión de seis (6) infracciones, dos de ellas
+de naturaleza muy grave, a las que conforme al artículo 33 del Reglamento de
+Sanciones corresponde una multa no menor de cincuenta (50) UIT y hasta setecientas
+(700) UIT o exclusión del valor del RPMV, dos (2) infracciones graves y dos (2)
+infracciones leves11; además de que, conforme se reconoce en la Resolución de
+Sanción, la presentación de información veraz, suficiente y oportuna por parte de los
+emisores de valores inscritos en el RPMV constituye una obligación fundamental en la
+transparencia del mercado de valores, pues con ello se busca garantizar que los
+participantes del mercado realicen sus decisiones de inversión adecuadamente
+informados;
+Que, no obstante lo anterior, en atención a que se
+consideran atendibles algunos argumentos expuestos por Exsa; así como ponderando
+los criterios de sanción desarrollados en la Resolución de Sanción, relacionados con la
+no existencia de reincidencia en la comisión de la infracción ni de beneficio ilegalmente
+obtenido, este Despacho considera razonable reducir la multa impuesta a cuarenta y
+ocho (48) UIT, en aplicación de lo señalado en el último párrafo del artículo 25 del
+Reglamento de Sanciones12; y,
+Estando a lo dispuesto por el numeral 26 del artículo 12°
+del Reglamento de Organización y Funciones de la SMV, aprobado por Decreto
+Supremo N° 216-2011-EF;
+RESUELVE:
+Artículo 1°.- Declarar fundado en parte el recurso de
+apelación interpuesto por Exsa S.A. contra la Resolución de Superintendencia Adjunta
+SMV N° 034-2022-SMV/11, solo respecto a la infracción referida a las inexactitudes
+contenidas en el Hecho de Importancia del 29 de mayo de 2020, y únicamente en los
+10
+
+”La prohibición de la reforma peyorativa o reformado in peius, como suele denominar la doctrina, es una garantía
+implícita en nuestro texto constitucional que forma parte del debido proceso judicial (cf Exp No. 1918-2002-HC/TC) y está
+orientada precisamente a salvaguardar el ejercicio del derecho de recurrir la decisión en una segunda instancia sin que
+dicho ejercicio implique correr un riesgo mayor de que se aumente la sanción y haya establecido un sistema de recursos
+para su impugnación
+(…)
+En este sentido, este Tribunal declara que la garantía constitucional de la prohibición de reforma peyorativa in peius debe
+entenderse como una garantía que proyecta sus efectos también en el procedimiento administrativo sancionador y, en
+general, en todo procedimiento donde el Estado ejercite su poder de sanción y haya establecido un sistema de recursos
+pare su impugnación.”
+11
+Sin perjuicio de la aplicación de lo señalado en el artículo 29 del Reglamento de Sanciones, conforme se indica en la
+Resolución de Sanción.
+12
+“Artículo 25.- CRITERIOS DE SANCIÓN
+(…)
+Cuando, de la evaluación de los criterios antes mencionados, se advierta que no existe proporcionalidad entre la sanción
+a imponer y los hechos imputados, por excepción y mediante resolución fundamentada, se puede imponer una sanción
+correspondiente a una clasificación inferior a la prevista.”
+
+22
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+extremos de: i) haber señalado que una entidad valorizadora determinaría el precio de
+las ofertas públicas a las que se hace referencia en dicho comunicado, y ii) que la
+valorizadora podía determinar un precio diferente al de la OCA.
+Artículo 2°.- Confirmar la Resolución de Superintendencia
+Adjunta SMV N° 034-2022-SMV/11 en los extremos que determina que Exsa S.A. ha
+incurrido en la comisión de las siguientes infracciones:
+(i)
+
+No comunicó a la SMV el inicio del proceso de due diligence realizado por
+Corporación Breca S.A.C. (accionista controlador de Breca Soluciones) a Exsa
+S.A., infringiendo lo dispuesto en el 2.10, inciso 2 del Anexo I del Reglamento de
+Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01;
+
+(ii) No comunicó a la SMV el inicio del proceso de due diligence realizado por Orica
+Limited (accionista controlador de Orica Mining Services Perú S.A.) a Exsa S.A.,
+infringiendo lo dispuesto en el 2.10, inciso 2 del Anexo I del Reglamento de
+Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01;
+(iii) Presentó a la SMV información inexacta en el hecho reservado comunicado el 28
+de enero de 2020, infringiendo lo dispuesto en el numeral 1.4, inciso 1 del Anexo
+I del Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018SMV/01, únicamente en el extremo de haber omitió hacer referencia a la Oferta
+Pública de Adquisición – OPA, que Orica Perú se encontraba obligada a realizar
+sobre las acciones comunes de Exsa;
+(iv) Presentó a la SMV información inexacta en el hecho de importancia del 29 de
+mayo de 2020, en el que informó respecto a la orden de compra abierta (OCA)
+instruida por Orica Mining Services Perú S.A., infringiendo lo dispuesto en el
+numeral 1.4, inciso 1 del Anexo I del Reglamento de Sanciones, aprobado por
+Resolución SMV N° 035-2018-SMV/01, aprobado por Resolución SMV N° 0352018-SMV/01;
+(v) Presentó a la SMV información incompleta en el hecho de importancia del 30 de
+abril de 2020, en el cual informó el precio que se pagó en el marco del contrato de
+compraventa de acciones por el cual Orica Mining Services Perú S.A. adquirió
+Exsa S.A., infringiendo lo dispuesto en el numeral 3.1 del inciso 3 del Anexo I del
+Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01;
+(vi) Presentó a la SMV información fuera del plazo establecido respecto al
+conocimiento de planes en el cambio de su unidad de control y las negociaciones
+en curso, infringiendo lo dispuesto en el numeral 3.1 del inciso 3 del Anexo I del
+Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01.
+Artículo 3°.- Reformar lo dispuesto en el artículo 2° de la
+Resolución de Superintendencia Adjunta SMV N° 034-2022-SMV/11, teniendo en
+cuenta lo señalado en los considerandos de la presente resolución, sancionando a Exsa
+S.A. con una multa de cuarenta y ocho (48) UIT vigentes al momento de la comisión de
+los hechos, equivalente a S/ 206,400.00 (Doscientos seis mil cuatrocientos y 00/100
+Soles), por la comisión de las infracciones señaladas en el artículo 2° de la presente
+resolución.
+
+23
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Artículo 4º.- Dar por agotada la vía administrativa.
+Artículo 5°.- Transcribir la presente resolución a Exsa S.A.
+resolución en el Portal
+(https://www.smv.gob.pe).
+
+Artículo 6°.- Disponer la publicación de la presente
+de la Superintendencia del Mercado de Valores
+
+Regístrese, comuníquese y publíquese
+
+José Manuel Peschiera Rebagliati
+Superintendente del Mercado de Valores
+
+24
+
+

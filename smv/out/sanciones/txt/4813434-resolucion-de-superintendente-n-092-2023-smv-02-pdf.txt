@@ -1,0 +1,1459 @@
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Resolución de Superintendente
+Nº 092-2023-SMV/02
+Lima, 3 de noviembre de 2023
+La Superintendente del Mercado de Valores
+VISTOS:
+El Expediente N° 2022004514 y el Informe N° 1417-2023SMV/06 emitido por la Oficina de Asesoría Jurídica, así como el escrito de alegatos
+presentado por la Empresa Regional de Servicio Público de Electricidad Electronorte
+Medio S.A. – HIDRANDINA S.A.;
+CONSIDERANDO:
+Que, mediante Resolución de Superintendencia Adjunta
+SMV N° 092-2022-SMV/11, en adelante, la RESOLUCIÓN, se sancionó a Empresa
+Regional de Servicio Público de Electricidad Electronorte Medio S.A. – HIDRANDINA
+S.A., en adelante HIDRANDINA, entre otros, con una multa de 10 UIT equivalente a
+S/ 43,000.00 (Cuarenta y Tres Mil y 00/100 Soles) por haber incurrido en una (1)
+infracción de naturaleza grave tipificada en el inciso 2.10, del numeral 2 del Anexo I del
+Reglamento de Sanciones, aprobado por Resolución SMV Nº 035-2018-SMV/01, en
+adelante REGLAMENTO DE SANCIONES, por no comunicar como hecho de importancia la
+fecha de inicio del trabajo de auditoría para el ejercicio 2020;
+Que, con escrito presentado el 12 de octubre de 2022,
+HIDRANDINA interpuso recurso de apelación contra la RESOLUCIÓN;
+Que, mediante Informe N° 1417-2023-SMV/06 del 20 de
+octubre de 2023, en adelante, el INFORME, la Oficina de Asesoría Jurídica emitió opinión
+sobre el recurso de apelación de HIDRANDINA;
+Que, el 30 de octubre de 2023, HIDRANDINA presentó sus
+alegatos, en adelante ALEGATOS, sobre el INFORME;
+I.
+
+DEL MARCO LEGAL
+
+Que, a continuación se expone el marco normativo
+aplicable al caso bajo análisis:
+Que, La Ley del Mercado de Valores, en adelante LMV,
+establece:
+“Artículo 28.- Hechos de Importancia
+El registro de un determinado valor o programa de emisión
+acarrea para su emisor la obligación de informar a CONASEV y, en su caso, a la bolsa
+respectiva o entidad responsable de la conducción del mecanismo centralizado, de los
+hechos de importancia, incluyendo las negociaciones en curso, sobre sí mismo, el valor
+
+1
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+y la oferta que de éste se haga, así como la de divulgar tales hechos en forma veraz,
+suficiente y oportuna. La información debe ser proporcionada a dichas instituciones y
+divulgada tan pronto como el hecho ocurra o el emisor tome conocimiento del mismo,
+según sea el caso.
+La importancia de un hecho se mide por la influencia que
+pueda ejercer sobre un inversionista sensato para modificar su decisión de invertir o no
+en el valor.”
+Que, el Reglamento de Información Financiera y Manual
+de Preparación de Información Financiera, aprobado Resolución CONASEV Nº 103-99EF/94.10 y sus modificatorias, en adelante REGLAMENTO DE INFORMACIÓN FINANCIERA,
+dispone lo siguiente:
+“Artículo 38°.- Plazo para la designación de los
+auditores
+Las empresas obligadas a presentar información
+financiera auditada, deben comunicar, como hecho de importancia, la designación de
+sus auditores independientes a más tardar el 30 de junio de cada año. De igual manera
+deberán comunicar como hecho de importancia la fecha en la que se iniciará el trabajo
+de auditoría.
+Las empresas emisoras cuya designación de auditores
+independientes, dependa de la Contraloría General de la República, deben informar
+como hecho de importancia la designación de sus auditores independientes en la
+oportunidad en que tomen conocimiento de dicha designación, así como la fecha en que
+iniciará el trabajo de auditoría. (…)”.
+Que, el Reglamento de Hechos de Importancia e
+Información Reservada, aprobado mediante Resolución SMV N° 005-2014-SMV/01, en
+adelante, REGLAMENTO DE HECHOS DE IMPORTANCIA, señala:
+“Artículo 9.- Oportunidad para informar los hechos
+de importancia
+9.1. El Emisor debe informar su hecho de importancia tan
+pronto como tal hecho ocurra o el Emisor tome conocimiento del mismo, y en ningún
+caso más allá del día en que este haya ocurrido o haya sido conocido. (…)”.
+Que, asimismo, el REGLAMENTO DE SANCIONES, establece:
+“Anexo I
+De las Infracciones Generales
+Son infracciones
+liquidadores, según corresponda:
+
+comunes
+
+a
+
+los
+
+Participantes
+
+y
+
+2. Graves
+2.10 “No comunicar hechos de importancia o no presentar
+información financiera individual o consolidada auditada, los estados financieros
+intermedios individuales o consolidados, informe de gerencia o informe especial de
+auditoría y memorias anuales.”
+
+2
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+II.
+
+ARGUMENTOS DEL RECURSO DE APELACIÓN Y DE LOS ALEGATOS
+
+Que, a continuación se exponen en forma sucinta los
+argumentos contenidos en el recurso de apelación interpuesto por HIDRANDINA, así
+como en sus ALEGATOS:
+Que, HIDRANDINA sostiene que la RESOLUCIÓN no analizó
+su argumento de que con la promulgación del Decreto de Urgencia N° 026-2020
+(numeral 2 de la Segunda Disposición Complementaria Final) se dispuso la suspensión
+de los plazos en los procedimientos administrativos por treinta (30) días hábiles; plazo
+de suspensión que con el Decreto de Urgencia N° 029-2020 y el Decreto Supremo N°
+087-2020-PCM, fue extendido hasta el 10 de junio de 2020, por lo que la RESOLUCIÓN
+vulnera el principio de causalidad, prescrito en el numeral 8 del artículo 2481 del Texto
+Único Ordenado de la Ley N° 27444, Ley del Procedimiento Administrativo General,
+aprobado por Decreto Supremo Nº 004-2019-JUS, en adelante, TUO DE LA LPAG;
+Que, en ese sentido, reitera HIDRANDINA que con la
+suspensión de los plazos de los procedimientos administrativos, le llama la atención que
+la Superintendencia del Mercado de Valores, en adelante, SMV, haya establecido
+mediante la Resolución de Superintendente N° 046-2020-SMV/02 (en adelante, RSUP
+046-2020), solo la nueva fecha para la comunicación de la designación de los auditores,
+conforme al artículo 5 de la citada resolución, y no prorroga la fecha de comunicación
+del hecho de importancia consistente en la comunicación de la fecha de inicio de las
+actividades de auditoría, por lo que HIDRANDINA, ante la ausencia de dicha precisión
+interpretó que el referido artículo 5, también es aplicable para la comunicación de la
+fecha de inicio de la auditoría; por lo que, se le habría inducido a error por la confusa
+disposición administrativa de la RSUP 046-2020, lo cual la eximiría de responsabilidad
+conforme al inciso e) del numeral 1 del artículo 257 del TUO DE LA LPAG, concordante
+con el inciso e) del artículo 27 del REGLAMENTO DE SANCIONES, argumento que no ha
+sido debidamente analizado debido a que en los considerandos de la RESOLUCIÓN, no
+se hace mención a este extremo de los descargos;
+Que, de igual forma, respecto de las causales de
+eximentes de responsabilidad señala que también resulta aplicable lo prescrito en los
+incisos b) y d) del artículo 27 del REGLAMENTO DE SANCIONES, debido a que HIDRANDINA,
+por obrar en cumplimiento de un deber legal, ha tenido que esperar la respuesta de
+conformidad de la Contraloría General de la República, en adelante, CGR, tal y como
+se habría puesto en conocimiento de la SMV mediante Carta N° HDNA/REPBURS-0072020 del 31 de julio de 2020,en adelante, CARTA2, sin embargo al momento de resolver
+el presente procedimiento sancionador, no se ha tenido en cuenta la citada CARTA;
+
+1“Artículo 248.- Principios de la potestad sancionadora administrativa
+
+La potestad sancionadora de todas las entidades está regida adicionalmente por los siguientes principios
+especiales:(…)
+8. Causalidad.- La responsabilidad debe recaer en quien realiza la conducta omisiva o activa constitutiva
+de infracción sancionable”.
+2 Mediante la CARTA, se habría comunicado a la IGCC lo siguiente: “Cumplimos con informar que la
+designación de los Auditores Independientes para el año 2020, aún se encuentra en revisión por parte de
+la Contraloría General de la República; en cuanto nos comuniquen la designación, se procederá a informar
+como hecho de importancia”.
+
+3
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, por otro lado, HIDRANDINA señala que la selección de
+la empresa auditora no es de cargo de HIDRANDINA, toda vez que es una labor exclusiva
+a cargo de la CGR, por lo que el Gerente General del Grupo Distriluz (del que forma
+parte HIDRANDINA), mediante Carta N° GG-167-2020 del 13 de julio de 2020, solicitó al
+Vice Contralor del Servicio de Control Gubernamental de la CGR, autorización para la
+ampliación del periodo 2020 de auditoría; documento que corre como anexo de la
+CARTA. De ello se colige que HIDRANDINA no habría vulnerado el artículo 38 del
+REGLAMENTO DE INFORMACIÓN FINANCIERA, debido a que no contaba con la aprobación
+de la ampliación de auditoría por el periodo 2020 y que, consecuentemente, no se tenía
+una fecha de inicio de las labores de auditoría;
+Que, por consiguiente, sostiene HIDRANDINA que al no
+haberse tomado en consideración al momento de resolver el argumento expuesto, se
+observa que la RESOLUCIÓN adolece de ausencia de motivación, el cual constituye
+requisito para la validez del acto administrativo, conforme al artículo 3 del TUO DE LA
+LPAG y, por ende, se habría incurrido en causal de nulidad, conforme al artículo 10 del
+TUO DE LA LPAG;
+Que, manifiesta HIDRANDINA que con la finalidad de dar
+cumplimiento al artículo 38 del REGLAMENTO DE INFORMACIÓN FINANCIERA y el numeral
+9.1 del artículo 9 del REGLAMENTO DE HECHOS DE IMPORTANCIA, mediante Carta N°
+HDNA/REPBURS-014-2020 del 6 de octubre de 2020, HIDRANDINA comunicó a la IGCC
+la “Designación de Auditores Independientes” para el ejercicio 2020. No obstante lo
+expuesto, precisa HIDRANDINA que de forma arbitraria, la RESOLUCIÓN a pesar de que
+se especifica que HIDRANDINA no ha incurrido en reincidencia, no ha incurrido en causal
+de perjuicio económico, ni en repercusión al mercado, ni ha obtenido beneficio de forma
+ilegal, ni ha incurrido en daño al interés público y bien jurídico protegido, se le impone
+una multa de 10 UIT;
+Que, agrega HIDRANDINA que dicha multa resulta ser
+desproporcional y que no se ha configurado lo prescrito en el artículo 1318 del Código
+Civil, debido a que en todo momento se habría actuado con la debida diligencia y, por
+ende, no se le puede imputar una inconducta por la no comunicación al día 30 de junio
+de 2020 de la fecha de inicio de la auditoría, por lo que sería de aplicación lo prescrito
+en el artículo 1314 del CÓDIGO CIVIL, que es causal de inimputabilidad la diligencia
+ordinaria. Menciona, HIDRANDINA que la desproporcionalidad de la multa impuesta
+contraviene el principio de razonabilidad, de acuerdo con lo prescrito en los incisos a),
+c), d), f) y g) del artículo 248 del TUO DE LA LPAG. Por ello, concluye HIDRANDINA que la
+multa impuesta es carente de razonabilidad, lo cual conlleva a la configuración de un
+vicio en la finalidad del acto sancionador, configurado por la ausencia de
+proporcionalidad entre su objeto (el contenido material de la sanción administrativa, de
+su valoración o de la tipificación realizada) y su finalidad (el propósito que resulta de las
+normas que habilitan la competencia sancionadora), en relación con la conducta
+efectivamente incurrida;
+Que, señala HIDRANDINA que para determinar si se
+configuró o no la infracción así como la multa a imponer, el órgano instructor no ha
+seguido el test de razonabilidad señalado por el Tribunal Constitucional en el
+fundamento 203 de la sentencia contenida en el expediente N° 2192-2004-AA/TC, por
+3
+
+“20. (...) Esto implica un claro mandato a la administración municipal para que, en el momento de
+establecer una sanción administrativa, no se limite a realizar un razonamiento mecánico de aplicación de
+normas, sino que, además, efectúe una apreciación razonable de los hechos en relación con quien los
+
+4
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+lo que corresponde un reexamen de los hechos y, como consecuencia de ello, emitir el
+acto administrativo dejando sin efecto la multa impuesta;
+Que, sostiene HIDRANDINA, que el artículo 38 del
+REGLAMENTO DE INFORMACIÓN FINANCIERA, tiene dos connotaciones distintas: (i) La
+primera orientada a la regulación de “empresas obligadas a presentar información
+financiera”, para quienes, en efecto, la norma les obliga a comunicar la designación de
+sus auditores anualmente hasta el 30 de junio de cada año; y, (ii) La segunda orientada
+a las empresas que dependen de la CGR, en la cual manifiesta HIDRANDINA que no
+existe una obligación legal de informar anualmente la designación de los auditores
+independientes, sino que la norma refiere “cuando tomen conocimiento de dicha
+designación”;
+Que, en ese contexto, HIDRANDINA precisa, en sus
+ALEGATOS, que el artículo 38 del REGLAMENTO DE INFORMACIÓN FINANCIERA, para las
+empresas que dependen de la CGR, solo hace referencia a un (1) hecho de importancia:
+la designación de sus auditores independientes en la oportunidad en que tomen
+conocimiento de dicha designación, así como la fecha en que iniciará el trabajo de
+auditoría. Asimismo, sostiene HIDRANDINA que el INFORME, afirma tácitamente una
+ambigüedad no solo de la norma, sino del criterio interpretativo por parte de la SMV,
+pues se reconoce expresamente que el artículo 38 del REGLAMENTO DE INFORMACIÓN
+FINANCIERA no contempla fecha para el inicio de funciones de una sociedad de auditoría;
+Que, en ese contexto, refiere HIDRANDINA que viene
+contando con los servicios de auditoría de la empresa Caipo y Asociados Sociedad Civil
+de R.L., quien habría venido realizando las auditorías de los años 2017, 2018, 2019 y
+2020; es decir, se trataría de una “auditoría continuada”, motivo por el cual señala que
+en su debida oportunidad se hizo de conocimiento el inicio de la auditoría de la empresa
+Caipo y Asociados Sociedad Civil de R.L., en el año 2017, por lo que no tendría
+obligación legal de informar nuevamente la designación ni el inicio del trabajo de
+auditoría, toda vez que ha sido puesta en conocimiento en el año 2017, conforme a lo
+establecido en el segundo párrafo del artículo 38 del REGLAMENTO DE INFORMACIÓN
+FINANCIERA4;
+
+hubiese cometido; es decir, que no se trata sólo de contemplar los hechos en abstracto, sino “en cada caso”
+y tomando en cuenta “los antecedentes del servidor”. Por tanto, una decisión razonable en estos casos
+supone, cuando menos:
+a) La elección adecuada de las normas aplicables al caso y su correcta interpretación, tomando en cuenta
+no sólo una ley particular, sino el ordenamiento jurídico en su conjunto.
+b) La comprensión objetiva y razonable de los hechos que rodean al caso, que implica no sólo una
+contemplación en “abstracto” de los hechos, sino su observación en directa relación con sus protagonistas,
+pues sólo así un “hecho” resultará menos o más tolerable, confrontándolo con los “antecedentes del
+servidor”, como ordena la ley en este caso.
+c) Una vez establecida la necesidad de la medida de sanción, porque así lo ordena la ley correctamente
+interpretada en relación a los hechos del caso que han sido conocidos y valorados en su integridad,
+entonces el tercer elemento a tener en cuenta es que la medida adoptada sea la más idónea y de menor
+afectación posible a los derechos de los implicados en el caso.”
+4
+
+A modo de ejemplo señala HIDRANDINA que si en el año 2020, la CGR hubiera designado a otra empresa
+auditora, distinta a la de Caipo y Asociado Sociedad Civil de R.L., regiría nuevamente la obligación legal,
+de acuerdo al segundo párrafo del artículo 38 del REGLAMENTO DE INFORMACIÓN FINANCIERA, de informar como
+hecho de importancia la designación del “nuevo” auditor independiente, así como la fecha en que iniciará
+el trabajo de auditoría.
+
+5
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, precisa HIDRANDINA que otro aspecto que no ha sido
+evaluado es el hecho de que la empresa auditora del año 2019, Caipo y Asociados
+Sociedad Civil de R.L., es quien continuó con la auditoría en el año 2020 y, por ende,
+con el mismo personal de auditores; por lo cual, el hecho de no comunicar el equipo de
+auditores, sería un argumento carente de razón, lo cual demostraría arbitrariedad por
+parte del órgano instructor, ya que al haberse puesto en conocimiento la continuación
+de labores por parte de la empresa auditora del año 2019 en el año 2020, sería un hecho
+implícito la continuidad del mismo equipo de trabajo y, consecuentemente, la no
+obligatoriedad de informar el equipo de auditores; arbitrariedad, que habría conllevado
+a la vulneración del principio de razonabilidad, debido a que se estaría vulnerando lo
+prescrito en el numeral 2 del artículo 865 del TUO DE LA LPAG;
+Que, de igual forma, manifiesta HIDRANDINA que no se ha
+tenido en cuenta que se habría actuado con total licitud y apego a la normativa de la
+materia, por lo que resultaría aplicable el principio de licitud, el cual se encuentra
+prescrito en el numeral 9 del artículo 248 del TUO DE LA LPAG;
+Que, por último, HIDRANDINA señala que son aplicables al
+caso analizado el principio de legalidad, el principio del debido procedimiento, el
+principio de verdad material, el principio de ejercicio legítimo del poder;
+Que, de otro lado HIDRANDINA manifiesta que no existe
+motivación suficiente para la sanción impuesta, no encontrándose de acuerdo con el
+importe de la multa impuesta en la RESOLUCIÓN, en la medida que no existe una
+adecuada motivación para incrementar a diez (10) UIT la sanción de cinco (5) UIT que
+el órgano instructor en su oportunidad propuso;
+Que, por lo tanto, HIDRANDINA sostiene en sus ALEGATOS,
+que en el supuesto negado que sus argumentos para la nulidad y/o revocación de la
+multa sean desestimados, solicita que, en aplicación del principio de proporcionalidad,
+la multa sea reducida conforme a lo propuesto primigeniamente por el órgano instructor;
+
+5 “Artículo 86.- Deberes de las autoridades en los procedimientos
+
+Son deberes de las autoridades respecto del procedimiento administrativo y de sus partícipes, los
+siguientes:
+(…)
+2. Desempeñar sus funciones siguiendo los principios del procedimiento administrativo previstos en el
+Título Preliminar de esta Ley.”
+
+6
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+III.
+
+ANÁLISIS DE LA PROCEDENCIA DEL RECURSO DE APELACIÓN
+
+Que, de la evaluación efectuada, se ha constatado que el
+recurso de apelación interpuesto por HIDRANDINA cumple con los requisitos establecidos
+en los artículos 1246, 2187 y 2208, 2219 del TUO de la LPAG;
+IV. EVALUACIÓN DE LOS ARGUMENTOS EXPUESTOS POR HIDRANDINA
+Que, a continuación se
+presentados por HIDRANDINA en su recurso de apelación;
+
+evalúan
+
+los
+
+argumentos
+
+Que, con relación a lo manifestado por HIDRANDINA, de que
+la RESOLUCIÓN no analiza el argumento, respecto de que los plazos en los
+6
+
+“Artículo 124.- Requisitos de los escritos
+
+Todo escrito que se presente ante cualquier entidad debe contener lo siguiente:
+1. Nombres y apellidos completos, domicilio y número de Documento Nacional de Identidad o carné de
+extranjería del administrado, y en su caso, la calidad de representante y de la persona a quien represente.
+2. La expresión concreta de lo pedido, los fundamentos de hecho que lo apoye y, cuando le sea posible,
+los de derecho.
+3. Lugar, fecha, firma o huella digital, en caso de no saber firmar o estar impedido.
+4. La indicación del órgano, la entidad o la autoridad a la cual es dirigida, entendiéndose por tal, en lo
+posible, a la autoridad de grado más cercano al usuario, según la jerarquía, con competencia para conocerlo
+y resolverlo.
+5. La dirección del lugar donde se desea recibir las notificaciones del procedimiento, cuando sea diferente
+al domicilio real expuesto en virtud del numeral 1. Este señalamiento de domicilio surte sus efectos desde
+su indicación y es presumido subsistente, mientras no sea comunicado expresamente su cambio.
+6. La relación de los documentos y anexos que acompaña, indicados en el TUPA.
+7. La identificación del expediente de la materia, tratándose de procedimientos ya iniciados.”
+7
+
+“Artículo 218. Recursos administrativos
+218.1 Los recursos administrativos son:
+a) Recurso de reconsideración
+b) Recurso de apelación
+
+Solo en caso que por ley o decreto legislativo se establezca expresamente, cabe la interposición del
+recurso administrativo de revisión.
+218.2 El término para la interposición de los recursos es de quince (15) días perentorios, y deberán
+resolverse en el plazo de treinta (30) días.”
+8
+
+“Artículo 220.- Recurso de apelación
+
+El recurso de apelación se interpondrá cuando la impugnación se sustente en diferente interpretación
+de las pruebas producidas o cuando se trate de cuestiones de puro derecho, debiendo dirigirse a la misma
+autoridad que expidió el acto que se impugna para que eleve lo actuado al superior jerárquico.”
+9
+
+“ Artículo 221.- Requisitos del recurso
+
+El escrito del recurso deberá señalar el acto del que se recurre y cumplirá los demás requisitos previstos
+en el artículo 124.”
+
+7
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+procedimientos administrativos se encontraban suspendidos hasta el 10 de junio de
+2020, debe señalarse que el inciso ii) del considerando 22 de la RESOLUCIÓN, precisa lo
+siguiente:
+“22.Que, con relación a los descargos presentados por el
+Emisor, se debe indicar lo siguiente:
+ii) Con relación al argumento del Emisor que las prórrogas
+de los plazos de los procedimientos administrativos a consecuencia de la cuarentena,
+deben de afectar al plazo de presentación de los “hechos de importancia”, corresponde
+indicar que, el Estado de Emergencia Nacional declarado por el Decreto Supremo N°
+044-2020-PCM, el cual dispuso el aislamiento social obligatorio (cuarentena) por las
+graves circunstancias que afectan la vida de la Nación a consecuencia del brote del
+COVID – 19; ha sido prorrogado hasta el 30 de septiembre de 202210
+Conforme a lo anterior, si bien existía el Estado de
+Emergencia Nacional en la fecha que el Emisor tenía la obligación de comunicar de
+manera oportuna el hecho de importancia materia de cargo, esta situación no debió
+imposibilitar que el Emisor cumpla con esta obligación debido a que el sistema del
+MVNet se encontraba habilitado para que los emisores remitan su información eventual
+o periódica. Además, mediante Resolución de Superintendente Nº 033-2020-SMV/0211,
+publicado en 21 de marzo de 2020 en el Diario Oficial El Peruano, se señaló en los
+Considerandos, lo siguiente:
+(…)
+Que, por otro lado, considerando el funcionamiento de la
+rueda de bolsa y la adecuada formación de precios, los Emisores deben continuar
+informando sus hechos de importancia por la vía del Sistema MVNET;
+(…)
+Conforme a lo anterior el Estado de Emergencia Nacional
+por sí mismo no cumple con los requisitos de ser extraordinario, imprevisible e
+irresistible, no siendo posible su calificación como evento de fuerza mayor
+(“circunstancias extraordinarias”) para el cumplimiento de la obligación de comunicar de
+manera oportuna del hecho de importancia referido al inicio de labores de auditoría de
+Caipo y Asociados Sociedad Civil de R.L., para el ejercicio 2020”.
+Que, por consiguiente, ha quedado acreditado que la
+RESOLUCIÓN si se pronunció respecto del argumento sobre las prórrogas de los plazos
+de los procedimientos administrativos, e incluso se concluye que si bien existía el Estado
+de Emergencia Nacional en la fecha que HIDRANDINA tenía la obligación de comunicar
+de manera oportuna el hecho de importancia materia de cargo, esta situación no debió
+imposibilitar que el Emisor cumpla con esta obligación debido a que el sistema del
+MVNet se encontraba habilitado para que los emisores remitan su información eventual
+o periódica;
+Que, en cuanto al principio de causalidad, que establece
+que la responsabilidad debe recaer en quien realiza la conducta omisiva o activa
+10 Decreto Supremo Nº 108-2022-PCM.
+
+11
+
+Mediante Resolución de Superintendente Nº 033-2020-SMV/02, Establecen disposiciones aplicables a
+las sociedades emisoras con valores inscritos en el RPMV, las personas jurídicas inscritas en el RPMV y
+las Empresas Administradoras de Fondos Colectivos, así como a los patrimonios autónomos que
+administran, y modifican el Reglamento del Mercado Alternativo de Valores – MAV.
+
+8
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+constitutiva de infracción sancionable, debe mencionarse que en el presente caso no se
+ha vulnerado el referido principio, pues conforme a lo dispuesto por el artículo 38 del
+REGLAMENTO DE INFORMACIÓN FINANCIERA, HIDRANDINA se encontraba obligada a
+comunicar como hecho de importancia la fecha de inicio de la auditoría para el ejercicio
+2020, lo que conforme se verifica con el Oficio N° 690-2022-SMV/11.2, en adelante
+OFICIO DE CARGOS y la RESOLUCIÓN no ocurrió;
+Que, respecto a lo manifestado por HIDRANDINA en el
+sentido de que corresponde en el caso analizado la aplicación del eximente de
+responsabilidad conforme al inciso e) del numeral 1 del artículo 25712 del TUO DE LA
+LPAG, concordante con el inciso e) del artículo 27 del REGLAMENTO DE SANCIONES, que
+establecen como eximente de responsabilidad, el error inducido por la Administración o
+por disposición administrativa confusa o ilegal, por cuanto habría una supuesta ausencia
+de precisión respecto a la nueva fecha para la comunicación del hecho de importancia
+de inicio de auditoría, lo cual habría conllevado a que HIDRANDINA interprete que el
+artículo 5 de la RSUP 046-2020 también resulte aplicable para la comunicación de la
+fecha de inicio de la auditoría, debe señalarse que el referido artículo 5 de la RSUP 046202013 conforme se desprende de su lectura, prorrogó hasta el 31 de julio de 2020 el
+plazo para presentar la comunicación del hecho de importancia sobre la designación de
+la sociedad de auditoría, y no se refiere a la fecha de inicio del trabajo de auditoría. Lo
+señalado se condice con el OFICIO DE CARGOS, toda vez que se ha imputado a
+HIDRANDINA, no haber presentado el hecho de importancia referido a la fecha de inicio
+del trabajo de auditoría y no sobre la comunicación del hecho de importancia sobre la
+designación de la sociedad auditora;
+Que, por consiguiente, no se verifica en el caso analizado
+el error inducido por la Administración o la disposición administrativa confusa o ilegal,
+manifestada por HIDRANDINA en su escrito de apelación, que conlleve a la aplicación del
+
+12 Artículo 257.- Eximentes y atenuantes de responsabilidad por infracciones
+
+1.- Constituyen condiciones eximentes de la responsabilidad por infracciones las siguientes:
+a) El caso fortuito o la fuerza mayor debidamente comprobada.
+b) Obrar en cumplimiento de un deber legal o el ejercicio legítimo del derecho de defensa.
+c) La incapacidad mental debidamente comprobada por la autoridad competente, siempre que esta afecte
+la aptitud para entender la infracción.
+d) La orden obligatoria de autoridad competente, expedida en ejercicio de sus funciones.
+e) El error inducido por la Administración o por disposición administrativa confusa o ilegal.
+f) La subsanación voluntaria por parte del posible sancionado del acto u omisión imputado como constitutivo
+de infracción administrativa, con anterioridad a la notificación de la imputación de cargos a que se refiere el
+inciso 3) del artículo 255.
+2.- Constituyen condiciones atenuantes de la responsabilidad por infracciones las siguientes:
+a) Si iniciado un procedimiento administrativo sancionador el infractor reconoce su responsabilidad de forma
+expresa y por escrito.
+En los casos en que la sanción aplicable sea una multa esta se reduce hasta un monto no menor de la
+mitad de su importe.
+b) Otros que se establezcan por norma especial.
+13
+“Artículo 5º.- Nuevo plazo para la designación de los auditores
+Prorrogar, hasta el 31 de julio de 2020, el plazo límite para que las empresas obligadas a presentar
+información financiera auditada comuniquen, como hecho de importancia, la designación de sus auditores
+independientes, obligación establecida en el artículo 38 del Reglamento de Información Financiera,
+aprobado por Resolución CONASEV Nº 103-99-EF/94.10 y sus modificatorias.”
+
+9
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+eximente de responsabilidad, por lo que corresponde desestimar lo señalado en dicho
+extremo;
+Que, en lo que respecta a lo sostenido por HIDRANDINA de
+que corresponde la aplicación de los eximentes de responsabilidad prescritos en los
+incisos b) y d) del artículo 2714 del REGLAMENTO DE SANCIONES, por cuanto en la
+RESOLUCIÓN, no se habría tenido en cuenta lo señalado en la CARTA, referente a que
+HIDRANDINA habría actuado en cumplimiento de un deber legal al esperar la respuesta
+de conformidad por parte de la CGR, debe indicarse lo siguiente:
+a. El eximente de responsabilidad por infracciones
+regulado en el inciso b) del artículo 27 del REGLAMENTO DE SANCIONES, se refiere a los
+supuestos en que el infractor obre en cumplimiento de un deber legal o el ejercicio
+legítimo de un derecho de defensa. En este caso, teniendo en cuenta el argumento de
+HIDRANDINA, se analizará únicamente el primer supuesto, en el que infractor obre en
+cumplimiento de un deber legal, puesto que el segundo supuesto no se configura de
+modo alguno, ya que no nos encontramos frente al ejercicio de derecho de defensa;
+b. Respecto de este eximente de obrar en cumplimiento de
+un deber legal, Juan Carlos Morón15 señala “El obrar en cumplimiento de un deber legal
+implica que existe una acción u omisión establecida por la norma o inclusive el
+tratamiento de sentencias o el cumplimiento de órdenes, que amerita ser cumplida, por
+lo que el destinatario de dicho deber se encuentra en la obligación de cumplirlo”;
+c. En el caso bajo análisis no se configura este supuesto,
+pues la infracción que comete HIDRANDINA, no ocurre por el cumplimiento de
+determinada norma, como lo alega, sino porque dicha empresa infringió su obligación
+de comunicar como hecho de importancia la fecha de inicio del trabajo de auditoría para
+el ejercicio 2020;
+d. En ese sentido, debe destacarse que la infracción que
+se le imputa haber cometido a HIDRANDINA es no comunicar como hecho de importancia
+la fecha de inicio del trabajo de auditoría para el 2020, ejercicio respecto del cual al 6 de
+octubre de 2020, como se ha señalado en el párrafo anterior, HIDRANDINA ya tenía
+designada una sociedad de auditoría y que, además, conforme se precisa en el
+considerando 30 de la RESOLUCIÓN la referida empresa presentó los estados financieros
+individuales anuales correspondientes al ejercicio 2020, en forma oportuna;
+
+14
+
+Artículo 27.- EXIMENTES DE RESPONSABILIDAD POR INFRACCIONES
+
+Constituyen condiciones eximentes de la responsabilidad por infracciones las siguientes:
+a) El caso fortuito, la fuerza mayor u otra situación excepcional que, a criterio de la SMV, fuese equiparable
+al caso fortuito o fuerza mayor debidamente comprobada.
+b) Obrar en cumplimiento de un deber legal o el ejercicio legítimo de un derecho de defensa.
+c) La incapacidad mental debidamente comprobada por la autoridad competente, siempre que esta afecte
+la aptitud para entender la infracción.
+d) La orden obligatoria de autoridad competente, expedida en ejercicio de sus funciones.
+e) El error inducido por la Administración o por disposición administrativa confusa o ilegal.
+f) La subsanación voluntaria por parte del posible sancionado del acto u omisión imputado como constitutivo
+de infracción administrativa, con anterioridad a la notificación de la imputación de cargos a que se refiere la
+LPAG y siempre que no se hubiese cursado comunicación exigiendo el cumplimiento de la obligación.”
+15
+
+MORON URBINA, Juan Carlos. “Comentarios a la Ley del Procedimiento Administrativo General” 16ª
+Edición, TOMO II, 2021. Editorial Gaceta Jurídica, página 530.
+
+10
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+e. Dentro de este contexto, debe señalarse que tampoco
+se configura el eximente de responsabilidad a que se refiere el inciso b) del artículo 27
+del REGLAMENTO DE SANCIONES, esto es, por cumplir el infractor con la orden obligatoria
+de autoridad competente, en ejercicio de sus funciones, puesto que no se ha
+demostrado que HIDRANDINA incurre en la infracción imputada por una situación como
+la descrita;
+f. Por lo tanto, no se ha verificado el cumplimiento de las
+condiciones eximentes de responsabilidad alegadas por HIDRANDINA en su recurso de
+apelación, por lo que no resulta amparable lo señalado en dicho extremo;
+Que, de otro lado, acerca de lo mencionado por
+HIDRANDINA de que la RESOLUCIÓN no ha tomado en consideración el argumento referido
+a que no se habría vulnerado el artículo 38 del REGLAMENTO DE INFORMACIÓN
+FINANCIERA, pues no se contaba con aprobación de la ampliación de la auditoría por el
+periodo 2020 y, que consecuentemente, no se tenía una fecha de inicio de las labores
+de auditoría, por lo que al no tomarse en consideración al momento de resolver el
+argumento expuesto, se observa una ausencia de motivación, debe indicarse lo
+siguiente:
+a. El inciso ii) del considerando 24 de la RESOLUCIÓN,
+señala:
+“Respecto a que la Contraloría General de la República se
+encuentra a cargo de la designación de la sociedad de auditoría y que, por tanto, a esa
+fecha, no tenían información sobre cuando Caipo y Asociados Sociedad Civil de R.L.
+iniciaría sus labores de auditoría; corresponde aclarar que el artículo 38 del Reglamento
+de Información Financiera no contempla una fecha determinada para que la sociedad
+de auditoría inicie sus labores de auditoría; no obstante, prescribe la obligación de que
+cuando se inicien dichas labores, el emisor deba comunicar tal información como hecho
+de importancia. De manera complementaria, el inciso 9.1 del artículo 9 del Reglamento
+de Hechos de Importancia, dispone que un hecho de importancia debe ser comunicado
+por el emisor tan pronto como tal hecho ocurra o el emisor tome conocimiento del mismo,
+y en ningún caso más allá del día en que este haya ocurrido o haya sido conocido. En
+tal sentido, la obligación de informar, en calidad de hecho de importancia, el inicio de las
+actividades de la sociedad de auditoría se genera cuando tal hecho ocurre o el Emisor
+tome conocimiento del mismo.
+Bajo ese marco, se advierte que si bien es cierto que Caipo
+y Asociados Sociedad Civil de R.L. auditó los estados financieros anuales del Emisor
+correspondientes al ejercicio 2020; sin embargo, el Emisor no comunicó, tan pronto
+como ocurrió o tomó conocimiento del mismo, la fecha en que iniciaron dichas
+actividades de auditoría, aun cuando dicha información calificaba como hecho de
+importancia. Asimismo, cabe precisar que, independientemente que la Contraloría
+General de la República designe a la sociedad de auditoría que realizará la labor de
+auditoría a los estados financieros anuales del Emisor; corresponde únicamente al
+Emisor la obligación de divulgar sus hechos de importancia dentro del plazo previsto por
+la normativa; puesto que una actuación en contrario implica una vulneración a la
+transparencia de la información. En tal sentido, no resulta amparable lo señalado por el
+Emisor en este extremo de sus alegatos”.
+b. Como puede apreciarse de lo expuesto en el precitado
+considerando 24, la RESOLUCIÓN si se pronuncia respecto del argumento de
+HIDRANDINA, por lo que no se ha producido ausencia de motivación, en consecuencia
+
+11
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+no se incumple con el numeral 4 del artículo 316 del TUO DE LA LPAG, ni nos encontramos
+frente a la causal de nulidad señalada en el numeral 2 del artículo 1017 del TUO DE LA
+LPAG;
+c. Asimismo, cabe señalar que coincidimos con el
+argumento de la SASCM, toda vez que el artículo 38° del REGLAMENTO DE INFORMACIÓN
+FINANCIERA no contempla una fecha determinada o fija para que la sociedad de auditoría
+inicie su trabajo de auditoría; sin embargo, prescribe la obligación que cuando dicho
+trabajo se inicie, el Emisor debe comunicar tal información, conforme el artículo 9,
+numeral 9.1 del REGLAMENTO DE HECHOS DE IMPORTANCIA, lo cual no sucedió pese a
+que la empresa Caipo y Asociados Sociedad Civil de R.L. auditó los estados financieros
+anuales de HIDRANDINA correspondientes al ejercicio 2020;
+Que, por otra parte, en lo que respecta a lo manifestado
+por HIDRANDINA de que en forma arbitraria en la RESOLUCIÓN se le habría impuesto una
+multa de diez (10) UIT, la SASCM, en la sección V de la RESOLUCIÓN, (considerandos
+26 al 48) ha desarrollado y analizado los criterios de sanción establecidos en el artículo
+348 de la LMV, y el artículo 2518 del REGLAMENTO DE SANCIONES, en concordancia con
+el numeral 3) del artículo 24819 del TUO DE LA LPAG, y que al tratarse de una infracción
+16 Artículo 3.- Requisitos de validez de los actos administrativos
+
+Son requisitos de validez de los actos administrativos:
+4. Motivación.- El acto administrativo debe estar debidamente motivado en proporción al contenido y
+conforme al ordenamiento jurídico.
+(…).
+17 “ Artículo 10.- Causales de nulidad
+
+Son vicios del acto administrativo, que causan su nulidad de pleno derecho, los siguientes:
+(…)
+2. El defecto o la omisión de alguno de sus requisitos de validez, salvo que se presente alguno de los
+supuestos de conservación del acto a que se refiere el artículo 14.
+(…)”.
+18 “Artículo 25.- CRITERIOS DE SANCIÓN
+
+Las sanciones administrativas que se imponen deben tener en cuenta los siguientes criterios:
+a) Antecedentes, por sanciones firmes impuestas por la SMV dentro del plazo de cuatro (4) años
+anteriores a la comisión de la infracción por sancionar. No se consideran antecedentes la comisión de la
+misma infracción en el año previo a la infracción por sancionar.
+b) Reincidencia, por la comisión de la misma infracción, se tiene en cuenta aquella sanción firme
+impuesta por la SMV dentro del plazo de un (1) año anterior a la comisión de la infracción por sancionar.
+c) Circunstancias de la comisión de la infracción.
+d) Perjuicio económico causado y su repercusión en el mercado.
+e) Beneficio ilícito resultante de la comisión de la infracción.
+f) Probabilidad de detección de la infracción.
+g) Gravedad del daño al interés público y/o bien jurídico protegido.
+h) Existencia o no de intencionalidad en la conducta del infractor.
+Cuando, de la evaluación de los criterios antes mencionados, se advierta que no existe proporcionalidad
+entre la sanción a imponer y los hechos imputados, por excepción y mediante resolución fundamentada,
+se puede imponer una sanción correspondiente a una clasificación inferior a la prevista.”
+19 “Artículo 248.- Principios de la potestad sancionadora administrativa
+
+La potestad sancionadora de todas las entidades está regida adicionalmente por los siguientes principios
+especiales:
+3. Razonabilidad.- Las autoridades deben prever que la comisión de la conducta sancionable no resulte
+más ventajosa para el infractor que cumplir las normas infringidas o asumir la sanción. Sin embargo, las
+sanciones a ser aplicadas deben ser proporcionales al incumplimiento calificado como infracción,
+observando los siguientes criterios que se señalan a efectos de su graduación:
+
+12
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+de naturaleza grave correspondía según el artículo 34 del REGLAMENTO DE SANCIONES,
+imponer una multa no menor de veinticinco (25) y hasta cincuenta (50) UIT, sin embargo
+en aplicación del principio de razonabilidad, estipulado en el numeral 3, del artículo 248
+del TUO DE LA LPAG y el artículo 25, segundo párrafo del REGLAMENTO DE SANCIONES,
+la SASCM le impuso una multa correspondiente a las infracciones leves. Además, debe
+señalarse que en el caso analizado se ha seguido el procedimiento administrativo
+sancionador conforme al ordenamiento jurídico vigente, emitiéndose el OFICIO DE
+CARGOS, se evaluaron los descargos y alegatos presentados por HIDRANDINA, así como
+los elementos que sustentan la comisión de la falta imputada;
+Que, respecto a lo manifestado por HIDRANDINA, de que no
+se habría configurado lo prescrito en el artículo 131820 del CÓDIGO CIVIL, que establece
+“procede con dolo quien deliberadamente no ejecuta la obligación” y que se debería
+aplicar lo establecido en el artículo 131421 del CÓDIGO CIVIL, que establece “Quien actúa
+con la diligencia ordinaria requerida, no es imputable por la inejecución de la obligación
+o por su cumplimiento parcial, tardío o defectuoso”, debe mencionarse que, en el
+presente procedimiento administrativo sancionador, si bien no se verifica la existencia
+de dolo o intencionalidad en la conducta HIDRANDINA, se advierte una falta de diligencia
+por parte de HIDRANDINA, pues, conforme a la normativa vigente (segundo párrafo del
+artículo 38 del REGLAMENTO DE INFORMACIÓN FINANCIERA y artículo 9, numeral 9.1 del
+REGLAMENTO DE HECHOS DE IMPORTANCIA), la referida empresa tenía la obligación de
+comunicar como hecho de importancia, la fecha de inicio del trabajo de auditoría en el
+momento que tomó conocimiento del mismo; reglas que además los emisores deben
+conocer y cumplir;
+Que, por consiguiente, de acuerdo a los descargos
+presentados al OFICIO DE CARGOS, así como los alegatos y el presente escrito de
+apelación, si bien HIDRANDINA cumplió con presentar oportunamente la información
+financiera del ejercicio 2020, no cumplió con informar como hecho de importancia el
+inicio del trabajo de auditoría, no configurándose la causal de inimputabilidad por
+diligencia ordinaria, alegada por HIDRANDINA;
+Que, respecto a lo sostenido por HIDRANDINA de que la
+supuesta desproporcionalidad de la multa impuesta contraviene el principio de
+razonabilidad, regulado en los incisos a), c), d), f) y g) del artículo 24822 del TUO DE LA
+
+a) El beneficio ilícito resultante por la comisión de la infracción;
+b) La probabilidad de detección de la infracción;
+c) La gravedad del daño al interés público y/o bien jurídico protegido;
+d) EI perjuicio económico causado;
+e) La reincidencia, por la comisión de la misma infracción dentro del plazo de un (1) año desde que quedó
+firme la resolución que sancionó la primera infracción.
+f) Las circunstancias de la comisión de la infracción; y
+g) La existencia o no de intencionalidad en la conducta del infractor”.
+20 “Artículo 1318.- Procede con dolo quien deliberadamente no ejecuta la obligación”.
+21 “Artículo 1314.- Quien actúa con la diligencia ordinaria requerida, no es imputable por la inejecución de
+
+la obligación o por su cumplimiento parcial, tardío o defectuoso”.
+22 “Artículo 248.- Principios de la potestad sancionadora administrativa
+La potestad sancionadora de todas las entidades está regida adicionalmente por los siguientes principios
+especiales:
+(…)
+3. Razonabilidad.- Las autoridades deben prever que la comisión de la conducta sancionable no resulte
+más ventajosa para el infractor que cumplir las normas infringidas o asumir la sanción. Sin embargo, las
+
+13
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+LPAG; y, que supuestamente, ante la carencia de un análisis objetivo por parte del
+órgano instructor, no se habría tenido en cuenta lo prescrito en los incisos f) y g) del
+numeral 3 del artículo 248 del TUO DE LA LPAG, esto es, las circunstancias de la comisión
+de la infracción y la existencia o no de intencionalidad en la conducta del infractor, debe
+reiterarse lo señalado en los párrafos anteriores, respecto de que para la determinación
+de la multa impuesta en la RESOLUCIÓN se han analizado todos los criterios de sanción
+establecidos en el artículo 348 de la LMV, en concordancia con el numeral 3) del artículo
+248 del TUO DE LA LPAG y el artículo 25 del REGLAMENTO DE SANCIONES;
+Que, por otra parte, en lo concerniente a lo manifestado
+por HIDRANDINA de que en el caso analizado se ha vulnerado el test de razonabilidad
+contemplado por el Tribunal Constitucional en el fundamento 20 de la sentencia
+contenida en el expediente N° 2192-2004-AA/TC, debe señalarse lo siguiente:
+a. La referida sentencia del Tribunal Constitucional versa
+sobre una acción de amparo contra el alcalde de la Municipalidad Provincial de Tumbes,
+con el objeto que se declare sin efecto la resolución que impuso la sanción de destitución
+de unos trabajadores de la mencionada entidad, el cual deviene de un procedimiento
+administrativo disciplinario, es decir se refiere a una situación y materia distinta de la
+contenida en la RESOLUCIÓN;
+b. Si bien las sentencias del Tribunal Constitucional
+constituyen un referente para los pronunciamientos de los órganos judiciales y de la
+Administración Pública en general, se debe indicar que sólo constituyen precedentes
+constitucionales o vinculantes, cuando así lo exprese la sentencia, conforme a lo
+dispuesto en el artículo VI del Nuevo Código Procesal Constitucional, aprobado
+mediante Ley N° 3130723, situación que no ocurre en el presente caso;
+c. Conforme se ha explicado en párrafos anteriores, la
+RESOLUCIÓN en la sección acápite V (considerandos 26 al 51) analiza los siguientes
+criterios de sanción: a) El beneficio ilícito resultante por la comisión de la infracción; b)
+La probabilidad de detección de la infracción; c) La gravedad del daño al interés público
+y/o bien jurídico protegido; d) EI perjuicio económico causado; e) La reincidencia; f) Las
+circunstancias de la comisión de la infracción; y g) La existencia o no de intencionalidad
+en la conducta del infractor, por lo tanto cumple con el principio de razonabilidad,
+sanciones a ser aplicadas deben ser proporcionales al incumplimiento calificado como infracción,
+observando los siguientes criterios que se señalan a efectos de su graduación:
+a) El beneficio ilícito resultante por la comisión de la infracción;
+b) La probabilidad de detección de la infracción;
+c) La gravedad del daño al interés público y/o bien jurídico protegido;
+
+d) EI perjuicio económico causado;
+e) La reincidencia, por la comisión de la misma infracción dentro del plazo de un (1) año desde
+que quedó firme la resolución que sancionó la primera infracción”.
+f) Las circunstancias de la comisión de la infracción; y
+g) La existencia o no de intencionalidad en la conducta del infractor.
+(…)”
+23
+
+“Artículo VI. Precedente Vinculante
+Las sentencias del Tribunal Constitucional que adquieren la autoridad de cosa juzgada constituyen
+precedente vinculante cuando así lo exprese la sentencia, precisando el extremo de su efecto normativo,
+formulando la regla jurídica en la que consiste el precedente. Cuando el Tribunal Constitucional resuelva
+apartándose del precedente, debe expresar los fundamentos de hecho y de derecho que sustentan la
+sentencia y las razones por las cuales se aparta del precedente.
+(…)”
+
+14
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+estipulado en el numeral 3, del artículo 248 del TUO DE LA LPAG, así como con lo
+dispuesto por el artículo 34824 de la LMV;
+d. Dado que el test de razonabilidad, conforme se
+desprende del fundamento 20 de la sentencia contenida en el expediente N° 2192-2004AA/TC, tiene como finalidad que al momento de establecerse una sanción
+administrativa, se efectúe una apreciación razonable de los hechos en relación con
+quien los hubiese cometido, debiendo tenerse en cuenta las normas aplicables al caso,
+su correcta interpretación, la necesidad de la medida de sanción y que la medida
+adoptada sea la más idónea y de menor afectación posible a los derechos de los
+implicados en el caso; elementos que también se han evaluado en la sección V
+(considerandos 26 al 51) de la RESOLUCIÓN, en el caso analizado no correspondería
+realizar un reexamen de los hechos, más aún si la sentencia del Tribunal Constitucional
+señalada por HIDRANDINA, no resulta ser precedente vinculante. En tal sentido,
+corresponde desestimar lo señalado por HIDRANDINA en este extremo;
+Que, discrepamos de lo sostenido por HIDRANDINA de que
+el artículo 38 del REGLAMENTO DE INFORMACIÓN FINANCIERA, respecto de las empresas
+que dependen de la CGR, solo hace referencia a un (1) hecho de importancia: la
+designación de sus auditores independientes en la oportunidad en que tomen
+conocimiento de dicha designación, así como la fecha en que iniciará el trabajo de
+auditoría, por cuanto el segundo párrafo del referido artículo 38, en forma expresa
+dispone: “Las empresas emisoras cuya designación de auditores independientes,
+dependa de la Contraloría General de la República, deben informar como hecho de
+importancia la designación de sus auditores independientes en la oportunidad en que
+tomen conocimiento de dicha designación, así como la fecha en que iniciará el trabajo
+de auditoría”, por lo que resulta clara y evidente la obligación de las referidas empresas
+de comunicar como hechos de importancia tanto la designación de sus auditores, como
+la fecha de inicio de la auditoría;
+Que, en cuanto a lo sostenido por HIDRANDINA de que el
+INFORME afirma tácitamente una ambigüedad no solo de la norma, sino del criterio
+interpretativo por parte de la SMV, pues se reconoce expresamente que el citado artículo
+38 no contempla fecha para el inicio de funciones de una sociedad de auditoría, debe
+destacarse que el INFORME únicamente señaló “(…) que el artículo 38 del REGLAMENTO
+DE INFORMACIÓN FINANCIERA, no contempla una fecha determinada para que la sociedad
+de auditoría inicie su trabajo de auditoría”, lo cual se encuentra en concordancia con el
+texto del citado artículo 38, pues, en efecto, éste no establece una fecha fija para que
+se comunique como hecho de importancia la fecha de inicio de la auditoría, sino que
+precisa la obligación legal de hacerlo, por lo que además el referido hecho de
+importancia, de conformidad con lo dispuesto por el numeral 9.1 del artículo 9 del
+REGLAMENTO DE HECHOS DE IMPORTANCIA deberá ser comunicado por el Emisor tan
+pronto como tal hecho ocurra o el Emisor tome conocimiento del mismo, y en ningún
+caso más allá del día en que este haya ocurrido o haya sido conocido, por consiguiente
+no se verifica ningún tipo de ambigüedad de la norma, ni existe un criterio interpretativo
+de la SMV en el presente caso, pues la obligación de comunicar el hecho de importancia
+relativo a la fecha de inicio del trabajo de auditoría se encuentra contenida en forma
+24
+
+Artículo 348.- Criterios a Considerar.- Las sanciones administrativas que se impongan deberán tomar
+en cuenta los antecedentes del infractor, las circunstancias de la comisión de la infracción, el perjuicio
+causado y su repercusión en el mercado, clasificándose de acuerdo a los mencionados criterios en muy
+graves, graves o leves.
+
+15
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+expresa en el artículo 38 del REGLAMENTO DE INFORMACIÓN FINANCIERA;
+Que, de otro lado, respecto a lo argumentado por
+HIDRANDINA de que ante la continuidad por parte de la misma empresa auditora (Caipo
+y Asociados Sociedad Civil de R.L. realizó las auditorías de los años 2017, 2018, 2019
+y 2020), ella no tendría obligación legal de informar nuevamente la designación, ni el
+inicio de trabajo de auditoría, toda vez que fue puesto en conocimiento en el año 2017,
+conforme a lo establecido en el segundo párrafo del artículo 38 del REGLAMENTO DE
+INFORMACIÓN FINANCIERA, es necesario mencionar que si bien según la norma citada,
+para las empresas emisoras cuya designación de auditores independientes dependa de
+la CGR no se ha establecido una fecha límite de presentación del hecho de importancia
+sobre la designación de la sociedad auditora; sí se ha señalado que éste debe ser
+remitido en la oportunidad que se tome conocimiento de la mencionada designación,
+por parte de la CGR, y también se ha establecido la obligación de comunicar como
+hecho de importancia la fecha en que se iniciará el trabajo de auditoría. Además, debe
+tenerse en cuenta que las auditorías externas se realizan en forma anual, por lo que se
+debe emitir un informe de auditoría a tiempo considerando los plazos máximos
+establecidos en la normativa para presentar sus estados financieros auditados, por ello
+la obligación de informar el inicio de la fecha de inicio del trabajo de auditoría también
+corresponde que sea anual. También, debe mencionarse que en el caso analizado,
+HIDRANDINA con fecha 6 de octubre de 2020, comunicó a la SMV como hecho de
+importancia la designación de Caipo y Asociados Sociedad Civil de R.L. como sociedad
+auditora del ejercicio 2020, sin embargo hasta la fecha de emisión de la RESOLUCIÓN,
+no ha comunicado como hecho de importancia la fecha de inicio de la auditoría;
+Que, debe destacarse la importancia de cumplir con
+informar sobre la fecha de inicio de la auditoría, puesto que ello permite que los
+inversores puedan conocer de manera cierta cuál fue la fecha de inicio del trabajo de
+auditoría. El conocimiento de esa fecha conjuntamente con la fecha del respectivo
+informe de auditoría, es útil, pues permite medir o estimar el período de tiempo durante
+el cual se ejecutó la auditoría, así como la obtención de otros tipos de información de
+utilidad para el mercado de valores;
+Que, también resulta de importancia la revelación de dicha
+información por tener un carácter prudencial, el cual permite determinar si la
+mencionada auditoría ha sido ejecutada en un plazo razonable o suficiente y que, entre
+otros aspectos, permitiría determinar si dicho supervisado contaría con un informe de
+auditoría que cumpla con el plazo de presentación de los estados financieros que se
+encuentran obligadas a presentar las empresas supervisadas anualmente;
+Que, por lo tanto, al existir la obligación de informar
+anualmente la designación de la sociedad de auditoría, así como la fecha de inicio del
+trabajo de auditoría, de acuerdo al artículo 38 del REGLAMENTO DE INFORMACIÓN
+FINANCIERA, corresponde desestimar lo manifestado en este extremo por HIDRANDINA;
+Que, adicionalmente, debe indicarse que discrepamos de
+lo manifestado por HIDRANDINA de que el haber puesto de conocimiento la continuación
+de labores por parte de la empresa auditora del año 2019 en el año 202025, implica la
+continuidad del mismo equipo de trabajo y, consecuentemente, no resulta obligatorio
+informar el equipo de auditores, por cuanto conforme se ha explicado en párrafos
+anteriores, el segundo párrafo del artículo 38 del REGLAMENTO DE INFORMACIÓN
+FINANCIERA establece la obligación de comunicar como hecho de importancia la
+25
+
+Expediente Nº 2020035518
+
+16
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+designación de la sociedad de auditoría para el ejercicio anual, así como la fecha de
+inicio del trabajo de auditoría que corresponda;
+Que, también debe precisarse que en el caso analizado,
+no se configura trasgresión a lo dispuesto por el numeral 2 del artículo 86 del TUO DE LA
+LPAG, puesto que se observa que la SASCM en el presente procedimiento ha
+desempeñado sus funciones en concordancia con los principios del procedimiento
+administrativo;
+Que, finalmente, en lo que respecta a lo sostenido por
+HIDRANDINA de que en el caso analizado corresponde la aplicación del principio de
+presunción de licitud, pues ella ha actuado con total licitud y apego a la normativa de la
+materia, debe señalarse que la RESOLUCIÓN no vulnera el referido principio, puesto que
+para imponerse la sanción a HIDRANDINA se le siguió el procedimiento administrativo
+sancionador correspondiente, evaluándose, dentro del mismo, los elementos que
+sustentan la comisión de la falta imputada, formándose al respecto convicción en el
+órgano sancionador. En ese sentido, cabe destacar que la RESOLUCIÓN que sanciona a
+la referida empresa se sustenta en que HIDRANDINA no cumplió con comunicar el hecho
+de importancia referido a la fecha de inicio del trabajo de auditoría del ejercicio 2020;
+Que, por último, debe indicarse que en el caso analizado,
+la RESOLUCIÓN emitida por la SASCM cumple con: i) El principio de legalidad26, por
+cuanto ha sido emitida con arreglo al ordenamiento jurídico vigente; ii) El principio del
+debido procedimiento27, en la medida que se han respetado los derechos y garantías de
+
+26
+
+“Texto Único Ordenado de la Ley del Procedimiento Administrativo General, aprobado por Decreto
+Supremo Nº 004-2019-JUS
+Título Preliminar
+Artículo IV. Principios del procedimiento administrativo
+1. El procedimiento administrativo se sustenta fundamentalmente en los siguientes principios, sin perjuicio
+de la vigencia de otros principios generales del Derecho Administrativo:
+1.1. Principio de legalidad.- Las autoridades administrativas deben actuar con respeto a la Constitución,
+la ley y al derecho, dentro de las facultades que le estén atribuidas y de acuerdo con los fines para los que
+les fueron conferidas.
+27
+
+“Texto Único Ordenado de la Ley del Procedimiento Administrativo General, aprobado por Decreto
+Supremo Nº 004-2019-JUS
+Título Preliminar
+Artículo IV. Principios del procedimiento administrativo
+1. El procedimiento administrativo se sustenta fundamentalmente en los siguientes principios, sin perjuicio
+de la vigencia de otros principios generales del Derecho Administrativo:
+(…)
+1.2. Principio del debido procedimiento.- Los administrados gozan de los derechos y garantías implícitos
+al debido procedimiento administrativo. Tales derechos y garantías comprenden, de modo enunciativo mas
+no limitativo, los derechos a ser notificados; a acceder al expediente; a refutar los cargos imputados; a
+exponer argumentos y a presentar alegatos complementarios; a ofrecer y a producir pruebas; a solicitar el
+uso de la palabra, cuando corresponda; a obtener una decisión motivada, fundada en derecho, emitida por
+autoridad competente, y en un plazo razonable; y, a impugnar las decisiones que los afecten.
+
+17
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+HIDRANDINA, entre otros, a ser notificada; a acceder al expediente; a refutar los cargos
+imputados; a exponer argumentos y a presentar alegatos complementarios; a obtener
+una decisión motivada, fundada en derecho; y, a impugnar las decisiones que los
+afecten; iii) El principio de verdad material28, pues en el presente procedimiento
+administrativo sancionador se han verificado los hechos que han dado lugar a la
+RESOLUCIÓN; iv) El principio de ejercicio legítimo del poder29, puesto que en el caso
+analizado la autoridad administrativa que emitió la RESOLUCIÓN, conforme se desprende
+
+La institución del debido procedimiento administrativo se rige por los principios del Derecho Administrativo.
+La regulación propia del Derecho Procesal es aplicable solo en cuanto sea compatible con el régimen
+administrativo.
+28“Texto
+
+Único Ordenado de la Ley del Procedimiento Administrativo General, aprobado por Decreto
+Supremo Nº 004-2019-JUS
+Título Preliminar
+Artículo IV. Principios del procedimiento administrativo
+1. El procedimiento administrativo se sustenta fundamentalmente en los siguientes principios, sin perjuicio
+de la vigencia de otros principios generales del Derecho Administrativo:
+(…)
+1.11. Principio de verdad material.- En el procedimiento, la autoridad administrativa competente deberá
+verificar plenamente los hechos que sirven de motivo a sus decisiones, para lo cual deberá adoptar todas
+las medidas probatorias necesarias autorizadas por la ley, aun cuando no hayan sido propuestas por los
+administrados o hayan acordado eximirse de ellas.
+En el caso de procedimientos trilaterales la autoridad administrativa estará facultada a verificar por todos
+los medios disponibles la verdad de los hechos que le son propuestos por las partes, sin que ello signifique
+una sustitución del deber probatorio que corresponde a estas. Sin embargo, la autoridad administrativa
+estará obligada a ejercer dicha facultad cuando su pronunciamiento pudiera involucrar también al interés
+público.
+29
+
+“Texto Único Ordenado de la Ley del Procedimiento Administrativo General, aprobado por Decreto
+Supremo Nº 004-2019-JUS
+Título Preliminar
+Artículo IV. Principios del procedimiento administrativo
+1. El procedimiento administrativo se sustenta fundamentalmente en los siguientes principios, sin perjuicio
+de la vigencia de otros principios generales del Derecho Administrativo:
+(…)
+1.17. Principio del ejercicio legítimo del poder.- La autoridad administrativa ejerce única y
+exclusivamente las competencias atribuidas para la finalidad prevista en las normas que le otorgan
+facultades o potestades, evitándose especialmente el abuso del poder, bien sea para objetivos distintos de
+los establecidos en las disposiciones generales o en contra del interés general.
+
+18
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+de la misma, ha ejercido única y exclusivamente las competencias que le han sido
+atribuidas en el ROF de la SMV (incisos 1230, 1331 y 3632 del artículo 43);
+Que, de otro lado, para efectos de determinar la posible
+sanción que concierne aplicar en el caso analizado, debe señalarse que la infracción
+cometida por HIDRANDINA, se encuentra tipificada en el inciso 2.10 del numeral 2 del
+Anexo I del REGLAMENTO DE SANCIONES, que señala que constituye una infracción grave:
+“No comunicar hechos de importancia o no presentar información financiera individual o
+consolidada auditada, los estados financieros intermedios individuales o consolidados,
+informe de gerencia o informe especial de auditoría y memorias anuales.” (Subrayado
+agregado);
+Que, de acuerdo con el artículo 34 del REGLAMENTO DE
+SANCIONES dicha infracción es sancionable con una multa no menor de veinticinco (25)
+UIT y hasta cincuenta (50) UIT, o suspensión de la negociación de valores hasta por un
+(1) año de la colocación de la oferta pública;
+Que, por ello, a efectos de establecer la sanción
+correspondiente para la presente infracción, corresponde evaluar el presente
+incumplimiento teniendo como base los criterios de sanción, conforme el artículo 348 de
+la LMV y el artículo 25 del REGLAMENTO DE SANCIONES, en concordancia con el numeral
+3 del artículo 248 del TUO de la LPAG;
+Que, además, en el presente caso el órgano instructor que
+imputó los cargos a HIDRANDINA, tuvo a su cargo la evaluación de los descargos
+remitidos por HIDRANDINA así como la evaluación de los criterios de sanción, respecto
+de los cuales concluyó que HIDRANDINA no tiene la condición de reincidente, no se
+observa que se haya generado un perjuicio económico o una grave repercusión en el
+mercado, no ha obtenido un beneficio ilegal y no hubo dolo en la comisión de la
+infracción, por lo que recomendó a la SASCM aplicar a la referida empresa una multa
+de 5 UIT, considerando por excepción lo dispuesto en el segundo párrafo del artículo 25
+del REGLAMENTO DE SANCIONES, puesto que no existiría proporcionalidad entre la
+sanción a imponer (multa no menor de veinticinco (25) UIT y hasta cincuenta (50) UIT)
+y los hechos imputados, debido que si bien HIDRANDINA no cumplió con comunicar como
+hecho de importancia la fecha de inicio del trabajo de auditoría para el ejercicio 2020,
+debe tenerse en cuenta que mediante hecho de importancia del 6 de octubre de 202033,
+30
+
+“Artículo 43.- Son funciones específicas de la Superintendencia Adjunta de Supervisión de Conductas
+de Mercados:
+12. Dictar, modificar o revocar, medidas cautelares, correctivas y/o provisionales, de oficio o a pedido de
+parte, en los casos sometidos a su conocimiento;
+(…)”
+31 “Artículo 43.- Son funciones específicas de la Superintendencia Adjunta de Supervisión de Conductas
+de Mercados:
+13. En el ámbito de su competencia imponer sanciones en primera instancia administrativa por la
+comisión de infracciones cuyo control de cumplimiento corresponda a la Superintendencia Adjunta de
+Supervisión de Conductas de Mercados, con excepción de las infracciones a las normas sobre
+oportunidad en la presentación de información periódica o eventual. La resolución de sanción respectiva
+podrá disponer la aplicación de medidas correctivas tendientes a revertir la situación alterada por la
+comisión de la infracción;
+(…)”
+32 “Artículo 43.- Son funciones específicas de la Superintendencia Adjunta de Supervisión de Conductas
+de Mercados:
+36. Otras que le delegue o encargue el Superintendente, el Directorio o le sean asignadas por la
+legislación sustantiva.”
+33 Expediente Nº 2020035518
+
+19
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+HIDRANDINA comunicó la designación la sociedad de auditoría para el ejercicio 2020;
+asimismo, dicha empresa cumplió con presentar de manera oportuna sus Estados
+Financieros Individuales Anuales, mediante hecho de importancia del 16 de marzo de
+202134;
+Que, por lo tanto, señala el órgano instructor que en
+aplicación del principio de razonabilidad a que se refiere el numeral 3 del artículo 24835
+del TUO de la LPAG imponer multas entre 25 y 50 UIT para esta clase de infracciones
+resulta excesiva y no es proporcional al incumplimiento materia del presente
+procedimiento administrativo sancionador, por lo que propuso se imponga una sanción
+de multa en el rango correspondiente a infracciones leves, las cuales conforme al
+artículo 35 del REGLAMENTO DE SANCIONES, son sancionables con amonestación o multa
+no menor a una (1) UIT y hasta veinticinco (25) UIT;
+Que, por su parte la SASCM en el considerando 50 de la
+RESOLUCIÓN señala que si bien comparte la esencia del análisis efectuado por el órgano
+instructor respecto de la configuración del incumplimiento del cargo36, y que la sanción
+a ser impuesta debe ser una multa correspondiente al nivel de las infracciones leves, no
+está de acuerdo con el monto de la multa propuesta en el presente procedimiento
+administrativo sancionador;
+Que, en ese sentido, debe señalarse que la SASCM
+fundamentó su decisión de incrementar de cinco (5) a diez (10) UIT la multa a imponerse
+a HIDRANDINA en base a lo señalado en el considerando 51 de la RESOLUCIÓN: “Que, del
+análisis de los Criterios de Sanción detallados en los considerandos anteriores y de la
+evaluación efectuada por esta Superintendencia Adjunta desarrollada y expuesta en la
+presente Resolución, se ha podido determinar la responsabilidad del Emisor por no
+comunicar como hecho de importancia la fecha de inicio del trabajo de auditoría de
+Caipo y Asociados Sociedad Civil de R.L. para el ejercicio 2020; y habiéndose verificado
+que en el presente PAS producto de la no comunicación de la información materia del
+Oficio de Cargo se ha producido una grave afectación a los bienes jurídicos tutelados
+por la normas del mercado de valores (transparencia del mercado, protección del
+inversionista, interés público, confianza de los participantes del mercado), se ha
+34
+
+Expediente Nº 2021009903
+Artículo 248.- Principios de la potestad sancionadora administrativa
+La potestad sancionadora de todas las entidades está regida adicionalmente por los siguientes
+principios: (…)
+3. Razonabilidad.- Las autoridades deben prever que la comisión de la conducta sancionable no resulte
+más ventajosa para el infractor que cumplir las normas infringidas o asumir la sanción. Sin embargo, las
+sanciones a ser aplicadas deben ser proporcionales al incumplimiento calificado como infracción,
+observando los siguientes criterios que se señalan a efectos de su graduación:
+a) El beneficio ilícito resultante por la comisión de la infracción;
+b) La probabilidad de detección de la infracción;
+c) La gravedad del daño al interés público y/o bien jurídico protegido;
+d) El perjuicio económico causado;
+e) La reincidencia, por la comisión de la misma infracción dentro del plazo de un (1) año desde que
+quedó firme la resolución que sancionó la primera infracción;
+f) Las circunstancias de comisión de la infracción; y,
+g) La existencia o no de intencionalidad en la conducta del infractor.
+36
+Cabe anotar que la RESOLUCIÓN respecto de los antecedentes del infractor, precisa que de conformidad
+con el inciso a) del artículo 25 del Reglamento de Sanciones, se consideran antecedentes, las sanciones
+firmes impuestas por la SMV dentro del plazo de cuatro (4) años anteriores a la comisión de la infracción
+por sancionar, y no se consideran antecedentes la comisión de la misma infracción en el año previo a la
+infracción por sancionar, por lo que en el caso de HIDRANDINA, se ha verificado en el Sistema de Sanciones
+de la S;V que la referida empresa no cuenta con antecedentes de sanción.
+35
+
+20
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+determinado que corresponde imponer al Emisor por no comunicar un hecho de
+importancia una multa total de 10 UIT37, equivalente a S/ 43,000.00 (Cuarenta y Tres Mil
+y 00/100 Soles);
+Que, con relación a este aspecto HIDRANDINA en sus
+ALEGATOS, manifiesta que no existe motivación suficiente para la sanción impuesta, no
+encontrándose de acuerdo con el importe de la multa impuesta en la RESOLUCIÓN, en la
+medida que no existe una adecuada motivación para incrementar a diez (10) UIT la
+sanción de cinco (5) UIT que el órgano instructor en su oportunidad propuso;
+Que, respecto a ese extremo, este Despacho considera
+que no existe motivación suficiente para la sanción de diez (10) UIT impuesta, no
+encontrándose de acuerdo con dicho importe, en la medida que no existe una adecuada
+motivación para incrementar a diez (10) UIT la sanción de cinco (5) UIT que el órgano
+instructor propuso en su oportunidad. En efecto, la RESOLUCIÓN emitida por la SASCM
+menciona en su considerando 51, como sustento de dicho incremento, que como
+producto de la no comunicación de la información materia del OFICIO DE CARGOS se ha
+producido una grave afectación a los bienes jurídicos tutelados por las normas del
+mercado de valores como son protección del inversionista, interés público, confianza de
+los participantes del mercado, sin embargo no se verifica en la RESOLUCIÓN sustento o
+desarrollo de la forma en que la infracción cometida por HIDRANDINA afectó gravemente
+los bienes jurídicos mencionados, limitándose simplemente a enunciarlos. También
+menciona como elemento adicional que se produjo grave afectación a la transparencia,
+elemento que fue analizado cuando se evaluó el criterio de sanción denominado
+“gravedad del daño al interés público y/o bien jurídico protegido”, por lo que no
+constituye un nuevo factor que justifique el incremento de la multa;
+Que, por lo expuesto, en el caso analizado se concluye que
+las razones expuestas en el considerando 51 de la RESOLUCIÓN no fundamentan, visto
+el análisis efectuado por el órgano instructor, el incremento de la multa a diez (10) UIT;
+Que, además, debe tenerse en cuenta que las decisiones
+de la autoridad administrativa deben respetar las garantías al debido procedimiento, así
+como el ordenamiento jurídico vigente, situación que no ocurre en este extremo de la
+RESOLUCIÓN, pues al incrementarse el monto de la multa sin contar con una justificación
+válida se convierte en arbitraria y desproporcionada, conforme se desprende de la
+sentencia 04103-2009-PA/TC, mencionada en considerandos precedentes;
+Que, por las razones expuestas, resulta atendible el
+argumento de HIDRANDINA respecto a que la multa resulta ser desproporcional,
+habiéndose determinado además que no se ha motivado de forma suficiente el
+incremento de la multa impuesta como sanción, y atendiendo a que de la evaluación de
+los criterios de sanción en el caso analizado se verifica que HIDRANDINA no cuenta con
+antecedentes de sanción, no tiene la condición de reincidente, no se ha generado un
+perjuicio económico o una grave repercusión en el mercado, no ha obtenido un beneficio
+ilegal y no hubo dolo en la comisión de la infracción, de manera excepcional y acorde
+con lo debidamente sustentado y motivado por el órgano instructor, correspondería en
+el caso analizado reducir de oficio el monto de la multa impuesta a la referida empresa;
+y,
+37
+
+Valor de la UIT (2020): S/ 4 300 (Decreto Supremo N° 380-2019-EF).
+
+21
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Estando a lo dispuesto por el numeral 26 del artículo 12
+del Reglamento de Organización y Funciones de la SMV, aprobado por Decreto
+Supremo N° 216-2011-EF;
+RESUELVE:
+Artículo 1º.- Declarar fundado en parte el recurso de
+apelación interpuesto por Empresa Regional de Servicio Público de Electricidad
+Electronorte Medio S.A. – HIDRANDINA S.A. contra la Resolución de Superintendencia
+Adjunta SMV N° 092-2022-SMV/11, en el extremo del monto de la multa impuesta
+mediante el artículo 2º de la citada Resolución de Superintendencia Adjunta Nº 0922022-SMV/11.
+Artículo 2º.- Graduar el monto de la multa impuesta
+mediante el artículo 2º de la Resolución de Superintendencia Adjunta N° 092-2022SMV/11 a cinco (5) UIT vigentes a la fecha de la comisión de la infracción señalada en
+el artículo 1º de la referida resolución, equivalente a S/ 21,500.00 (Veintiún Mil
+Quinientos y 00/100 Soles), por las razones expuestas en la parte considerativa de la
+presente resolución.
+Artículo 3º.- Dar por agotada la vía administrativa.
+Artículo 4º.- Transcribir la presente resolución a Empresa
+Regional de Servicio Público de Electricidad Electronorte Medio S.A. – HIDRANDINA
+S.A.
+Artículo 5º.- Disponer la difusión de la presente resolución
+en la Página Institucional de la Superintendencia del Mercado de Valores en la
+Plataforma Digital Única del Estado Peruano (www.gob.pe/smv).
+Regístrese, comuníquese y publíquese.
+
+Lorena Masías Quiroga
+Superintendente del Mercado de Valores
+
+22
+
+

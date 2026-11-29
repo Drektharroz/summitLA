@@ -1,0 +1,679 @@
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Resolución de Superintendencia Adjunta SMV
+Nº 062-2024-SMV/11
+Lima, 26 de setiembre de 2024
+Sumilla:
+
+Sancionar a Electro Sur Este S.A.A. con una
+multa de 2.1 UIT por haber incurrido en una
+(1) infracción de naturaleza grave tipificada
+en el inciso 2.19 numeral 2 del Anexo I del
+Reglamento de Sanciones.
+
+Administrado :
+
+ELECTRO SUR ESTE S.A.A.
+
+Asunto
+
+:
+
+Procedimiento Administrativo Sancionador de doble instancia
+administrativa
+
+Tipo Principal :
+
+Inciso 2.19 del numeral 2 del Anexo I del Reglamento de
+Sanciones
+INFRACCION GRAVE
+
+Expediente N° :
+
+2024008708
+El
+
+Superintendente
+
+Adjunto
+
+de
+
+Supervisión
+
+de
+
+Conductas de Mercados
+VISTOS:
+El expediente administrativo N° 2024008708 conteniendo
+el procedimiento administrativo sancionador iniciado por la Intendencia General de
+Cumplimiento de Conductas de la Superintendencia del Mercado de Valores – SMV (en
+adelante, la IGCC), en contra de Electro Sur Este S.A.A. (en adelante, Emisor); así como
+el Informe N° 959-2024-SMV/11.2 del 04 de setiembre de 2024 (en adelante, el Informe),
+emitido por dicha IGCC;
+CONSIDERANDO:
+I.
+
+FUNCIÓN Y COMPETENCIA DE LA SASCM
+
+1.
+Que, la IGCC —órgano instructor de los
+procedimientos administrativos sancionadores (en adelante, el PAS) a que se refiere el
+presente caso—, ha puesto en conocimiento de la Superintendencia Adjunta de
+Supervisión de Conductas de Mercados de la SMV (en adelante, SASCM), el PAS del
+expediente administrativo N° 2024008708 con el fin de que emita decisión como órgano
+sancionador de primera instancia administrativa en dicho PAS. De este modo, la SASCM
+
+1
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+asume competencia en observancia del ejercicio de la función de supervisión y de la
+facultad sancionadora de la Superintendencia del Mercado de Valores – SMV
+establecidas mediante el Texto Único Concordado de su Ley Orgánica, Decreto Ley Nº
+26126 (en adelante, LOSMV), y el Texto Único Ordenado de la Ley del Mercado de
+Valores, Decreto Legislativo N° 861, aprobado por Decreto Supremo N° 020-2023-EF11 (en adelante, TUO LMV); así como por lo previsto en el Reglamento de Sanciones,
+aprobado por Resolución SMV N° 035-2018-SMV/01 (en adelante, Reglamento de
+Sanciones); y, en los artículos 42 y 43 del Reglamento de Organización y Funciones de
+la Superintendencia del Mercado de Valores – SMV, aprobado por Decreto Supremo Nº
+216-2011-EF (en adelante, ROF-SMV), en el sentido de que es función específica de
+la SASCM, imponer sanciones en primera instancia administrativa por la comisión
+de infracciones cuyo control de cumplimiento corresponda a la referida
+Superintendencia Adjunta. Asimismo; la SASCM cuenta con las facultades para dictar
+medidas correctivas tendientes a revertir la situación alterada por la comisión de la
+infracción;
+2.
+Que, al presente PAS le corresponde dos (2)
+instancias administrativas de conformidad con el artículo 15 del Reglamento de
+Sanciones, y a lo establecido en el numeral 26 del artículo 12 del ROF-SMV, los cuales
+establecen que el Superintendente del Mercado de Valores resuelve las apelaciones
+contra las resoluciones emitidas en primera instancia por el Superintendente Adjunto de
+la SASCM, con excepción de los procedimientos de instancia única;
+II.
+
+HECHOS, CARGOS Y DESCARGOS DEL ADMINISTRADO
+
+2.1 Hechos
+3.
+Que, se evaluó si el Emisor cumplió su obligación de
+informar la fecha de registro observando los plazos establecidos en el Reglamento sobre
+Fecha de Corte, Registro y Entrega, aprobado por Resolución CONASEV Nº 069-2006EF/94.10 (en adelante, Reglamento de Fechas);
+
+2.2 Cargos
+4.
+Que, como resultado de dicha evaluación, mediante
+Oficio N° 890-2024-SMV/11.2 del 02 de abril de 2024 (en adelante, el Oficio de Cargo),
+se formuló cargo al Emisor porque no habría cumplido con informar la fecha de registro
+observando los plazos establecidos en el Reglamento de Fechas;
+
+2.3 Descargos
+5.
+Que, mediante escrito presentado el 16 de abril de
+2024, el Emisor presentó sus descargos correspondientes, señalando como único
+argumento de descargo que el hecho de importancia por el cual se comunicó las fechas
+de registro y entrega del 25 y 27 de abril de 2023, respectivamente; fue remitido vía
+MVNet el 04 de abril de 2023 y no el 05 de abril como aparece en el cargo de recepción.
+1
+
+Mediante Decreto Supremo N° 020-2023-EF, publicado el 10 de febrero de 2023 en el Diario Oficial El
+Peruano se aprobó el Texto Único Ordenado de la Ley del Mercado de Valores, Decreto Legislativo N° 861.
+
+2
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+La discordancia de fechas, el Emisor la atribuye a un error del sistema;
+6.
+Que, en ese sentido, el Emisor considera que el
+supuesto error se evidencia en la fecha que aparece en el hecho de importancia
+señalando como fecha de envío, el 04 de abril de 2023. El Emisor indica que dicha fecha
+no puede ser digitada o modificada, por lo que, si se registró el cargo de envío con una
+fecha posterior, fue un error que debe ser atribuido al sistema MVNet y no al Emisor;
+7.
+Que, finalmente, como parte de sus descargos, el
+Emisor adjuntó un correo electrónico que habría sido cursado el 11 de abril de 2024 a
+atencionSMV@smv.gob.pe, mediante el cual solicita un reporte sobre la ocurrencia o no
+de alguna incidencia o falla en el Sistema MVNet del 04 de abril de 2023;
+8.
+Que, mediante Decreto Supremo N° 004-2019-JUS,
+se aprobó el Texto Único Ordenado de la Ley del Procedimiento Administrativo General,
+Ley N° 27444 (en adelante, TUO de la LPAG), que contiene normas comunes para las
+actuaciones de la función administrativa del Estado y regula todos los procedimientos
+administrativos desarrollados en las entidades, incluyendo los procedimientos
+especiales. Asimismo, el numeral 3) del artículo 248 del TUO de la LPAG, señala los
+criterios referentes a la graduación de la sanción: (a) El beneficio ilícito resultante por la
+comisión de la infracción, (b) La probabilidad de detección de la infracción, (c) La
+gravedad del daño al interés público y/o bien jurídico protegido, (d) EI perjuicio
+económico causado, (e) La reincidencia por la comisión de la misma infracción dentro
+del plazo de un (1) año desde que quedó firme la resolución que sancionó la primera
+infracción, (f) Las circunstancias de la comisión de la infracción, y (g) La existencia o no
+de intencionalidad en la conducta del infractor;
+9.
+Que, el cargo formulado y los criterios referentes a la
+graduación de la sanción han sido materia de evaluación en el Informe, el cual ha sido
+puesto en conocimiento de la SASCM;
+10. Que, en observancia de lo dispuesto por el numeral
+5 del artículo 255 del TUO de la LPAG, mediante Oficio N° 3969-2024-SMV/11 del 10
+de setiembre de 2024, se remitió al Emisor el Informe, para que este formule sus
+alegaciones dentro del plazo de cinco (5) días hábiles, es decir, hasta el 16 de setiembre
+de 2024;
+11. Que, el 16 de setiembre de 2024, dentro del plazo
+para presentar alegatos al Informe, el Emisor presentó escrito mediante el cual reconoce
+responsabilidad de forma expresa respecto de la infracción materia de cargo;
+III.
+
+CUESTIONES A DETERMINAR
+12.
+
+Que, en el presente PAS corresponde determinar lo
+
+siguiente:
+(i)
+
+Si el Emisor incurrió o no en la infracción señalada en el Oficio de Cargo e Informe;
+
+(ii)
+
+Si corresponde o no imponer una sanción al Emisor;
+
+IV.
+
+ANÁLISIS
+
+4.1 Normatividad aplicable
+
+3
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Información financiera
+13. Que, el segundo párrafo del artículo 13 del TUO de
+la LMV establece lo siguiente: “(…) Las personas jurídicas inscritas en el Registro y el
+emisor de valores inscritos están obligados a presentar la información que la presente
+ley y otras disposiciones de carácter general establezcan, siendo responsables por la
+veracidad de dicha información”;
+14. Que, de acuerdo a lo anterior, el artículo 7 del
+Reglamento de Fechas, señala: “El emisor deberá informar la fecha de registro dentro
+del plazo de quince días de haberse producido el acuerdo societario o, en su caso, de
+haberse realizado la inscripción correspondiente en los Registros Públicos.
+Adicionalmente, sea que se trate de un acto inscribible o de un acto no inscribible, la
+fecha de registro deberá ser informada por lo menos doce días antes del día
+determinado por el emisor como fecha de registro. Dicho plazo no incluye el día de la
+comunicación como hecho de importancia ni el día establecido como fecha de registro.
+La fecha de entrega que no se encuentre relacionada con una fecha de registro debe
+ser informada dentro del plazo de quince días posteriores a la inscripción
+correspondiente en los Registros Públicos.
+La fecha de entrega a que se refiere el párrafo precedente debe ser informada como
+hecho de importancia por lo menos cinco días antes del día determinado por el emisor
+como fecha de entrega. Dicho plazo no incluye el día de la comunicación como hecho
+de importancia ni el día establecido como fecha de entrega.” (Subrayados agregados);
+15. Que, para efectos de determinar la posible sanción,
+esta infracción se encuentra tipificada en el inciso 2.19 del numeral 2 del Anexo I del
+Reglamento de Sanciones, que señala que constituye infracción grave: “Informar las
+fechas de registro y entrega sin observar los plazos y demás disposiciones establecidas
+en el reglamento de la materia”;
+16. Que, de acuerdo con el artículo 38 del Reglamento
+de Sanciones, dicha infracción es sancionable con multa mayor de veinticinco (25) UIT
+y hasta cincuenta (50) UIT;
+
+4.2 Evaluación del caso
+17. Que, en el expediente administrativo N°
+2024008708, que contiene la documentación del presente PAS, se aprecia que
+mediante Memorándum N° 3067-2023-SMV/11.1 del 24 de julio de 2023 (Expediente N°
+2023031695), la Intendencia General de Supervisión de Conductas (en adelante, IGSC)
+—órgano de la Superintendencia del Mercado de Valores – SMV que tiene dentro de
+sus funciones y facultades, la supervisión del cumplimiento de las normas aplicables a
+las sociedades auditoras contratadas por las empresas con valores inscritos en el
+RPMV, evaluando los indicios de posibles infracciones, y remite, para su consideración,
+los informes de indicios de infracción respectivos, a la IGCC—, remitió a la IGCC, el
+resultado de su evaluación, y específicamente lo referido al presente caso;
+18. Que, se debe tener presente que los procedimientos
+y formas legales con que la IGSC conduce su actividad de fiscalización y/o de
+
+4
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+supervisión y al concluirla con un informe de indicios de infracción, determinan que su
+pronunciamiento u opinión sobre un tema específico de supervisión —que inclusive
+hasta puede contener una decisión, como por ejemplo, la adopción de medidas
+correctivas—, sea un opinión sobre el fondo del asunto; debiendo precisarse que dicha
+opinión y el informe de indicios de infracción de la IGSC, no es vinculante para la IGCC,
+según se establece en el segundo párrafo del artículo 9 del Reglamento de Sanciones2
+3
+;
+19. Que, de este modo se tiene que en la evaluación de
+los hechos relacionados con el presente PAS han intervenido y participado previamente
+a la emisión de la presente Resolución, otros dos (2) órganos de la Superintendencia
+del Mercado de Valores – SMV, funcionalmente independientes entre sí y de este
+Despacho; primero la IGSC que en su oportunidad reportó los indicios de infracción y
+luego la IGCC que, como resultado de su evaluación, formuló el Oficio de Cargo y el
+Informe; y en este punto del PAS corresponde al Despacho de la SASCM emitir
+pronunciamiento conteniendo su decisión respecto a los cargos mencionados, siendo
+preciso indicar que por la naturaleza del mismo, tal como se ha señalado previamente,
+será una decisión de primera instancia administrativa;
+20. Que, con relación a los descargos presentados por
+el Emisor, se debe indicar lo siguiente:
+(i)
+
+Como se señaló antes, el Emisor indicó como único argumento que el hecho de
+importancia por el cual se comunicó las fechas de registro y entrega del 25 y 27 de
+abril del 2023, respectivamente; fue remitido vía MVNet el 04 de abril de 2023 y no
+el 05 de abril del 2023 como aparece en el cargo de recepción. Esta discordancia
+el Emisor la ha atribuido a un error del sistema MVNet de la SMV.
+De ser cierta la afirmación, el Emisor no se encontraría incurso en un
+incumplimiento toda vez que, si lo hubiera comunicado como hecho de importancia
+el 04 de abril de 2023, habría cumplido con el segundo párrafo del artículo 7 del
+Reglamento de Fechas, el cual señala que la fecha de registro deberá ser informada
+
+2
+
+3
+
+En el artículo 245 del TUO de la LPAG se señala como formas o modos en que la actividad de
+fiscalización podría concluirse las siguientes: 1) Constancia de conformidad de la actividad desarrollada
+por el administrado; 2) Recomendación de mejoras o correcciones de la actividad desarrollada por el
+administrado; 3) La advertencia de la existencia de incumplimientos no susceptibles de ameritar la
+determinación de responsabilidades administrativas; 4) La recomendación del inicio de un procedimiento
+con el fin de determinar las responsabilidades administrativas que correspondan; 5) La adopción de
+medidas correctivas y 6) Otras formas según lo establezcan las leyes especiales.
+«Artículo 9.- INDAGACIONES PRELIMINARES COMO CONSECUENCIA DE ACCIONES DE
+SUPERVISIÓN
+(…)
+Cuando dichos órganos concluyen que existen indicios suficientes de posibles infracciones
+administrativas remiten los informes correspondientes a las Intendencias Generales de Cumplimiento,
+las que determinan si corresponde iniciar o no un procedimiento administrativo sancionador. De ser el
+caso, las Intendencias Generales de Cumplimiento podrán realizar inspecciones o investigaciones
+adicionales de los indicios reportados. En el caso de las posibles infracciones en el ámbito del
+Reglamento de la Actividad de Financiamiento Participativo Financiero y sus Sociedades
+Administradoras, las indagaciones preliminares son realizadas por la Intendencia General de
+Investigación e Innovación, dependencia que de existir indicios suficientes de posibles infracciones
+administrativas determinará si corresponde iniciar o no un procedimiento administrativo sancionador.
+(…)».
+
+5
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+por lo menos doce días antes del día determinado por el emisor como fecha de
+registro.
+Siendo que el Emisor había señalado que el 11 de abril de 2024, remitió un correo
+a atencionSMV@smv.gob.pe solicitando un reporte sobre la ocurrencia o no de
+alguna falla o incidencia, la IGCC procedió a comunicarse con la OTI para saber del
+estado de la solicitud. No obstante, la OTI indicó que la solicitud no se había
+ejecutado ya que esa clase de solicitudes debían ser realizadas por el personal
+autorizado del Emisor y no por personal externo al mismo.
+(ii) Frente a dicha situación, se procedió a remitir el Memorándum
+N° 2498-2024-SMV/11.2 del 24 de junio de 2024, solicitando apoyo técnico a la OTI
+a fin de que pueda indicar de si existió o no un error en el sistema como lo alegó el
+Emisor en sus descargos, por lo que mediante Memorándum N° 2827-2024SMV/09 del 09 de julio de 2024, la OTI remitió su Informe Técnico a fin de analizar
+las acciones que el Emisor efectuó en el Sistema MVNet el 04 y 05 de abril de 2023.
+En tal sentido, se transcribe parte del Informe Técnico de la OTI:
+Imagen N° 1: Informe Técnico de la OTI del 09 de julio de 2024
+“Día 04/04/2023
+ Las últimas acciones realizadas en esta fecha fueron la creación de la carta
+CartaB40005_3_20230404153732.pdf y el acceso a la opción de “Firma y envío” a las 15:37:40
+pm (eventos resaltados en amarillo)
+ Luego de esta hora no se han realizado otras acciones en el sistema.
+
+Día 05/04/2023
+ En esta fecha se accede por primera vez al sistema a las 09:35:14 am (evento “Ingreso Exitoso
+a MVNET”)
+
+Como siguientes actividades realizadas en el sistema se tiene lo siguiente:
+ Se accede a “Firma y envío” a las 09:35:18 am (evento “Ingreso a Firma y Envío”, resaltado en
+verde)
+ Se ingresa a la opción de firmar el documento preparado a las 09:35:42 am (evento “Ingreso a
+Firma de Información”)
+ El sistema muestra la confirmación de la firma del documento a las 09:36:01 am (evento “Firma
+Información”, resaltado en naranja)
+ El usuario inicia el proceso de envío de información a las 09:36:23 am (evento “Inicio de Envío
+de Información”)
+ El sistema genera el cargo de la información enviada a las 09:36:30 am (evento “Generación
+Cargo MVNet”)
+
+6
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Lo señalado en el informe técnico de la OTI muestra claramente que lo dicho por el
+Emisor en sus descargos, no es correcto y que la razón por la que el hecho de
+importancia señala como fecha el 04 de abril de 2023, se debe a que el Emisor, en
+efecto, generó la carta estructurada del hecho de importancia, el 04 de abril de 2023
+a las 15:37 horas (“Generación de carta estructurada PDF”), sin embargo, dicho
+documento no fue firmado ni enviado en la misma fecha, tal y como se puede
+apreciar de los hechos del 04 de abril de 2023, descritos en el Informe Técnico de
+la OTI.
+(iii) Además, como se puede observar de los eventos del 05 de abril de 2023, ese día
+no se generó otra carta estructurada PDF con la fecha correcta (05 de abril de
+2023). Contrariamente, se procedió a firmar la carta del 04 de abril de 2023,
+generada el día anterior. De acuerdo al Informe Técnico, la firma y envío del hecho
+de importancia se produjo el 05 de abril de 2023 a las 09:36 horas, tal y como lo
+señala el Cargo de Recepción de Información, que a continuación se inserta:
+Imagen N° 2: Cargo de recepción de Información del 05 de abril de 2023
+
+Cargo de Recepción del Hecho de Importancia del 05 de abril de 2023 (Expediente N° 2023015346)
+
+21. Que, asimismo, mediante escrito presentado el 16
+de setiembre de 2024, el Emisor, dentro del plazo otorgado para formular alegatos al
+
+7
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+informe de instrucción, reconoció responsabilidad por la infracción de manera expresa;
+22. Que, en consecuencia, se acredita la conducta
+constitutiva de la infracción al haber comunicado el hecho de importancia que contenía
+la fecha de registro, el 05 de abril de 2023, es decir, sin observar el plazo establecido
+por el Reglamento de Fechas; y se determina la responsabilidad administrativa del
+Emisor, por lo que corresponde analizar la propuesta de sanción en atención a lo
+dispuesto por el principio de razonabilidad y a los criterios de sanción, la cual será
+evaluada en el siguiente apartado;
+V.
+
+DETERMINACIÓN DE LA SANCIÓN
+
+23. Que, cabe precisar que, los incumplimientos en
+informar las fechas de registro sin observar los plazos se encuentra tipificado en el
+numeral 2.19 del inciso 2 del Anexo I del Reglamento de Sanciones, aprobado por
+Resolución SMV N° 035-2018-SMV/01 (en adelante, Reglamento de Sanciones), que
+señala que constituye infracción grave: “Informar las fechas de registro y entrega sin
+observar los plazos y demás disposiciones establecidas en el reglamento de la materia”.
+(Subrayado agregado);
+24. Que, De acuerdo con el artículo 34 del Reglamento
+de Sanciones, dicha infracción es sancionable con multa mayor de veinticinco (25) UIT
+y hasta cincuenta (50) UIT;
+25. Que, a efectos de determinar la sanción a imponerse
+al Emisor se deben tener en cuenta los criterios de sanción establecidos en el artículo
+344 del TUO de la LMV, el numeral 3) del artículo 248 del TUO de la LPAG y lo dispuesto
+por el artículo 25 del Reglamento de Sanciones (en adelante, Criterios de Sanción);
+CRITERIOS DE SANCIÓN
+26. Que, respecto a la gravedad del daño al interés
+público y/o bien jurídico protegido, se debe indicar que conforme a la exposición de
+motivos del Reglamento de Fechas, las obligaciones contenidas en el mismo, tienen
+carácter informativo, por lo que en atención al principio de la calidad de la información
+(artículo 13 del TUO de la LMV), la información debe ser veraz, suficiente y oportuna.
+De esta manera se protege a los inversionistas y se reduce la asimetría en el acceso a
+la información, por lo tanto, el bien jurídico protegido es la transparencia del mercado de
+valores, que al ser transgredido afecta al interés público. En ese sentido, resulta exigible
+que los participantes del mercado de valores, publiquen o remitan información bajo los
+estándares de la veracidad, suficiencia y la oportunidad;
+27. Que, con relación a los antecedentes de sanción,
+el artículo 25 del Reglamento de Sanciones establece que son antecedentes del
+infractor, las sanciones que le son impuestas por la SMV y que quedaron firmes dentro
+de los cuatro (04) años anteriores al momento de la comisión de la infracción por
+sancionar; asimismo, no se consideran antecedentes, la comisión de la misma infracción
+en el año previo a la infracción por sancionar, toda vez que esta comisión sería calificada
+como reincidencia. De acuerdo a ello, se ha verificado que el Emisor cuenta con
+antecedentes de sanción, conforme ha sido señalado en el Informe;
+
+8
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+28. Que, con relación a la reincidencia por la
+comisión de la misma infracción, el literal b) del artículo 25 del Reglamento de
+Sanciones establece que se tiene en cuenta aquella sanción firme impuesta por la
+Superintendencia del Mercado de Valores – SMV dentro del plazo de un (1) año anterior
+a la comisión de la infracción por sancionar. Al respecto, se ha verificado que no existe
+reincidencia por parte del Emisor con relación a la infracción referida a informar las
+fechas de registro sin observar los plazos establecidos en la normativa de acuerdo a lo
+evaluado en el Informe;
+29. Que, en relación a las circunstancias de la
+infracción, se ha verificado que el Emisor, al establecer como fecha de registro el 25
+de abril de 2023, no habría cumplido con el segundo párrafo del artículo 7 del
+Reglamento de Fechas, toda vez que entre el día en el que comunicó la fecha de registro
+(05 de abril de 2023) y la fecha establecida como fecha de registro (25 de abril de 2023),
+transcurrieron solo once (11) días, cuando el Reglamento de Fechas señala doce (12)
+días;
+30. Que, respecto al perjuicio económico causado y
+su repercusión en el mercado, no se ha evidenciado que el incumplimiento haya
+producido un perjuicio cuantificable, entendiéndose como un daño económico
+ocasionado a uno o varios inversionistas;
+31. Que, en cuanto al beneficio ilícito resultante de la
+comisión de la infracción, se puede afirmar que no se cuenta con elementos
+suficientes para indicar que el Emisor obtuvo un beneficio ilegal como consecuencia de
+la comisión de las infracciones bajo evaluación;
+32. Que, por otro lado, respecto a la probabilidad de
+detección de la infracción, se debe señalar que la probabilidad de detección de la
+infracción cometida es alta, debido a que esta clase de incumplimientos son detectados
+por la propia SMV mediante acciones periódicas de control;
+33. Que, respecto a la existencia o no de
+intencionalidad en la conducta del infractor, se considera que el accionar del Emisor
+no fue intencional, pero sí negligente, al no haber actuado con la debida diligencia en el
+cumplimiento de sus obligaciones;
+APLICACIÓN DE SANCIÓN CORRESPONDIENTE A UNA CLASIFICACIÓN
+INFERIOR A LA PREVISTA
+34. Que, el último párrafo del artículo 25 del Reglamento
+de Sanciones señala que, cuando de la evaluación de los criterios antes mencionados,
+se advierta que no existe proporcionalidad entre la sanción a imponer y los hechos
+imputados, por excepción y mediante resolución fundamentada, se puede imponer una
+sanción correspondiente a una clasificación inferior a la prevista;
+35. Que, en el presente PAS y de la evaluación de los
+criterios de sanción, esto es que si bien el Emisor tiene antecedentes de sanción, no
+tiene la condición de reincidente, no se observa que se haya generado un perjuicio
+económico o una grave repercusión en el mercado, no ha obtenido un beneficio ilegal y
+no hubo dolo en la comisión de la infracción; y sobre todo, su error en el cálculo de los
+doce días entre la comunicación de la fecha de registro (05 de abril de 2023) y la fecha
+establecida como fecha de registro (25 de abril de 2023) se trató de un error de
+
+9
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+contabilización de un (01) día; se considera que, por excepción, se puede imponer una
+sanción correspondiente a una clasificación inferior a la prevista, es decir, sancionar la
+infracción imputada al Emisor como si se tratase de una infracción leve, la cual conforme
+al artículo 35 del Reglamento de Sanciones, es sancionable con amonestación o multa
+no menor a una (1) UIT y hasta veinticinco (25) UIT;
+36. Que, en atención a los Criterios de Sanción y de la
+evaluación efectuada por esta Superintendencia Adjunta corresponde imponer al Emisor
+como sanción, una multa de 3.00 UIT equivalente a S/ 14,850.00 (Catorce Mil
+Ochocientos Cincuenta y 00/100 Soles);
+RECONOCIMIENTO DE RESPONSABILIDAD POR INFRACCIÓN
+37. Que, de acuerdo al artículo 26 del Reglamento de
+Sanciones, concordante con el numeral 2 del artículo 257 del TUO de la LPAG,
+constituye atenuante de responsabilidad el reconocimiento de responsabilidad del
+infractor de manera expresa y por escrito;
+38. Que, conforme ha sido señalado, mediante escrito
+presentado el 16 de setiembre de 2024, el Emisor, dentro del plazo otorgado para
+formular alegatos al Informe, reconoció responsabilidad por la infracción de manera
+expresa;
+39. Que, en atención a ello, corresponde aplicar una
+reducción de la multa en 30%, conforme establece el numeral 2 del artículo 26 del
+Reglamento de Sanciones: “2. Si el reconocimiento se presenta de manera posterior al
+vencimiento del plazo otorgado para la presentación de descargos y antes del
+vencimiento del plazo otorgado para formular alegaciones al informe de instrucción, el
+monto de reducción será de treinta por ciento (30%).”;
+40. Que, en consecuencia, realizando el descuento por
+el reconocimiento de responsabilidad por infracción corresponde imponer al Emisor
+como sanción una multa total de 2.1 UIT equivalente a S/ 10,395.00 (Diez Mil
+Trescientos Noventa y Cinco y 00/100 Soles), y;
+Estando a lo dispuesto en los numerales 13 y 36 del
+artículo 43 del Reglamento de Organización y Funciones de la Superintendencia del
+Mercado de Valores, aprobado por Decreto Supremo N° 216-2011-EF;
+RESUELVE:
+Artículo 1º.- Declarar que la Electro Sur Este S.A.A. ha
+incurrido en una (1) infracción de naturaleza grave tipificada en el inciso 2.19 del numeral
+2 del Anexo I del Reglamento de Sanciones, aprobado por Resolución SMV N° 0352018-SMV/01, por no haber informado la fecha de registro observando los plazos
+establecidos en el Reglamento sobre Fecha de Corte, Registro y Entrega, aprobado por
+Resolución CONASEV Nº 069-2006-EF/94.10.
+Artículo 2º.- Sancionar a Electro Sur Este S.A.A. con una
+multa de 2.1 UIT equivalente a S/ 10,395.00 (Diez Mil Trescientos Noventa y Cinco y
+00/100 Soles), por lo dispuesto en el artículo 1° de la presente Resolución.
+Artículo 3º.- La presente Resolución no agota la vía
+administrativa, pudiendo ésta ser impugnada ante esta Superintendencia Adjunta de
+
+10
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Supervisión de Conductas de Mercados mediante la interposición del recurso de
+reconsideración o apelación, recursos administrativos reconocidos en el artículo 218 del
+Texto Único Ordenado de la Ley N° 27444, Ley del Procedimiento Administrativo
+General, aprobado por Decreto Supremo N° 004-2019-JUS, dentro del plazo de quince
+(15) días hábiles contados a partir del día siguiente de su notificación, por tratarse de un
+procedimiento de doble instancia administrativa. En caso la presente Resolución no sea
+impugnada, podrá acogerse al régimen de reducción de la sanción correspondiente.
+Artículo 4º.- En caso que la presente Resolución no sea
+objeto de impugnación, deberá ser publicada en la “Página Institucional de la SMV en
+la Plataforma Digital Única del Estado Peruano para Orientación al Ciudadano
+(www.gob.pe/smv)”, en observancia de lo dispuesto por el numeral 1 del artículo 7 de la
+“Política sobre difusión de proyectos normativos, normas legales de carácter general,
+agenda temprana y otros actos administrativos de la SMV”, aprobada por Resolución
+SMV N° 014-2014-SMV/01, y por lo dispuesto en el último párrafo del artículo 14 del
+Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01.
+Artículo 5º.- Transcribir la presente Resolución a Electro
+Sur Este S.A.A.
+Regístrese, comuníquese y publíquese.
+
+Carlos Rivero Zevallos
+Superintendente Adjunto
+Superintendencia Adjunta de Supervisión de Conductas de Mercados
+
+11
+
+

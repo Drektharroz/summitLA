@@ -1,0 +1,776 @@
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Firmado
+Digitalmente por:
+RIVERO
+Firmado
+ZEVALLOS Carlos
+DigitalmenteFabian
+por: FAU
+MENESES 20131016396 soft
+CAMARGO Carlos
+Fecha: 6/02/2025
+Enrique FAU10:16:51
+20131016396
+hard
+Fecha: 5/02/2025
+16:38:34
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+Resolución de Superintendencia Adjunta SMV
+Nº 012-2025-SMV/11
+
+Lima, 05 de febrero de 2025
+
+Sumilla:
+
+Sancionar a PANORO MINERALS LTD con
+una multa total de 10 UIT, por haber
+incurrido en una (01) infracción de
+naturaleza grave tipificada en el inciso 2.10
+del numeral 2 del Anexo I del Reglamento
+de Sanciones.
+
+Administrado :
+
+PANORO MINERALS LTD.
+
+Asunto
+
+:
+
+Procedimiento Administrativo Sancionador con doble instancia
+administrativa
+
+Tipo Principal :
+
+Inciso 2.10 del numeral 2 del Anexo I del Reglamento de
+Sanciones
+INFRACCIÓN GRAVE
+
+Expediente N° :
+
+2024042471
+El
+
+Superintendente
+
+Adjunto
+
+de
+
+Supervisión
+
+de
+
+Conductas de Mercados
+VISTO:
+El expediente administrativo N° 2024042471 conteniendo
+el procedimiento administrativo sancionador (en adelante, el PAS) iniciado por la
+Intendencia General de Cumplimiento de Conductas de la Superintendencia del
+Mercado de Valores – SMV (en adelante, la IGCC), en contra de PANORO MINERALS
+LTD (en adelante, el Emisor); así como el Informe N° 1617-2024-SMV/11.2 (en adelante,
+el Informe), emitido por la IGCC;
+CONSIDERANDO:
+I.
+
+FUNCIÓN Y COMPETENCIA DE LA SASCM
+
+1.
+Que, la IGCC —órgano instructor del PAS a que se
+refiere el presente caso—, ha puesto en conocimiento de la Superintendencia Adjunta
+de Supervisión de Conductas de Mercados de la SMV (en adelante, SASCM), el PAS
+del expediente administrativo N° 2024042471 con el fin de que emita decisión como
+órgano sancionador de primera instancia en dicho PAS. De este modo, la SASCM
+
+1
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+asume competencia en observancia del ejercicio de la función de supervisión y de la
+facultad sancionadora de la SMV establecidas mediante el Texto Único Concordado de
+su Ley Orgánica, Decreto Ley Nº 26126 (en adelante, LOSMV), y el Texto Único
+Ordenado de la Ley del Mercado de Valores, Decreto Legislativo N° 861, aprobado por
+Decreto Supremo N° 020-2023-EF-1 (en adelante, TUO de la LMV); así como por lo
+previsto en el Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018SMV/01 (en adelante, Reglamento de Sanciones); y, en los artículos 42 y 43 del
+Reglamento de Organización y Funciones de la SMV, aprobado por Decreto Supremo
+Nº 216-2011-EF (en adelante, ROF-SMV), en el sentido de que es función específica
+de la SASCM, imponer sanciones en primera instancia administrativa por la
+comisión de infracciones cuyo control de cumplimiento corresponda a la referida
+Superintendencia Adjunta. Asimismo; la SASCM cuenta con las facultades para dictar
+medidas correctivas tendientes a revertir la situación alterada por la comisión de la
+infracción;
+2.
+Que, al presente PAS le corresponden dos (2)
+instancias administrativas de conformidad con el primer párrafo del artículo 14 del
+Reglamento de Sanciones y el numeral 13 del artículo 43 del ROF-SMV, los cuales
+establecen que, entre otras, es función específica del Superintendente Adjunto de la
+SASCM, imponer sanciones en primera instancia administrativa por la comisión de
+infracciones cuyo control de cumplimiento corresponda a la SASCM. Complementario a
+ello, de conformidad con el artículo 15 del Reglamento de Sanciones y el numeral 26
+del artículo 12 del ROF-SMV, el Superintendente del Mercado de Valores resuelve las
+apelaciones contra las resoluciones emitidas en primera instancia por el
+Superintendente Adjunto de la SASCM, con excepción de los procedimientos de
+instancia única;
+II.
+
+HECHOS, CARGOS Y DESCARGOS
+
+2.1
+
+Hechos
+
+3.
+Que, se evaluó si el Emisor cumplió o no con divulgar
+al mercado de valores el hecho de importancia referido a la suspensión de la
+negociación de las acciones comunes del Emisor en el TSXV Venture Exchange – TSXV
+(mercado de origen), dispuesta por la “Investment Industry Regulatory Organization of
+Canada - IIROC” el 12 de octubre de 2021;
+4.
+Que, al respecto, mediante carta EMI-491/2021 del
+12 de octubre de 2021, la Bolsa de Valores de Lima (BVL) informó al Emisor que, en la
+fecha, había procedido a la suspensión de la negociación en Rueda de Bolsa de sus
+acciones comunes, y que dicha suspensión se realizaba al haber tomado conocimiento
+de la suspensión de la negociación de dichos valores dispuesta en Canadá por la IIROC.
+Asimismo, la BVL solicitó al Emisor que cumpla con informar como hecho de importancia
+al mercado peruano la suspensión de la negociación de sus valores en su mercado de
+origen y en la Rueda de Bolsa, así como, informar en la oportunidad en que se produzca,
+el levantamiento de la referida suspensión;
+5.
+Que, mediante carta EMI-534/2021 del 28 de octubre
+de 2021, la BVL reiteró al Emisor que la información relativa a la suspensión de la
+negociación de las acciones de Panoro en la TSXV del 12 de octubre de 2021 reanudada
+el 13 de octubre de 2021 constituye un hecho de importancia que debió cumplir con
+
+2
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+informar al mercado;
+2.2
+
+Cargo
+
+6.
+Que, de la verificación de los registros de control
+referentes a la presentación de información al Registro Público del Mercado de Valores
+— RPMV, se verificó que el Emisor no habría cumplido con comunicar como hecho de
+importancia la suspensión dispuesta por IIROC de la negociación de las acciones
+comunes del Emisor en el TSXV, ocurrida el 12 de octubre de 2021, que debió ser
+comunicada el mismo día; no obstante, no ha sido comunicada a la fecha;
+2.3
+
+Descargos
+
+7.
+Que, el Emisor no ha remitido los descargos
+correspondientes al cargo formulado a pesar de estar válidamente notificado;
+8.
+Que, sobre el particular, corresponde indicar que el
+Emisor fue válidamente notificado con el Oficio de Cargo el 23 de octubre de 2024 vía
+el Sistema MVNet, según se ha verificado del acuse de recibo que obra en la bitácora
+del Sistema MVNet, en aplicación de lo dispuesto en el artículo 371 del Reglamento del
+Sistema MVNet y SMV Virtual, aprobado mediante Resolución SMV Nº 004-2024SMV/01 (en adelante, Reglamento MVNet), que señala que la notificación surte efectos
+legales en la oportunidad que conste haber sido recibida por el Emisor, de acuerdo con
+la fecha y hora que se registre en la constancia de acuse de recibo autogenerada por el
+SMV Virtual. Asimismo, la norma dispone que si el administrado no accede al mensaje
+depositado en la Casilla Electrónica en el plazo de cinco (05) días hábiles desde
+realizada la Notificación Electrónica, ésta surtirá efectos legales a partir del día hábil
+siguiente al vencimiento de este plazo;
+9.
+Que, mediante Decreto Supremo N° 004-2019-JUS,
+se aprobó el Texto Único Ordenado de la Ley N° 27444, Ley del Procedimiento
+Administrativo General (en adelante, TUO de la LPAG), que contiene normas comunes
+para las actuaciones de la función administrativa del Estado y regula todos los
+procedimientos administrativos desarrollados en las entidades, incluyendo los
+procedimientos especiales. Asimismo, el numeral 3) del artículo 248 del TUO de la
+LPAG, señala los criterios referentes a la graduación de la sanción: (a) El beneficio ilícito
+1
+
+“Artículo 37.- Momento y eficacia de las Notificaciones
+37.1 El procedimiento de Notificación Electrónica se inicia por la SMV con el depósito del acto
+administrativo o actuación administrativa en la Casilla Electrónica de los Usuarios del SMV Virtual. El
+SMV Virtual genera automáticamente la Constancia de Notificación Electrónica. Asimismo, la SMV
+comunica al correo electrónico y al teléfono celular de los Usuarios del SMV Virtual, los datos de la
+notificación válidamente efectuada.
+37.2 Los Usuarios del SMV Virtual deben efectuar la confirmación de recepción mediante la Constancia
+de Acuse de Recibo durante los cinco (05) primeros días hábiles siguientes a la notificación válidamente
+efectuada. La Notificación Electrónica surte efectos legales en la oportunidad que conste haber sido
+recibida por el Usuario del SMV Virtual, de acuerdo con la fecha y hora registrada en la Constancia de
+Acuse de Recibo autogenerada por el SMV Virtual.
+37.3 Sin embargo, si el Usuario del SMV Virtual no accede al mensaje depositado en su Casilla
+Electrónica en un plazo de cinco (05) días hábiles desde realizada la Notificación Electrónica, ésta surte
+efectos legales a partir del día hábil siguiente al vencimiento de este plazo.
+37.4 Excepcionalmente, según lo determinen los órganos o unidades orgánicas de la SMV, se pueden
+notificar actos o actuaciones administrativas en los casos que se requiera una mayor celeridad en la
+tramitación de la notificación, mediante notificación personal, adicional a la notificación vía casilla
+electrónica. En estos casos, prevalecerá la notificación que primero resulte eficaz, de acuerdo a ley.”
+(Subrayado agregado).
+
+3
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+resultante por la comisión de la infracción, (b) La probabilidad de detección de la
+infracción, (c) La gravedad del daño al interés público y/o bien jurídico protegido, (d) EI
+perjuicio económico causado, (e) La reincidencia, por la comisión de la misma infracción
+dentro del plazo de un (1) año desde que quedó firme la resolución que sancionó la
+primera infracción, (f) Las circunstancias de la comisión de la infracción y, (g) La
+existencia o no de intencionalidad en la conducta del infractor;
+10. Que, los cargos formulados y los criterios referentes
+a la graduación de la sanción han sido materia de evaluación en el Informe, el cual ha
+sido sometido a conocimiento de la SASCM;
+11. Que, en observancia de lo dispuesto por el numeral
+5 del artículo 255 del TUO de la LPAG, mediante Oficio N° 5821-2024-SMV/11 del 23
+de diciembre de 2024, se remitió al Emisor el Informe para que este formule sus
+alegaciones dentro del plazo de cinco (05) días hábiles; no obstante, a pesar de estar
+legalmente notificado vía el Sistema MVNet de conformidad con el Reglamento MVNet,
+hasta la fecha, no los ha presentado;
+III.
+
+CUESTIONES A DETERMINAR
+12.
+
+Que, en el presente PAS corresponde determinar lo
+
+siguiente:
+(i)
+
+Si el Emisor incurrió o no en la infracción señalada en el Oficio de Cargo e Informe;
+
+(ii)
+
+Si corresponde o no imponer una sanción al Emisor;
+
+IV.
+
+ANÁLISIS
+
+4.1
+
+Normatividad Aplicable
+
+13. Que, el artículo 30 del TUO de la LMV establece: “El
+registro de un determinado valor o programa de emisión acarrea para su emisor la
+obligación de informar a la SMV y, en su caso, a la bolsa respectiva o entidad
+responsable de la conducción del mecanismo centralizado, de los hechos de
+importancia, incluyendo las negociaciones en curso, sobre sí mismo, el valor y la oferta
+que de éste se haga, así como la de divulgar tales hechos en forma veraz, suficiente y
+oportuna. (…)”. (Subrayado agregado);
+14. Que, respecto a las empresas Junior comprendidas
+en la categoría Junior II, el artículo 7, tercer párrafo, del Reglamento del Segmento de
+Capital de Riesgo de la Bolsa de Valores de Lima, aprobado por Resolución CONASEV
+Nº 026-2005-EF/94.10 y sus modificatorias (en adelante, Reglamento de SCR), dispone
+lo siguiente:
+“Artículo 7.- Inscripción de las acciones comunes con derecho a voto de Empresas
+Junior comprendidas en la categoría Junior II
+A efectos de obtener la inscripción de las acciones comunes con derecho a voto en el
+RBVL, previamente emitidas y colocadas en un mercado extranjero, la Empresa Junior
+II deberá cumplir con lo siguiente:
+(…)
+Durante la vigencia de la inscripción del valor, la Empresa Junior II deberá cumplir con
+difundir al público en general, la información que presenta en las bolsas de valores o
+mercados organizados extranjeros donde el valor se encuentre inscrito o admitido a
+
+4
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+negociación, en la misma oportunidad que presente la información en tales mercados.
+Dicha información será difundida por internet, proveedores de información (vendors) o
+por otros medios de comunicación similares; asimismo, la BVL facilitará el acceso
+(enlace electrónico) al sistema de información público, mediante el cual la empresa
+junior difunda su información en su mercado principal. La SMV o la BVL podrán
+requerirle aclaraciones, precisiones o ampliaciones respecto a la información difundida
+y/o a la situación de la negociación de los valores en su mercado principal. Sin perjuicio
+de la difusión antes señalada, la Empresa Junior II está obligada a comunicar en calidad
+de hecho importancia, conforme a lo establecido en el Reglamento de Hechos de
+Importancia e Información Reservada, únicamente, la siguiente información:
+1. Decisión de excluir sus acciones del RBVL;
+2. Suspensión o cese de funciones de su sponsor, así como el nombramiento de un
+nuevo sponsor;
+3. Suspensión de la negociación de los valores en el mercado de origen;
+4. Las sanciones que hubieran sido impuestas a la Empresa Junior II en su mercado de
+origen.
+(…)” (Subrayado agregado).
+15. Que, respecto a la oportunidad para informar los
+hechos de importancia, el numeral 9.1 del artículo 9 del Reglamento de Hechos de
+Importancia e Información Reservada, aprobado por Resolución SMV N° 005-2014SMV/01 (en adelante, Reglamento de Hechos de Importancia), señala: “El Emisor debe
+informar su hecho de importancia tan pronto como tal hecho ocurra o el Emisor tome
+conocimiento del mismo, y en ningún caso más allá del día en que este haya ocurrido o
+haya sido conocido. (…)”. (Subrayado agregado);
+16. Que, respecto a la oportunidad para informar los
+hechos de importancia, el numeral 9.1 del artículo 9 del Reglamento de Hechos de
+Importancia, señala: “El Emisor debe informar su hecho de importancia tan pronto como
+tal hecho ocurra o el Emisor tome conocimiento del mismo, y en ningún caso más allá
+del día en que este haya ocurrido o haya sido conocido (…)”. (Subrayado agregado);
+17. Que, para efectos de determinar la posible sanción,
+esta infracción se encuentra tipificada como infracción grave en el inciso 2.10 del
+numeral 2 del Anexo I del Reglamento de Sanciones, que establece como infracción:
+“No comunicar hechos de importancia o no presentar información financiera individual o
+consolidada auditada, los estados financieros intermedios individuales o consolidados,
+informe de gerencia o informe especial de auditoría y memorias anuales.” (Subrayado
+agregado);
+18. Que, de acuerdo con el artículo 34 del Reglamento
+de Sanciones dichas infracciones son sancionables con una multa no menor de
+veinticinco (25) UIT y hasta cincuenta (50) UIT, o suspensión de la negociación de
+valores hasta por un (1) año.
+4.2
+
+Evaluación del caso
+
+19. Que, en el expediente administrativo N°
+2024042471, que contiene la documentación del presente PAS, se aprecia que
+mediante Informe N° 1246-2024-SMV/11.1 del 23 de setiembre de 2024 (Expediente N°
+
+5
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+2024039951), la Intendencia General de Supervisión de Conductas (en adelante, IGSC)
+—órgano de la SMV que tiene dentro de sus funciones y facultades, la supervisión del
+cumplimiento de las normas aplicables a las empresas emisoras con valores inscritos
+en el RPMV, evaluando los indicios de posibles infracciones, y remite, para su
+consideración, los informes de indicios de infracción respectivos, a la IGCC—, remitió a
+la IGCC, el resultado de su evaluación, y específicamente lo referido al presente caso.
+20. Que, se debe tener presente que los procedimientos
+y formas legales con que la IGSC conduce su actividad de fiscalización y/o de
+supervisión y al concluirla con un informe de indicios de infracción, determinan que su
+pronunciamiento u opinión sobre un tema específico de supervisión —que inclusive
+hasta puede contener una decisión, como por ejemplo, la adopción de medidas
+correctivas—, sea un opinión sobre el fondo del asunto; debiendo precisarse que dicha
+opinión y el informe de indicios de infracción de la IGSC, no es vinculante para la IGCC,
+según se establece en el segundo párrafo del artículo 9 del Reglamento de Sanciones2
+3
+;
+21. Que, de este modo se tiene que en la evaluación de
+los hechos relacionados con el presente PAS han intervenido y participado previamente
+a la emisión de la presente resolución, otros dos (02) órganos de la SMV,
+funcionalmente independientes entre sí y de este Despacho; primero la IGSC que en su
+oportunidad reportó los indicios de infracción y luego la IGCC que, como resultado de
+su evaluación, formuló el Oficio de Cargo y el Informe; y en este punto del PAS
+corresponde al Despacho de la SASCM, emitir pronunciamiento conteniendo su
+decisión respecto a los cargos mencionados, siendo preciso indicar que por la
+naturaleza del mismo, tal como se ha señalado previamente, será una decisión de
+primera instancia administrativa;
+22. Que, en ese sentido, con relación al incumplimiento
+detallado en el Oficio de Cargo, se procede con la evaluación de la infracción imputada;
+23.
+
+Que, de manera previa corresponde indicar que el
+
+2
+
+En el artículo 245 del TUO de la LPAG se señala como formas o modos en que la actividad de
+fiscalización podría concluirse las siguientes: 1) Constancia de conformidad de la actividad desarrollada
+por el administrado; 2) Recomendación de mejoras o correcciones de la actividad desarrollada por el
+administrado; 3) La advertencia de la existencia de incumplimientos no susceptibles de ameritar la
+determinación de responsabilidades administrativas; 4) La recomendación del inicio de un procedimiento
+con el fin de determinar las responsabilidades administrativas que correspondan; 5) La adopción de
+medidas correctivas y 6) Otras formas según lo establezcan las leyes especiales.
+
+3
+
+Artículo 9.- INDAGACIONES PRELIMINARES COMO CONSECUENCIA DE ACCIONES DE
+SUPERVISIÓN
+(…)
+Cuando dichos órganos concluyen que existen indicios suficientes de posibles infracciones
+administrativas remiten los informes correspondientes a las Intendencias Generales de Cumplimiento,
+las que determinan si corresponde iniciar o no un procedimiento administrativo sancionador. De ser el
+caso, las Intendencias Generales de Cumplimiento podrán realizar inspecciones o investigaciones
+adicionales de los indicios reportados. En el caso de las posibles infracciones en el ámbito del
+Reglamento de la Actividad de Financiamiento Participativo Financiero y sus Sociedades
+Administradoras, las indagaciones preliminares son realizadas por la Intendencia General de
+Investigación e Innovación, dependencia que de existir indicios suficientes de posibles infracciones
+administrativas determinará si corresponde iniciar o no un procedimiento administrativo sancionador.
+(…).
+
+6
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+Emisor es una empresa constituida bajo las leyes de la provincia de Vancouver –
+Canadá, con acciones comunes con derecho a voto listadas en la TSXV, así como en
+Frankfurt Stock Exchange. Asimismo, mediante Resolución Directoral de Emisores N°
+004-2007-EF/94.06.3 del 11 de mayo de 2007, se dispuso la inscripción de las acciones
+comunes con derecho a voto representativas del capital social del Emisor en el RPMV,
+bajo la categoría de empresa minera Junior II, así como como su listado en el Registro
+de Valores de la Bolsa de Valores de Lima – RBVL;
+24. Que, en ese sentido, de conformidad con lo
+dispuesto por el artículo 7, tercer párrafo, del Reglamento del SCR, el Emisor tiene la
+obligación de comunicar como hecho de importancia, entre otros, la suspensión de la
+negociación de sus valores en el mercado de origen;
+25. Que, sobre el particular, la IGSC puso en
+conocimiento de esta Intendencia General que de la revisión de las notificaciones y
+boletines del Emisor publicados a través del portal www.apps.tmx.com45, se observó que
+el 12 de octubre de 2021, la IIROC, organismo regulador de dicho mercado suspendió
+la negociación de las acciones comunes del Emisor en el TSXV; así como que el 13 de
+octubre de 2021 se procedió al levantamiento de la suspensión en el TSXV;
+26. Que, al respecto, como ya se ha mencionado, la BVL
+mediante carta EMI-491/2021 del 12 de octubre de 2021 informó al Emisor que, en la
+fecha, se había procedido a la suspensión de la negociación en Rueda de Bolsa de sus
+acciones comunes, y que dicha suspensión se realizaba al haber tomado conocimiento
+de la suspensión de la negociación de dichos valores dispuesta en Canadá por la IIROC.
+Asimismo, la BVL solicitó al Emisor que cumpla con informar como hecho de importancia
+al mercado peruano la suspensión de la negociación de sus valores en su mercado de
+origen y en la Rueda de Bolsa, así como, informar en la oportunidad en que se produzca,
+el levantamiento de la referida suspensión;
+27. Que, asimismo, mediante carta EMI-534/2021 del 28
+de octubre de 2021, la BVL reiteró al Emisor que la información relativa a la suspensión
+de la negociación de sus acciones en la TSXV del 12 de octubre de 2021 reanudada el
+13 de octubre de 2021 constituye un hecho de importancia que debió cumplir con
+informar al mercado;
+28. Que, sin embargo, a la fecha de elaboración del
+Informe, el Emisor aún no ha cumplido con corregir dicha omisión de divulgar como
+hecho de importancia la suspensión de sus valores en su mercado de origen y en la
+Rueda de Bolsa realizada en 12 de octubre de 2021 y reanudada el 13 de octubre de
+2021;
+29. Que, en consecuencia, se ha acreditado la conducta
+constitutiva de infracción por parte del Emisor y se determina la responsabilidad
+administrativa, en razón de lo cual, corresponde analizar la propuesta de sanción
+atendiendo lo dispuesto por el principio de razonabilidad y a los criterios de sanción, lo
+cuales serán evaluados en el acápite de Determinación de la Sanción;
+V.
+
+DETERMINACIÓN DE LA SANCIÓN
+
+4
+
+https://money.tmx.com/en/quote/PML/news/6893047474464867/IIROC_Trading_Halt_PML
+
+5
+
+https://money.tmx.com/quote/PML/news/8417737176528215/IIROC_Trading_Resumption_PML
+
+7
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+30. Que, para efectos de determinar la posible sanción,
+se debe señalar que de acuerdo con lo dispuesto en el inciso 2.10 del numeral 2 del
+Anexo I del Reglamento de Sanciones, constituye infracción grave: “No comunicar
+hechos de importancia o no presentar información financiera individual o consolidada
+auditada, los estados financieros intermedios individuales o consolidados, informe de
+gerencia o informe especial de auditoría y memorias anuales.” (resaltado y subrayado
+agregado);
+31. Que, de acuerdo con el artículo 34 del Reglamento
+de Sanciones, dichas infracciones son sancionables con multa no menor de veinticinco
+(25) UIT y hasta cincuenta (50) UIT, o suspensión de la negociación de valores hasta
+por un (01) año;
+CRITERIOS DE SANCIÓN
+32. Que, habiéndose determinado la comisión de la
+infracción imputada, corresponde determinar la sanción de conformidad con el artículo
+25 del Reglamento de Sanciones, concordante con el numeral 3) del artículo 248 del
+TUO de la LPAG y el artículo 344 del TUO de la LMV, que desarrollan los siguientes
+criterios de graduación de sanción: (i) los antecedentes de sanción del emisor, (ii) la
+reincidencia, (iii) las circunstancias de la comisión de la infracción, (iv) el perjuicio
+económico causado y su repercusión en el mercado, (v) el beneficio ilícito resultante de
+la comisión de la infracción, (vi) la probabilidad de detección de la infracción, (vii) la
+gravedad del daño al interés público y/o bien jurídico protegido y (viii) la existencia o no
+de intencionalidad en la conducta del infractor;
+33. Que, en relación al criterio de gravedad del daño
+al interés público y/o bien jurídico protegido, se debe indicar que la presentación de
+la información periódica o eventual por parte de los emisores de valores inscritos en el
+RPMV constituye una obligación fundamental en la transparencia del mercado de
+valores, de manera que los participantes del mercado puedan realizar sus decisiones
+de inversión adecuadamente informados. En consecuencia, si bien no se evidencia una
+gravedad del daño al interés público, el incumplimiento de la obligación de informar al
+mercado dentro de los plazos límites de parte de los emisores afecta la transparencia
+del mercado, la cual es considerada un bien jurídico protegido;
+34. Que, respecto a los antecedentes de sanción, el
+literal a) del artículo 25 del Reglamento de Sanciones establece que son las sanciones
+firmes impuestas por la SMV dentro del plazo de cuatro (4) años anteriores a la comisión
+de la infracción por sancionar; sin perjuicio de ello, se hace la precisión que no se
+considera como antecedente, la comisión de la misma infracción en el año previo a la
+infracción por sancionar. Sobre el particular, de la verificación realizada en el Sistema
+de Sanciones de la SMV, se ha determinado que el Emisor cuenta con antecedentes de
+sanción, conforme ha sido detallado en el Informe;
+35. Que, con relación a la reincidencia por la comisión
+de la misma infracción, el literal b) del artículo 25 del Reglamento de Sanciones
+establece que se tiene en cuenta aquella sanción firme impuesta por la SMV dentro del
+plazo de un (01) año anterior a la comisión de la infracción por sancionar. Al respecto,
+se ha verificado que no existe reincidencia por parte del Emisor;
+36. Que, con relación a las circunstancias de la
+comisión de las infracciones, se debe señalar que, de la revisión de los registros de
+
+8
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+control referentes a la presentación de información al RPMV y de la sección de hechos
+de importancia de la Página Institucional de la SMV en la Plataforma Digital Única del
+Estado Peruano para Orientación al Ciudadano6, se ha verificado que a la fecha el
+Emisor no ha cumplido con comunicar como hecho de importancia la suspensión de la
+negociación de las acciones comunes del Emisor en el TSXVE, ocurrida el 12 de octubre
+de 2021; se debe advertir que la referida suspensión de la negociación de las acciones
+comunes del Emisor solo fue por un (01) día, reanudándose el 13 de octubre del 2021.
+En la misma línea, se debe mencionar, que a la fecha, no ha existido reclamo o denuncia
+de algún accionista y/o inversionista contra el Emisor relacionado al incumplimiento
+materia de cargo;
+37. Que, en cuanto a la existencia del perjuicio
+económico causado y su repercusión en el mercado, se considera que si bien no se
+ha evidenciado que el incumplimiento del Emisor haya producido un perjuicio
+cuantificable, entendiéndose como un daño económico ocasionado a uno o varios
+inversionistas. No obstante, consideramos que sí existe un perjuicio que incide en el
+mercado debido a que el no difundir información relevante como es la suspensión de la
+negociación de las acciones comunes del Emisor de manera oportuna, se produce una
+afectación a la transparencia del mercado de valores, la cual es considerada un bien
+jurídico protegido;
+38. Que, respecto al beneficio ilegalmente obtenido,
+en el presente caso, no se cuenta con elementos suficientes para indicar que el Emisor
+obtuvo un beneficio ilegal como consecuencia de la comisión de la infracción bajo
+evaluación;
+39. Que, en relación al criterio de probabilidad de
+detección de la infracción, se debe señalar que la falta de presentación oportuna de
+la información periódica o eventual se verifica mediante los sistemas internos de control,
+por lo que la probabilidad de detección es alta;
+40. Que, respecto a la existencia o no de
+intencionalidad en la conducta del infractor, se puede señalar que no se cuentan con
+elementos suficientes para indicar que el Emisor actuó con dolo en la comisión de la
+infracción, por lo que este criterio no se habría configurado. Sin embargo, es preciso
+indicar que a pesar de que no haya indicios para señalar que el Emisor actuó con
+intencionalidad, sí se puede afirmar que la conducta del Emisor fue negligente, al no
+haber actuado con la diligencia exigible ante obligaciones ya conocidas por el Emisor;
+APLICACIÓN DE SANCIÓN CORRESPONDIENTE A UNA CLASIFICACIÓN
+INFERIOR A LA PREVISTA
+41. Que, de acuerdo al cargo formulado, el Emisor ha
+incurrido en una infracción de naturaleza grave, cuya multa corresponde entre
+veinticinco (25) y cincuenta (50); sin embargo, de acuerdo con el principio de
+razonabilidad, resultaría de aplicación los dispuesto por el último párrafo del artículo 25
+del Reglamento de Sanciones, que señala que: “Cuando, de la evaluación de los
+criterios antes mencionados, se advierta que no existe proporcionalidad entre la sanción
+a imponer y los hechos imputados, por excepción y mediante resolución fundamentada,
+se puede imponer una sanción correspondiente a una clasificación inferior a la prevista.”,
+6
+
+Link de la Página Institucional de la SMV en la Plataforma Digital Única del Estado Peruano para
+Orientación al Ciudadano: https://www.gob.pe/smv
+
+9
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+por las siguientes consideraciones: i) la suspensión de la negociación de las acciones
+comunes del Emisor solo fue por un (01) día, reanudándose al día siguiente en la bolsa
+de origen y en la bolsa de valores de Perú; ii) a la fecha no ha existido reclamo o
+denuncia de algún accionista y/o inversionista contra el Emisor, por lo que se puede
+afirmar que no se ha evidenciado que el incumplimiento haya producido un perjuicio
+cuantificable, entendiéndose como un daño económico ocasionado a uno o varios
+inversionistas; iii) si bien el Emisor cuenta con antecedentes de sanción, no se ha
+evidenciado que por el incumplimiento evaluado en el presente PAS haya obtenido un
+beneficio por su conducta ilegal, ni se ha acreditado que haya actuado con dolo;
+42. Que, en atención a lo anteriormente expuesto, esta
+Superintendencia Adjunta considera que por excepción, resulta aplicable una sanción
+correspondiente a una clasificación inferior a la prevista, es decir, imponer una sanción
+correspondiente a infracciones leves;
+43. Que, de conformidad a la evaluación efectuada en el
+presente PAS, considerando los Criterios de Sanción y del análisis realizado por esta
+Superintendencia Adjunta, corresponde imponer al Emisor como sanción una multa de
+de 10 UIT7 equivalente a S/ 44,400.00 (Cuarenta y Cuatro Mil Cuatrocientos y 00/100
+Soles);
+44. Que, finalmente, estando a lo dispuesto en los
+numerales 13 y 36 del artículo 43 del Reglamento de Organización y Funciones de la
+SMV, aprobado por Decreto Supremo N° 216-2011-EF;
+RESUELVE:
+Artículo 1º.- Declarar que PANORO MINERALS LTD ha
+incurrido en una infracción de naturaleza grave, tipificada en el inciso 2.10 del numeral
+2 del Anexo I del Reglamento de Sanciones, aprobado por Resolución SMV N° 0352018-SMV/01, por la omisión en la comunicación del hecho de importancia referido a la
+suspensión de la negociación de las acciones comunes del Emisor en el TSXV Venture
+Exchange – TSXV (mercado de origen), dispuesta por la “Investment Industry
+Regulatory Organization of Canada - IIROC” el 12 de octubre de 2021.
+Artículo 2º.- Sancionar PANORO MINERALS LTD, con
+una multa de 10 UIT equivalente a S/ 44,400.00 (cuarenta y cuatro mil cuatrocientos y
+00/100 Soles) por lo dispuesto en el artículo precedente de la presente Resolución.
+Artículo 3º.- La presente Resolución no agota la vía
+administrativa, pudiendo ésta ser impugnada ante esta Superintendencia Adjunta de
+Supervisión de Conductas de Mercados mediante la interposición del recurso de
+reconsideración o apelación, recursos administrativos reconocidos en el artículo 218 del
+Texto Único Ordenado de la Ley N° 27444, Ley del Procedimiento Administrativo
+General, aprobado por Decreto Supremo N° 004-2019-JUS y sus modificatorias, dentro
+del plazo de quince (15) días hábiles, contado a partir del día siguiente de su notificación,
+por tratarse de un procedimiento de doble instancia administrativa. En caso la presente
+Resolución no sea impugnada, podrá acogerse al régimen de reducción de la sanción
+correspondiente.
+
+7
+
+El Decreto Supremo N° 392-2020-EF fijó la UIT para el ejercicio 2021 en S/ 4,400.00.
+
+10
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+Artículo 4º.- Disponer la difusión —a través de la “Página
+Institucional de la SMV en la Plataforma Digital Única del Estado Peruano para
+Orientación al Ciudadano (www.gob.pe/smv)”, en la sección correspondiente—de la
+presente Resolución emitida por la Superintendencia Adjunta de Supervisión de
+Conductas de Mercados, órgano decisorio de primera instancia administrativa, de
+conformidad con lo dispuesto por el artículo 5 concordante con el numeral 14 del artículo
+7 de la “Política sobre difusión de proyectos normativos, normas legales de carácter
+general, agenda temprana y otros actos administrativos de la SMV”, aprobada por
+Resolución SMV N° 014-2014-SMV/01 y sus modificatorias, independientemente de que
+pueda ser materia de impugnación.
+Artículo 5º.-
+
+Transcribir
+
+la
+
+presente
+
+Resolución
+
+PANORO MINERALS LTD.
+Regístrese, comuníquese y publíquese.
+
+Carlos Rivero Zevallos
+Superintendente Adjunto
+Superintendencia Adjunta de Supervisión de Conductas de Mercados
+
+11
+
+a
+
+

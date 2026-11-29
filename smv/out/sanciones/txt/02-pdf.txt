@@ -1,0 +1,2655 @@
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Resolución de Superintendente
+Nº 065-2023-SMV/02
+Lima, 23 de agosto de 2023
+La Superintendente del Mercado de Valores
+VISTOS:
+El Expediente N° 2020008599, el Informe N° 186-2023SMV/06 emitido por la Oficina de Asesoría Jurídica y el Informe Nº 163-2023-SMV/10.2
+que contiene evaluación técnica sobre aspectos contables expuestos en el presente
+procedimiento, así como el escrito de alegatos presentado por Graña y Montero S.A.A.,
+hoy AENZA S.A.A. (en adelante, AENZA), y oído los informes orales de sus
+representantes realizados el 18 de mayo y el 21 de julio de 2023;
+CONSIDERANDO:
+Que, mediante Resolución de Superintendencia Adjunta
+SMV N° 068-2021-SMV/11 (en adelante, la RESOLUCIÓN), se sancionó a AENZA con
+una multa de quinientas (500) UIT, equivalente a S/ 2’025,000.00 (Dos Millones
+Veinticinco Mil y 00/100 Soles) por la comisión de: i) Una (1) infracción de naturaleza
+muy grave tipificada en el inciso 1.4 del numeral 1 del Anexo I del Reglamento de
+Sanciones, aprobado por Resolución CONASEV N° 055-2001-EF/94.10, vigente al
+momento de ocurridos los hechos (en adelante REGLAMENTO DE SANCIONES), por haber
+comunicado información inexacta en sus Estados Financieros Intermedios Separados
+correspondientes al 31 de diciembre de 2016, en adelante EFI SEPARADOS IV TRIMESTRE
+2016 que fueron divulgados el 26 de enero de 2017 y el 15 de noviembre de 2017,
+respectivamente; y ii) Una infracción de naturaleza grave tipificada en el inciso 2.14 del
+numeral 2 del Anexo I del REGLAMENTO DE SANCIONES, por la no comunicación del hecho
+de importancia con significativa repercusión en el mercado referido a la aprobación de
+los ajustes a los EFI SEPARADOS IV TRIMESTRE 2016, que fueron divulgados el 15 de
+noviembre de 2017, con la explicación de las variaciones incurridas y los motivos de los
+mismos;
+Que, con escrito presentado el 17 de setiembre de 2021,
+AENZA interpuso recurso de apelación (en adelante, el RECURSO) contra la
+RESOLUCIÓN;
+Que, con Memorándum Nº 145-2021-SMV/02, del 15 de
+octubre de 2021, se solicitó a la Superintendencia Adjunta de Supervisión Prudencial la
+designación de un analista contador, para que efectúe la evaluación técnica de los
+aspectos contables expuestos en el RECURSO presentado por AENZA contra la
+RESOLUCIÓN, así como los alegatos respectivos que forman parte del expediente Nº
+2020008599, habiendo sido designada en forma verbal un funcionario de la referida
+Superintendencia Adjunta de Supervisión Prudencial, quien mediante Informe Nº 163-
+
+1
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+2023-SMV/10.2 del 31 de enero de 2023 (en adelante INFORME CONTABLE)1, emitió
+opinión;
+Que, a través del Informe N° 186-2023-SMV/06 del 06 de
+febrero de 2023 (en adelante, el INFORME), la Oficina de Asesoría Jurídica emitió opinión
+sobre el recurso de apelación interpuesto por AENZA;
+Que, el 7 de marzo de 2023, AENZA presentó sus alegatos
+(en adelante ALEGATOS);
+Que, a continuación se exponen en forma sucinta los
+argumentos contenidos en el recurso de apelación interpuesto por AENZA, así como en
+sus ALEGATOS:
+I. ARGUMENTOS DEL RECURSO DE APELACIÓN Y DE LOS ALEGATOS
+Que, AENZA señala que debe declararse fundado el
+recurso de apelación y dejarse sin efecto lo dispuesto en la RESOLUCIÓN, basándose en
+lo siguiente:
+Que, la RESOLUCIÓN “alega equivocadamente que los
+hechos que motivaron los ajustes” a los EFI SEPARADOS IV TRIMESTRE 2016, presentados
+el 26 de enero de 2017 “ocurrieron antes de su emisión, y que en consecuencia dichos
+hechos no pueden ser considerados hechos subsecuentes”. Precisa que los hechos que
+motivaron los mencionados ajustes son:
+A) La terminación del contrato de concesión de transporte
+de hidrocarburos celebrado entre el Estado peruano y Gasoducto Sur Peruano S.A. (en
+adelante GSP), que ocurrió el 24 de enero de 20172. Por ello, AENZA señala que
+coincide con la RESOLUCIÓN en que la terminación del Contrato GSP no constituye un
+hecho subsecuente que motivase los ajustes a los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 26 de enero de 2017 “porque los efectos de la terminación fueron
+considerados en los mismos según una estimación de dichos efectos con la información
+disponible para AENZA a la fecha de presentación de los referidos estados financieros”.
+Sin embargo, la RESOLUCIÓN se equivoca al confundir el evento de la terminación del
+Contrato de GSP con eventos posteriores a dicho hecho que fueron producto de la
+terminación y que produjeron un impacto significativo en los resultados de AENZA;
+Asimismo, menciona AENZA que informó transparente y
+oportunamente al mercado que, pese al tiempo transcurrido desde la terminación del
+Contrato GSP y a las gestiones llevadas a cabo, el Estado Peruano no había cumplido
+
+1 Cabe
+
+mencionar que el INFORME CONTABLE fue elaborado por un funcionario de la Superintendencia
+Adjunta de Supervisión Prudencial, órgano distinto e independiente de la Superintendencia Adjunta de
+Supervisión de Conductas, que es el área que siguió el presente procedimiento administrativo sancionador.
+2 Fecha en la que AENZA reveló este hecho al mercado mediante hecho de importancia y también informó
+que asumirá una posición conservadora en sus estados financieros correspondientes al ejercicio 2016,
+señalando en dichos estados financieros :“(…) se elaborarán registrando una provisión por deterioro de la
+inversión de US$ 35 MM después de impuestos, resultado que considera recibir el pago mínimo del 72.25%
+del VCN antes referido”.
+
+2
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+con iniciar el proceso para el pago de la compensación por la transferencia de los bienes
+de la concesión a los que estaba obligado en virtud de lo estipulado en las cláusulas
+20.4.3 y 20.5 del Contrato GSP y que como consecuencia, de ese hecho ocurrido
+posteriormente a la presentación de los EFI SEPARADOS IV TRIMESTRE 2016 presentados
+el 26 de enero de 2017 se veía en la obligación de ajustar en forma prudente su
+estimación del valor de su inversión, considerando que el tiempo de recuperación de la
+misma tardaría un (01) año más del que había previsto inicialmente3;
+B) El resultado desfavorable del procedimiento tributario
+que se inició el 2014, es decir, con anterioridad a la conclusión del ejercicio 2016 y que
+concluyó en setiembre de 2017, esto es, con posterioridad a la presentación de los EFI
+SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017;
+C) El deterioro en la inversión en su subsidiaria, Vial y
+Vives DSD como consecuencia de una reevaluación de las perspectivas comerciales de
+su negocio realizada con posterioridad a la presentación de los EFI SEPARADOS IV
+TRIMESTRE 2016 presentados el 26 de enero de 2017. Precisa, AENZA que en la
+comunicación del 23 de noviembre de 2017, se evidencia que el deterioro de la inversión
+es consecuencia de una revaluación del valor de la inversión hecha en julio de 2017, es
+decir, posteriormente a la fecha de presentación de los EFI SEPARADOS IV TRIMESTRE
+2016 presentados el 26 de enero de 2017;
+D) El Ajuste en el valor de su inversión ADEXUS por S/.
+8.8 millones que se realizó como consecuencia de la revisión hecha por sus auditores
+externos con posterioridad a la presentación de los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 26 de enero de 2017;
+Que, AENZA indica que según el principio de tipicidad, la
+conducta infractora que se le imputa mediante el primer cargo, debe coincidir con la
+descripción de una conducta contenida en una norma de rango legal no pudiendo la
+coincidencia ser resultado de interpretaciones extensivas o de analogía, sin embargo,
+añade, la primera instancia imputa en la RESOLUCIÓN supuestamente haber publicado
+información inexacta en los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de
+enero de 2017 y en los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 15 de
+noviembre de 2017, indicando como único sustento las diferencias que ésta considera
+“sustanciales” entre los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero
+de 2017 y los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre de
+2017 y entre éstos y los Estados Financieros Anuales Auditados Separados al 31 de
+diciembre de 2016, en adelante EFI AUDITADOS SEPARADOS, lo cual no constituye
+sustento alguno de “inexactitud”, por lo tanto, el cargo es inválido. Por ello, en el caso
+analizado no se cumple con el principio de tipicidad regulada en el numeral 4 del artículo
+2484 del Texto Único Ordenado de la Ley del Procedimiento Administrativo General,
+aprobado por Decreto Supremo Nº 004-2019-JUS, en adelante TUO LPAG VIGENTE;
+3
+
+También, indicó que como no tenía certeza si la contraparte en el contrato GSP honraría sus obligaciones
+contractuales, se encontraba diligentemente evaluando el riesgo de litigio con la misma y el impacto que
+dicho riesgo tendría en sus resultados en caso éste se materialice, debiendo tenerse en consideración entre
+otras, que el potencial litigio no estaría bajo su control debido a que AENZA era un accionista minoritario
+de Gasoducto Peruano del Sur S.A y existían otros dos accionistas que influirían en las decisiones que
+adopte al respecto la entidad concesionaria.
+4
+Artículo 248.- Principios de la potestad sancionadora administrativa
+
+3
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, según AENZA la inexactitud en su sentido literal, es
+la circunstancia de no ser exacto; y “exacto” cuando se refiere a una medida, es la
+cualidad de reflejar en forma idéntica la realidad que se está midiendo. Por ello,
+considera que la RESOLUCIÓN se equivoca al pretender aplicar el concepto literal de
+exactitud a las cuentas que ocasionan las diferencias entre los EFI SEPARADOS IV
+TRIMESTRE 2016 presentados el 26 de enero de 2017 y los EFI SEPARADOS IV TRIMESTRE
+2016 presentados el 15 de noviembre de 2017, pues las cuentas que producen las
+diferencias más relevantes registran el valor de inversiones y estos valores se
+determinan sobre la base de proyecciones de rendimiento futuro de las inversiones;
+Que, en sus ALEGATOS, AENZA menciona que la sola
+existencia de ajustes en el valor de una empresa no implica inexactitud de la valorización
+original o la valorización ajustada de ésta. La única forma de determinar si dicha
+información fue inexacta es mediante la revisión de los cálculos y estimaciones que
+sustentan la valorización de estos ajustes, lo cual debe hacerse mediante pericias
+contables, lo que no realizó la Superintendencia del Mercado de Valores, en adelante
+SMV , la que únicamente efectuó un ejercicio básico, según el cual si los cálculos iniciales
+difieren significativamente de los cálculos y estimaciones posteriores, revisadas en base
+a los eventos subsecuentes y posteriores al momento del primer análisis, entonces la
+información financiera inicialmente presentada basada en los hechos conocidos en ese
+momento es inexacta. Este razonamiento vulnera el principio de verdad material;
+Que, también, indica AENZA que la SMV, adoptó un criterio
+opuesto al criterio de exactitud literal asumido por la RESOLUCIÓN, en la Resolución de
+Superintendente N° 092-2014-SMV/02 (en adelante RESOLUCIÓN SUP 092), en la que
+considera una información como “exacta” cuando cuente con todos los elementos
+necesarios para que el público al que se encuentra dirigida tome decisiones de inversión
+informadas orientadas a la adquisición o enajenación de valores mobiliarios5. En ese
+sentido, menciona AENZA que de acuerdo con el criterio de exactitud previsto en la
+RESOLUCIÓN SUP 092, los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de
+enero de 2017 y los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre
+de 2017, no contienen información inexacta porque la información contenida en ambos:
+
+La potestad sancionadora de todas las entidades está regida adicionalmente por los siguientes principios
+especiales:
+(…)
+4. Tipicidad.- Solo constituyen conductas sancionables administrativamente las infracciones previstas
+expresamente en normas con rango de ley mediante su tipificación como tales, sin admitir interpretación
+extensiva o analogía. Las disposiciones reglamentarias de desarrollo pueden especificar o graduar aquellas
+dirigidas a identificar las conductas o determinar sanciones, sin constituir nuevas conductas sancionables
+a las previstas legalmente, salvo los casos en que la ley o Decreto Legislativo permita tipificar infracciones
+por norma reglamentaria.
+A través de la tipificación de infracciones no se puede imponer a los administrados el cumplimiento de
+obligaciones que no estén previstas previamente en una norma legal o reglamentaria, según corresponda.
+En la configuración de los regímenes sancionadores se evita la tipificación de infracciones con idéntico
+supuesto de hecho e idéntico fundamento respecto de aquellos delitos o faltas ya establecidos en las leyes
+penales o respecto de aquellas infracciones ya tipificadas en otras normas administrativas sancionadoras
+5
+
+De tal forma, dicha Resolución concluye que: “la información que sea reportada a la SMV de una manera
+insuficiente y poco clara genera que dicha información sea inexacta afectando de esta manera al público al que
+se encuentra dirigida”.
+
+4
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+a) Permitió al mercado y a los inversionistas tomar decisiones informadas de inversión6,
+y b) Es clara y está sustentada con análisis y estimaciones efectuadas en cada
+oportunidad en base a los hechos ocurridos al momento de su elaboración y
+presentación;
+Que, agrega, AENZA que las diferencias entre los EFI
+SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017 y los EFI
+SEPARADOS IV TRIMESTRE 2016 remitidos el 15 de noviembre de 2017 “no demuestran
+que ninguno de ellos sea inexacto sino, por el contrario, que ambos cumplen con ser
+exactos”, debido a que ella “cumplió con mantener a sus inversionistas informados de
+su situación financiera”, mientras que sus EFI AUDITADOS SEPARADOS, “se mantenía
+abierto en cumplimiento de lo previsto en el párrafo 8 de la Norma Internacional de
+Contabilidad 10 (“NIC 10”) que exige que el ajuste de: “(…) los importes reconocidos en
+sus estados financieros para reflejar la incidencia de los hechos ocurridos después del
+periodo sobre el que se informa (...)”.Sin embargo, la RESOLUCIÓN cuestiona la
+aplicación de la norma de contabilidad alegando que los estados financieros de AENZA
+estaban “cerrados” cuando se introdujeron los ajustes en los EFI SEPARADOS IV
+TRIMESTRE 2016 presentados el 15 de noviembre de 2017, en desconocimiento de lo
+previsto en el párrafo 3 de la NIC 107 y el artículo 1148 de la Ley General de Sociedades;
+Que, asimismo AENZA en sus ALEGATOS, sostiene que la
+NIC 10 indica en el párrafo 3, la necesidad de identificar los hechos posteriores al final
+del período y anteriores a la autorización de los estados financieros, con el objetivo de
+realizar los ajustes correspondientes para reflejar la incidencia de dichos
+acontecimientos. Del mismo modo, el hecho de que los estados financieros hayan sido
+publicados en enero de 2017 no afectaba la obligación de la empresa de realizar los
+ajustes sobre los hechos posteriores (como señala el párrafo 7 de la NIC 10). Asimismo,
+menciona que la información financiera consignada en los estados financieros
+presentados el 26 de enero de 2017 es fehaciente, objetiva y fidedigna, en tanto refleja
+la situación de la compañía en dicho momento;
+
+6
+
+Lo que se evidencia con (i) la aprobación posterior de los estados financieros auditados correspondientes
+al ejercicio 2016 mediante Junta General de Accionistas de la Compañía y que ya reflejaban los ajustes, y
+(ii) la inexistencia de quejas por parte de ningún accionista o inversionista.
+7 Precisa AENZA que el párrafo 3 de la NIC 10 define a los “hechos ocurridos después del periodo sobre el
+
+que se informa” como aquellos que ocurran: “(…) entre el final del periodo sobre el que informa y la fecha
+de autorización de los estados financieros para su publicación (…)”.
+8
+
+“Artículo 114.- Junta Obligatoria Anual
+
+La junta general se reúne obligatoriamente cuando menos una vez al año dentro de los tres meses
+siguientes a la terminación del ejercicio económico.
+Tiene por objeto:
+1. Pronunciarse sobre la gestión social y los resultados económicos del ejercicio anterior expresados en los
+estados financieros del ejercicio anterior.
+2. Resolver sobre la aplicación de las utilidades, si las hubiere;
+3. Elegir cuando corresponda a los miembros del directorio y fijar su retribución;
+4. Designar o delegar en el directorio la designación de los auditores externos, cuando corresponda; y,
+5. Resolver sobre los demás asuntos que le sean propios conforme al estatuto y sobre cualquier otro
+consignado en la convocatoria.”
+
+5
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, agrega AENZA, que la RESOLUCIÓN afirma que sus
+estados financieros se cerraron porque ignora la naturaleza preliminar o intermedia de
+los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017 y de los EFI
+SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre de 2017 y, en general,
+de cualquier estado financiero intermedio. Así, en el párrafo 41 de la NIC 34 sobre
+estados financieros intermedios y en el Apéndice C de la misma norma contable, es
+clara la distinción en los requerimientos aplicables a las estimaciones contenidas en los
+estados financieros intermedios de aquellos a los que están sujetas las estimaciones en
+los estados financieros anuales. Dicha distinción se sustenta, entre otras, en la
+naturaleza definitiva de los estados financieros anuales, en contraposición con la de los
+estados financieros intermedios. Dicha naturaleza definitiva es resultado de la
+aprobación final de los estados financieros de una sociedad por parte de la junta de
+accionistas de acuerdo con lo previsto en el artículo 114 de la Ley General de
+Sociedades y que cómo consecuencia de dicho proceso de aprobación, cualquier
+cuenta de los estados financieros de una sociedad podrá sufrir modificaciones si así lo
+decidieran en forma mayoritaria sus accionistas;
+Que, en sus ALEGATOS, AENZA, agrega que las diferencias
+entre los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017 y
+remitidos el 15 de noviembre de 2017 se debe a ajustes por la aplicación de la NIC 10,
+por lo que pese a que los hechos materia de ajuste ocurrieron con posterioridad a la
+divulgación de los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de
+2017, las normas contables exigen que en caso de que haya estados financieros que
+no hayan sido cerrados, como es la posición de la empresa, la información sea
+actualizada en el marco del período abierto;
+Que, además, señala AENZA que “la RESOLUCIÓN
+sostiene erradamente que la NIC 10 no resultaría aplicable al caso en base a un update
+que habría realizado el Comité de Interpretaciones de las NIIF, sin considerar que la
+referida opinión habría sido emitida en respuesta a una consulta sobre estados
+financieros emitidos en relación con un documento de oferta pública”, por lo que la
+opinión resulta irrelevante y no determina la inexactitud de los EFI SEPARADOS IV
+TRIMESTRE 2016 presentados el 26 de enero de 2017 y de los EFI SEPARADOS IV
+TRIMESTRE 2016 presentados el 15 de noviembre de 2017, porque ninguno de éstos fue
+emitido en relación con una oferta pública y porque dicha opinión no tiene relación con
+la inexactitud de la información contenida en éstos;
+Que, en sus ALEGATOS, AENZA, señala que en su opinión,
+la SMV asimila erróneamente el concepto de información inexacta con el de materialidad,
+sustentándose solo en el hecho de que se hayan realizado ajustes, por lo que para el
+INFORME, el INFORME CONTABLE y la RESOLUCIÓN, la infracción tipificada en el inciso 1.4
+del numeral 1 del Anexo I del REGLAMENTO DE SANCIONES, vigente al momento de
+ocurridos los hechos, tipifica de forma muy grave las conductas referidas a la
+presentación de información inexacta, que por su “magnitud son materiales” y pueden
+influir en la decisiones de los inversionistas, lo que no tiene asidero legal, pues la
+infracción bajo comentario no condiciona su configuración a la “magnitud de su
+materialidad” y porque bajo dicho supuesto incluso un error contable material generado
+por no observar las NIC durante el proceso de preparación debería ser imputado bajo la
+infracción materia de análisis y no por la que en atención a su naturaleza, la SMV ha
+tipificado para tal efecto, que es la regulada en el inciso 2.12 numeral 2 del Anexo I del
+REGLAMENTO DE SANCIONES, lo que vulnera el principio de tipicidad;
+
+6
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, por consiguiente enfatiza AENZA que si la SMV
+considera que ella no ha preparado de forma correcta los estados financieros, lo cual
+niega y existe una infracción que tipifica la preparación de estados financieros sin
+observar las NIC, debió imputarse ésta;
+Que, AENZA indica que el primer cargo imputado en la
+RESOLUCIÓN no cumple con el principio de razonabilidad previsto en el numeral 3 del
+artículo 2489 del TUO LPAG VIGENTE, en virtud del cual la potestad sancionatoria deberá
+considerar al determinar la sanción criterios como “la existencia o no de intencionalidad”
+y “el perjuicio económico causado”, pues la RESOLUCIÓN afirma que AENZA actuó
+negligentemente en la preparación de los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 26 de enero de 2017 y de los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 15 de noviembre de 2017 y de los EFI AUDITADOS SEPARADOS, por la
+demora en la presentación de los mismos, sin embargo, dicha calificación de la conducta
+de AENZA no guarda consistencia con el primer cargo formulado, porque éste consiste
+en una supuesta inexactitud de la información contenida en los estados financieros y no
+en la demora en su presentación, y porque además, los EFI SEPARADOS IV TRIMESTRE
+2016 presentados el 26 de enero de 2017 fueron presentados dentro del plazo previsto
+para tal efecto. Asimismo, la RESOLUCIÓN reconoce que la demora es resultado de la
+renuncia del auditor externo de AENZA;
+Que, por otro lado, la RESOLUCIÓN bajo el título “Perjuicio
+Económico y/o Repercusión en el Mercado” trata de sostener que AENZA ocasionó daño
+a sus inversionistas con la conducta que le atribuye y que hubo perjuicio económico sin
+ofrecer ningún sustento distinto a hechos que no tienen que ver con la elaboración de
+los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017, ni de los
+EFI SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre de 2017, ni con la
+supuesta inexactitud de su información. Además, la RESOLUCIÓN no considera que los
+inversionistas de AENZA se hubiesen visto perjudicados en la toma de decisiones de
+compra, venta o retención de valores emitidos por AENZA, si ésta no hubiese aprobado
+los ajustes a los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017,
+no los hubiese explicado el 30 de octubre de 2017 (Primer Hecho de Importancia) y el 7
+de noviembre de 2017 (Segundo Hecho de Importancia) y no los hubiese incorporado a
+los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre de 2017;
+
+9 Artículo 248.- Principios de la potestad sancionadora administrativa
+
+La potestad sancionadora de todas las entidades está regida adicionalmente por los siguientes principios
+especiales:
+(…)
+3. Razonabilidad.- Las autoridades deben prever que la comisión de la conducta sancionable no resulte
+más ventajosa para el infractor que cumplir las normas infringidas o asumir la sanción. Sin embargo, las
+sanciones a ser aplicadas deben ser proporcionales al incumplimiento calificado como infracción,
+observando los siguientes criterios que se señalan a efectos de su graduación:
+a) El beneficio ilícito resultante por la comisión de la infracción;
+b) La probabilidad de detección de la infracción;
+c) La gravedad del daño al interés público y/o bien jurídico protegido;
+d) EI perjuicio económico causado;
+e) La reincidencia, por la comisión de la misma infracción dentro del plazo de un (1) año desde que quedó
+firme la resolución que sancionó la primera infracción.
+f) Las circunstancias de la comisión de la infracción; y
+g) La existencia o no de intencionalidad en la conducta del infractor.
+
+7
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, AENZA señala que en la imposición de la sanción por
+la supuesta infracción cometida de acuerdo con el primer cargo formulado en la
+RESOLUCIÓN, se presentan las tres identidades que prohíbe el principio Non Bis in Idem
+a que se refiere el numeral 11 del artículo 248 del TUO LPAG VIGENTE10, mencionando
+así, que: i) A la fecha a AENZA se le han seguido tres (3) procedimientos administrativos
+sancionadores por supuesta inexactitud de información referida al ejercicio 2016: a)
+Expediente Nº 2018014683: Procedimiento Administrativo Sancionador, en adelante
+PAS, N° 111; b) Expediente Nº 2020002999: PAS N° 212; y c) Expediente Nº
+202000859913: PAS Nº 3 (que es materia del presente análisis). Agrega, que la
+RESOLUCIÓN reproduce la argumentación de los demás PAS para sustentar sus
+conclusiones, y además se afirma que la conducta de AENZA consistiría en la demora
+en la presentación de estados financieros, conducta por la que fue sancionado por las
+Resoluciones 068-2018-SMV/11 (expediente N° 2017043258) y Resolución N° 0192019-SMV (expediente N° 201801978714), así como que las imputaciones de inexactitud
+se basan sobre las mismas valorizaciones hechas y los ajustes realizados son idénticos
+y son consecuencia de exactamente los mismos hechos;
+Que, por consiguiente precisa, a la fecha, se ha
+sancionado a: (i) El mismo sujeto; esto es a AENZA; (ii) Los eventos se encuentran
+relacionados con la información financiera del ejercicio 2016; y, (iii) El bien jurídico
+tutelado es el mismo ya que los fundamentos que argumentan son idénticos, todos
+relacionados con la presentación de información inexacta derivada del mismo periodo
+auditado que afectaría la transparencia del mercado. Por ello, existe un solo sujeto
+sancionado y un solo hecho que da origen a distintas sanciones; la presentación de
+información inexacta en los estados financieros correspondientes al ejercicio 2016;
+Que, la continuación de un hecho en el tiempo no implica,
+en modo alguno, la mutación del hecho en una conducta nueva. Se trata de un solo
+hecho que, en el análisis de la Superintendencia Adjunta de Supervisión de Conductas
+de Mercados (en adelante SASCM), merece ser sancionado en función de calificaciones
+10
+
+El numeral 11 del artículo 248 de la LPAG señala que la potestad sancionatoria está sujeta al principio
+de non bis in idem en virtud del cual la administración no podrá: “(…) imponer sucesiva o simultáneamente
+una pena y una sanción administrativa por el mismo hecho en los casos en que se aprecie la identidad del
+sujeto, hecho y fundamento. Dicha prohibición se extiende también a las sanciones administrativas, salvo
+la concurrencia del supuesto de continuación de infracciones a que se refiere el inciso 7.”
+
+Agrega, la referida empresa que de otro lado, el Tribunal Constitucional Peruano, en la Sentencia 20502002- AA/TC desarrolla aspectos esenciales del principio del non bis in ídem. Así tenemos que en su
+considerando 18 fundamenta el referido principio en el derecho al debido proceso, y en su considerando
+19, señala la doble configuración del aludido principio, en su versión sustantiva y connotación procesal,
+precisando que guarda plena vinculación con los principios de proporcionalidad y legalidad.
+11 Se sancionó a AENZA por haber incurrido en una infracción al inciso 1.4. del numeral 1 del Anexo I del
+
+REGLAMENTO DE SANCIONES. Actualmente se encuentra en proceso contencioso administrativo en el Poder
+Judicial.
+12 Se sancionó a AENZA por haber incurrido en una infracción al inciso 1.4. del numeral 1 del Anexo I del
+
+REGLAMENTO DE SANCIONES. Actualmente se encuentra en proceso contencioso administrativo en el Poder
+Judicial.
+13 Mediante la RESOLUCIÓN se sancionó a AENZA por haber incurrido en una infracción al inciso 1.4. del
+
+numeral 1 del Anexo I del REGLAMENTO DE SANCIONES, y en una infracción grave tipificada en el inciso 2.14
+del numeral 2 del Anexo I del REGLAMENTO DE SANCIONES.
+14
+Se encuentra culminado por aplicación del principio Non Bis in Idem de acuerdo a lo dispuesto en la
+Resolución de Superintendente N° 079-2021-SMV/02.
+
+8
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+jurídicas distintas. Además, la RESOLUCIÓN parte desde una lamentable confusión de
+los términos “hecho” e “infracción” y la infracción que se imputa en cada uno de los PAS
+es exactamente la misma. Además, no solo ha quedado demostrado que existe una
+identidad de hechos, sino que, existe una evidente identidad de fundamento pues la
+única conducta omisiva de AENZA habría quebrantado un solo bien jurídico tutelado: la
+transparencia del mercado;
+Que, sostiene AENZA que la RESOLUCIÓN sería nula por
+transgredir el principio de concurso de infracciones, puesto que si se llegase a la
+conclusión que la conducta que se atribuye a AENZA, por el primer cargo corresponde
+a infracciones distintas a las que se imputan en los otros PAS referidos en el recurso de
+apelación interpuesto por AENZA (PAS 1 y PAS 2), tendría que haberse impuesto una
+sanción única por todas las infracciones que se le imputan y no las diversas sanciones
+que ilegalmente se pretende imponer a AENZA;
+Que, AENZA señala que el primer cargo imputado en la
+RESOLUCIÓN vulnera el principio de presunción de licitud, al asumir que AENZA cometió
+la infracción de publicar información inexacta en los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 26 de enero de 2017 y en los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 15 de noviembre de 2017 basada únicamente en las diferencias
+existentes entre ambos, pues las referidas diferencias no acreditan con ningún grado de
+certeza que los referidos estados financieros sean inexactos y menos verifican la
+alegada inexactitud. Asimismo, en sus ALEGATOS, AENZA señala que la sola existencia
+de ajustes no exime a la SMV de la carga de analizar si la información originalmente
+presentada en enero de 2017 era inexacta;
+Que, manifiesta AENZA que existe un problema de
+ausencia de motivación al momento de establecer el cómo y por qué de las
+infracciones imputadas con motivo de la presentación de información “inexacta” en los
+EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017 y los EFI
+SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre de 2017, lo cual afecta
+la validez de la RESOLUCIÓN. Agrega en sus ALEGATOS, que según la RESOLUCIÓN se
+cometió la referida infracción solo con base en las diferencias sustanciales entre los
+mencionados estados financieros, por lo que no se ha realizado valoración contable,
+sino que más bien se ha ignorado las circunstancias y el contenido de la NIC que ha
+llevado a la compañía a realizar dichos ajustes, por lo que la inexistencia de una debida
+motivación en la RESOLUCIÓN genera una evidente afectación de su derecho al debido
+procedimiento previsto en el numeral 1.2 del artículo IV del TUO LPAG VIGENTE;
+15
+
+Que, además en sus ALEGATOS, AENZA precisa que la
+RESOLUCIÓN vulnera el principio de verdad material, toda vez que su razonamiento no
+se condice con la realidad, no aporta pruebas que demuestren la comisión de la
+infracción en forma fehaciente, llegando a sancionar las acciones diligentes en función
+a lo suscitado en la empresa y de acuerdo con las NIC que rigen la elaboración y
+aprobación de los estados financieros;
+
+15 Señala AENZA que el numeral 11 del artículo 230° de la LPAG establece que la administración debe de
+
+sujetarse “(…) al procedimiento establecido respetando las garantías del debido proceso (…)” al ejercer la
+potestad sancionatoria. Al respecto, el numeral 1.2) del “Artículo IV del Título Preliminar de la LPAG” señala
+que el derecho del administrado de “(…) obtener una decisión motivada (…) “constituye una garantía
+inherente al debido procedimiento administrativo.
+
+9
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, por último, sostiene AENZA en sus ALEGATOS, que
+incluso en aquellos casos en los que se haya verificado que la documentación
+presentada califica como falsa o que contiene información inexacta, debe verificarse la
+existencia de responsabilidad por parte del presunto agente infractor, para lo cual resulta
+fundamental determinar si ésta ha procedido con la debida diligencia y mediando buena
+fe, en cuyo supuesto se le deberá eximir de responsabilidad alguna;
+Que, agrega AENZA que el Informe Rogama S.A.C.
+Inversiones y Consultoría (en adelante, INFORME ROGAMA),“explica en detalle en
+términos técnicos contables la correcta aplicación de la NIC 10 en el caso en un caso
+similar, en el cual se concluye que de acuerdo con lo indicado por el REGLAMENTO DE
+INFORMACIÓN FINANCIERA, la consideración de estados financieros preliminares implica
+que el trabajo de los auditores independientes aún no ha sido completado y por lo tanto
+tienen la categoría de abiertos”;
+Que, en cuanto al segundo cargo imputado, AENZA
+señala que la RESOLUCIÓN afirma equivocadamente que habría incumplido con su
+obligación de explicar los ajustes efectuados a los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 15 de noviembre de 2017, mediante hecho de importancia de acuerdo
+con lo previsto en los numerales 10 y 12 del Anexo 1 del Reglamento de Hechos de
+Importancia, aprobado por Resolución SMV Nº 005-2014-SMV/01 (en adelante,
+REGLAMENTO DE HECHOS DE IMPORTANCIA), pues ella cumplió con comunicar dos (2)
+hechos de importancia explicando dichos ajustes: i) El 30 de octubre de 2017 publicó el
+Primer Hecho de Importancia, en el que se presentaron los ajustes aprobados por su
+directorio a los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017
+en su Anexo 1 y se hizo una explicación detallada de los principales ajustes en su Anexo
+2; y, ii) El 7 de noviembre de 2017, publicó el Segundo Hecho de Importancia mediante
+el cual hizo precisiones adicionales a lo expuesto en el Primer Hecho de Importancia,
+en respuesta a un pedido de la SASCM. Adicionalmente, precisa que publicó los EFI
+SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017 y de los EFI
+SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre de 201716 y que al
+formularse los cargos se ignoró la norma que se alega se habría trasgredido. Por lo
+expuesto, con el segundo cargo formulado se habría vulnerado el principio de tipicidad;
+Que, de otro lado, AENZA señala que la RESOLUCIÓN
+realiza imputaciones no relacionadas a los cargos, cuando cuestiona la presentación de
+los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre de 2017, al
+señalar en el tercer párrafo de la sección iv) ubicada en la página 25: “(…) actualmente
+las normas vigentes no requieren ni regulan la presentación de nuevos estados
+financieros que cuentan con una versión previamente difundida (…)”, puesto que incluso
+si se asumiera la premisa que la presentación de los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 15 de noviembre de 2017 fuese indebida, resultaría obvio que dicha
+“imputación” no tiene ninguna relación con el primer cargo formulado (inexactitud de los
+EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017 y de los EFI
+SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre de 2017), y que
+además, esta “imputación” revela que la RESOLUCIÓN debe ser revocada, pues pretende
+impedir que ella cumpla con su deber de transparencia con sus inversionistas;
+
+16
+
+Señala que la publicación de los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre
+de 2017 fue realizado a través del sistema MVNet.
+
+10
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Que, en sus ALEGATOS AENZA sostiene que la
+RESOLUCIÓN “no incluye una suficiente motivación respecto al aumento de la multa lo
+cual es totalmente abusivo y arbitrario” y además afirma que la multa impuesta en la
+RESOLUCIÓN constituye un exceso de punición, por lo que resulta confiscatoria;
+Que, sus ALEGATOS señala AENZA que la multa impuesta
+en la RESOLUCIÓN debería ser significativamente menor a doscientas (200) UIT, teniendo
+en cuenta los siguientes criterios de sanción: i) No resulta razonable que en cuanto a los
+antecedentes del infractor, ella esté siendo sancionada por los mismos ajustes y
+valorizaciones, no obstante éstos se realizaron en estados financieros distintos y
+mediante tres (3) PAS; ii) En cuanto a las circunstancias de la comisión de la infracción,
+reitera que los hechos que causaron los ajustes a los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 26 de enero de 2017, son hechos subsecuentes y posteriores y que la
+RESOLUCIÓN no repara en las hechos específicos que originan los ajustes contables; iii)
+En lo que concierne a la gravedad del daño al interés público y/o bien jurídico protegido,
+señala que de no realizar los ajustes contables habría vulnerado la transparencia del
+mercado, pues habría mantenido las expectativas y el conocimiento de sus
+inversionistas sobre una situación financiera que había cambiado. Además, menciona
+que considerar el hecho de importancia del 21 de mayo de 2021 referido al Acuerdo
+Preparatorio de Colaboración de la referida empresa con la Fiscalía Peruana, como
+justificación por la RESOLUCIÓN para el aumento de la multa a quinientas (500) UIT, no
+guarda relación con el presente procedimiento, por lo que solicita que se mantenga la
+proporcionalidad respecto de los hechos ocurridos y la sanción que se busca imponer;
+Que, de la evaluación efectuada, se aprecia que el recurso
+de apelación interpuesto por AENZA cumple con los requisitos establecidos en los
+artículos 124, 218, 220 y 221 del TUO LPAG VIGENTE17, dado que fue interpuesto dentro
+
+17
+
+Artículo 124.- Requisitos de los escritos
+Todo escrito que se presente ante cualquier entidad debe contener lo siguiente:
+1. Nombres y apellidos completos, domicilio y número de Documento Nacional de Identidad o carné de
+extranjería del administrado, y en su caso, la calidad de representante y de la persona a quien represente.
+2. La expresión concreta de lo pedido, los fundamentos de hecho que lo apoye y, cuando le sea posible,
+los de derecho.
+3. Lugar, fecha, firma o huella digital, en caso de no saber firmar o estar impedido.
+4. La indicación del órgano, la entidad o la autoridad a la cual es dirigida, entendiéndose por tal, en lo
+posible, a la autoridad de grado más cercano al usuario, según la jerarquía, con competencia para conocerlo
+y resolverlo.
+5. La dirección del lugar donde se desea recibir las notificaciones del procedimiento, cuando sea diferente
+al domicilio real expuesto en virtud del numeral 1. Este señalamiento de domicilio surte sus efectos desde
+su indicación y es presumido subsistente, mientras no sea comunicado expresamente su cambio.
+6. La relación de los documentos y anexos que acompaña, indicados en el TUPA.
+7. La identificación del expediente de la materia, tratándose de procedimientos ya iniciados.
+Artículo 218. Recursos administrativos
+(...)
+218.2 El término para la interposición de los recursos es de quince (15) días perentorios, y deberán
+resolverse en el plazo de treinta (30) días.
+Artículo 220.- Recurso de apelación
+El recurso de apelación se interpondrá cuando la impugnación se sustente en diferente interpretación de
+las pruebas producidas o cuando se trate de cuestiones de puro derecho, debiendo dirigirse a la misma
+autoridad que expidió el acto que se impugna para que eleve lo actuado al superior jerárquico.
+Artículo 221.- Requisitos del recurso
+El escrito del recurso deberá señalar el acto del que se recurre y cumplirá los demás requisitos previstos
+en el artículo 124.”
+
+11
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+del plazo de quince (15) días de notificado el acto administrativo, señala el acto que
+recurre y se encuentra fundamentado;
+II. EVALUACIÓN DE LOS ARGUMENTOS EXPUESTOS POR AENZA
+Que, en principio, debe señalarse que las infracciones
+cometidas por AENZA, que han sido sancionadas en primera instancia administrativa —
+según se puede verificar en la RESOLUCIÓN—, se refieren a:
+i) Haber comunicado información inexacta en sus EFI
+SEPARADOS IV TRIMESTRE 2016 que fueron divulgados el 26 de enero de 2017 y el 15
+de noviembre de 2017, respectivamente; inexactitud que — según lo resuelto en la
+RESOLUCIÓN—,quedó evidenciada cuando la propia AENZA, el 15 de noviembre de
+2017, presentó los Segundos EFI SEPARADOS IV TRIMESTRE 2016, con importes y
+resultados diferentes a los primeros, tal como se aprecia en el cuadro comparativo que
+figura en el numeral 2 del considerando 6 de la RESOLUCIÓN. Asimismo, tal inexactitud,
+según lo resuelto en la RESOLUCIÓN, constituye infracción de naturaleza muy grave
+tipificada en el inciso 1.4, numeral 1 del Anexo I del REGLAMENTO DE SANCIONES.
+ii) No haber comunicado el hecho de importancia, con
+significativa repercusión en el mercado, la aprobación de los ajustes a los EFI
+SEPARADOS IV TRIMESTRE 2016, que fueron divulgados el 15 de noviembre de 2017, con
+la explicación de las variaciones incurridas y los motivos de los mismos. Dicha situación
+constituye infracción de naturaleza grave tipificada en el inciso 2.14 del numeral 2 del
+Anexo I del REGLAMENTO DE SANCIONES, vigente al momento de ocurridos los hechos;
+Que, con relación a lo manifestado por AENZA acerca de
+que la RESOLUCIÓN “alega equivocadamente que los hechos que motivaron los ajustes”
+a los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017 “ocurrieron
+antes de su emisión y que, en consecuencia, dichos hechos no pueden ser considerados
+hechos subsecuentes”, así como en sus ALEGATOS en los que reitera que se trata de
+ajustes por hechos posteriores, debe señalarse lo siguiente:
+Que, de la revisión de los considerandos de la
+RESOLUCIÓN, se verifica que, éstos no contienen en forma expresa lo señalado por
+AENZA en el párrafo anterior, no obstante ello, resulta conveniente tener en cuenta lo
+siguiente:
+i)
+El ajuste referido a la terminación del contrato de
+Concesión de Transporte de Hidrocarburos celebrado entre el Estado Peruano y
+Gaseoducto del Sur ocurrido el 24 de enero de 2017, no reconocía el menor valor
+recuperable18 a la fecha de presentación de los EFI SEPARADOS IV TRIMESTRE 2016 el
+26 de enero de 2017, como consecuencia de la terminación anticipada del referido
+18 Cabe referir que el Informe de Inspección N° 1233-2017-SMV/11.1 del 1/12/2017, señaló que AENZA
+indicó que al cierre del 2016 se hizo el cálculo del descuento de la cuenta por cobrar considerando lo
+establecido en el contrato de concesión. De acuerdo a dicho contrato, la recuperación debía darse en el
+plazo de un (01) año, razón por la cual se estableció un descuento de un año a la tasa de interés
+correspondiente para dicho período. Sin embargo, habiendo transcurrido varios meses desde la terminación
+del contrato sin haberse iniciado el proceso de devolución de la inversión, AENZA habría estimado que la
+recuperación de la misma se daría en un plazo mayor; por lo que el período de descuento aplicado es de
+dos (02) años, lo que habría generado un mayor descuento.
+
+12
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+contrato, por ello AENZA decide el 15 de noviembre de 2017 rectificar las diferencias
+mediante ajustes a los EFI SEPARADOS IV TRIMESTRE 2016 difundidos al mercado el 26
+de enero de 2017, con base en su errada interpretación de que los EFI SEPARADOS IV
+TRIMESTRE 2016 tienen la condición de información financiera abierta19;
+ii)
+Respecto del ajuste por Fiscalización SUNAT del
+año 2001, que corresponde a un proceso de fiscalización iniciado por la SUNAT en el
+año 2004 y que fue resuelto en setiembre 2017, con un resultado desfavorable para
+AENZA, esta ajustó los EFI SEPARADOS IV TRIMESTRE 2016 el 15 de noviembre de 2017,
+teniendo en cuenta la errada interpretación respecto a que los EFI SEPARADOS IV
+TRIMESTRE 2016 tienen la condición de información financiera abierta;
+iii)
+Los demás ajustes contables (Deterioro de Vial y
+Vives DSD y ajuste en el valor de Adexus) no pueden ser considerados como hechos
+posteriores, como lo sostiene la apelante, dado que según lo indicado por un
+representante de AENZA en el Acta de Cierre de Inspección del 28 de noviembre de
+2017 (expediente 2018014683) realizada por la SMV, los ajustes no respondían a la
+existencia de nueva información por lo tanto, correspondería haber dado el tratamiento
+establecido en la sección Errores de la NIC 8 “Políticas Contables, Cambios en las
+Estimaciones Contables y Errores”20;
+Que, acerca de lo manifestado por AENZA respecto de que
+en el primer cargo que se le imputa no se cumple con el principio de tipicidad, regulado
+en el numeral 4 del artículo 24821 del TUO LPAG VIGENTE, por cuanto la conducta
+
+19
+
+Debe mencionarse que la SMV, en otro caso similar (Expediente N° 2018014683 - Resolución de
+Superintendente N° 064-2021-SMV/02 de 30.06.21 que resuelve el recurso de apelación interpuesto por
+AENZA contra la Resolución de Superintendencia Adjunta N° 209-2018-SMV/11) ha emitido
+pronunciamiento en el sentido de que los estados financieros intermedios consolidados al 31 de diciembre
+de 2016 divulgados el 26 de enero de 2017 no tienen el carácter de preliminares, por lo que constituyen
+información financiera cerrada.
+
+20
+
+Nic 8 “Políticas Contables, Cambios en las Estimaciones Contables y Errores”
+
+Párrafo 5 (…)
+Errores de periodos anteriores son las omisiones e inexactitudes en los estados financieros de una entidad,
+para uno o más periodos anteriores, resultantes de un fallo al emplear o de un error al utilizar información
+fiable que:
+(a) Estaba disponible cuando los estados financieros para tales periodos fueron formulados; y
+(b) Podría esperarse razonablemente que se hubiera conseguido y tenido en cuenta en la elaboración y
+presentación de aquellos estados financieros.
+Dentro de estos errores se incluyen los efectos de errores aritméticos, errores en la aplicación de políticas
+contables, la inadvertencia o mala interpretación de hechos, así como los fraudes.
+21
+
+“Artículo 248.- Principios de la potestad sancionadora administrativa
+La potestad sancionadora de todas las entidades está regida adicionalmente por los siguientes
+principios especiales:(…)
+4. Tipicidad.- Solo constituyen conductas sancionables administrativamente las infracciones previstas
+expresamente en normas con rango de ley mediante su tipificación como tales, sin admitir interpretación
+extensiva o analogía. Las disposiciones reglamentarias de desarrollo pueden especificar o graduar aquellas
+dirigidas a identificar las conductas o determinar sanciones, sin constituir nuevas conductas sancionables
+a las previstas legalmente, salvo los casos en que la ley o Decreto Legislativo permita tipificar infracciones
+por norma reglamentaria.
+A través de la tipificación de infracciones no se puede imponer a los administrados el cumplimiento de
+obligaciones que no estén previstas previamente en una norma legal o reglamentaria, según corresponda.
+
+13
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+infractora imputada no coincide con la descripción contenida en la norma aplicable, ya
+que la RESOLUCIÓN ofrece como único sustento de la comisión de la conducta infractora
+las diferencias que la RESOLUCIÓN considera “sustanciales” entre los EFI SEPARADOS IV
+TRIMESTRE 2016 presentados el 26 de enero de 2017 y los EFI SEPARADOS IV TRIMESTRE
+2016 presentados el 15 de noviembre de 2017 y entre éstos y los EFI AUDITADOS
+SEPARADOS, debe señalarse lo siguiente:
+a) El principio de tipicidad contempla varios aspectos: i) La
+reserva de ley para el establecimiento de conductas que califiquen como infracciones
+administrativas, salvo los casos en que la Ley o Decreto Legislativo permita tipificar
+infracciones por norma reglamentaria; ii) No se admite interpretación extensiva o
+analogía para la imposición de sanciones administrativas; iii) Solo se puede sancionar
+a los administrados por las conductas tipificadas como infracciones administrativas; iii)
+Se evita calificar como infracciones administrativas a aquellos supuestos con idéntico
+supuesto de hecho y fundamento de aquellos delitos o faltas ya establecidos en las
+leyes penales o tipificadas en otras normas administrativas sancionadoras;
+b) La SMV cuenta con las facultades necesarias para
+ejercer su potestad sancionadora, pues el artículo 34122 del Texto Único Ordenado de
+la Ley del Mercado de Valores, Decreto Legislativo Nº 861, aprobado por Decreto
+Supremo Nº 020-23-EF (en adelante, TUO LMV), le otorga la competencia necesaria a
+fin de que pueda determinar la existencia de infracciones a las normas del mercado y
+las dictadas por ella. Asimismo, el Texto Único Concordado de la Ley Orgánica de la
+SMV, aprobado por Decreto Ley Nº 26126, y sus modificatorias, estipula en el inciso 9
+del artículo 323, de manera expresa, la facultad del Superintendente del Mercado de
+
+En la configuración de los regímenes sancionadores se evita la tipificación de infracciones con idéntico
+supuesto de hecho e idéntico fundamento respecto de aquellos delitos o faltas ya establecidos en las leyes
+penales o respecto de aquellas infracciones ya tipificadas en otras normas administrativas sancionadoras.”
+22 “Artículo 341.- Sujetos pasibles de sanción. - Son sujetos pasibles de sanción por la SMV las personas
+
+comprendidas en el ámbito de aplicación de esta ley que incurran en infracciones a las disposiciones de la
+misma y a las disposiciones de carácter general dictadas por la SMV. La facultad para determinar la
+existencia de infracciones administrativas con respecto a todas las personas naturales y jurídicas bajo su
+competencia, prescribe a los cuatro años.” Texto según el artículo 342 de la Ley del Mercado de Valores,
+Decreto Legislativo Nº 861, modificado según la Primera Disposición Complementaria Modificatoria de la
+Ley N° 29782.
+23 "Artículo 3. Atribuciones del Superintendente del Mercado de Valores
+
+Son atribuciones o facultades del Superintendente del Mercado de Valores las siguientes:
+(…)
+9. Imponer sanciones a quienes contravengan las normas bajo su competencia.
+La Superintendencia del Mercado de Valores (SMV) podrá dictar las medidas cautelares o correctivas de
+oficio o a petición de parte, así como abstenerse de iniciar un procedimiento sancionador en el caso de
+infracciones leves si, al momento de detectar la infracción, esta ha sido revertida o subsanada, siempre que
+se cumplan las condiciones de procedencia establecidas en el correspondiente reglamento y se comunique
+dicho hecho al administrado, o si hubiesen sido cumplidas las medidas correctivas dictadas por la
+Superintendencia del Mercado de Valores (SMV) en aplicación del artículo 358 del Decreto Legislativo 861,
+Ley del Mercado de Valores.
+La Superintendencia del Mercado de Valores (SMV) podrá imponer sanciones en instancia única a través
+del Tribunal Administrativo u órgano que se determine en el reglamento de organización y funciones.
+Las indagaciones preliminares previas al inicio del procedimiento sancionador tienen carácter de reservado.
+(..)”
+
+14
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Valores de imponer las sanciones a quienes contravengan las normas bajo su
+competencia;
+c) El inciso 1.4, numeral 1 del Anexo I del REGLAMENTO DE
+SANCIONES24 vigente al momento de ocurridos los hechos, tipifica como infracción de
+naturaleza muy grave: “Presentar a CONASEV, a la Bolsa, a la Bolsa de Productos, a
+la entidad encargada del Mecanismo Centralizado, al inversionista y en general a
+cualquier otro sujeto del mercado de valores o de productos, información inexacta, falsa
+o tendenciosa; o divulgar dicha información en el mercado. Se incluye la presentación o
+difusión de documentos cuya traducción no corresponde al sentido correcto de lo
+expresado en el original;”25. Adicionalmente, debe señalarse que el citado tipo infractorio
+se sustenta en las siguientes disposiciones:
+(i) El artículo 10 del TUO LMV que establece: “Toda
+información que por disposición de esta ley deba ser presentada a la SMV, a la bolsa, a
+las entidades responsables de los mecanismos centralizados o a los inversionistas,
+deberá ser veraz, suficiente y oportuna. Una vez recibida la información por dichas
+instituciones deberá ser puesta inmediatamente a disposición del público”;
+(ii) El artículo 326 del Reglamento de Información
+Financiera y Manual de Preparación de Información Financiera, aprobado Resolución
+CONASEV Nº 103-99-EF/94.10 y sus modificatorias, en adelante REGLAMENTO DE
+INFORMACIÓN FINANCIERA, que establece, entre otros, que los estados financieros tienen
+como objetivo fundamental, la presentación razonable de la información sobre la
+situación financiera, los resultados de las operaciones y los flujos de efectivo de una
+empresa;
+(iii) El artículo 427 del mencionado Reglamento, que
+24 Mediante Resolución SMV N° 035-2018-SMV/01, se aprobó el Nuevo Reglamento de Sanciones que
+
+sustituye al Reglamento de Sanciones, aprobado por Resolución CONASEV N° 055-2001-EF/94.10.
+25
+
+Cabe indicar que el citado tipo infractorio ha sido recogido en el inciso 1.4 del numeral 1 del Anexo I del
+Nuevo Reglamento de Sanciones, con el siguiente texto: “1.4 Presentar a la SMV, a la Bolsa, a la entidad
+encargada del Mecanismo Centralizado, al inversionista, y en general, a cualquier otro sujeto del mercado
+de valores, información inexacta o falsa; o divulgar dicha información en el mercado.”
+
+26
+
+Artículo 3.- Objetivos de los Estados Financieros
+Los estados financieros tienen, fundamentalmente, los siguientes objetivos:
+1. Presentar razonablemente información sobre la situación financiera, los resultados de las operaciones y
+los flujos de efectivo de una empresa;
+2. Apoyar a la gerencia en la planeación, organización, dirección y control de los negocios;
+3. Servir de base para tomar decisiones sobre inversiones y financiamiento;
+4. Representar una herramienta para evaluar la gestión de la gerencia y la capacidad de la empresa para
+generar efectivo y equivalentes de efectivo;
+5. Permitir el control sobre las operaciones que realiza la empresa;
+6. Ser una base para guiar la política de la gerencia y de los accionistas en materia societaria.
+27 Artículo 4.- Cualidades de los Estados Financieros
+Son cualidades de los estados financieros, las siguientes:
+1. Comprensibilidad, debiendo ser la información clara y entendible por usuarios con conocimiento
+razonable sobre negocios y actividades económicas;
+2. Relevancia, con información útil, oportuna y de fácil acceso en el proceso de toma de decisiones de
+los usuarios que no estén en posición de obtener información a la medida de sus necesidades. La
+información es relevante cuando influye en las decisiones económicas de los usuarios al asistirlos en la
+evaluación de eventos presentes, pasados o futuros o confirmando o corrigiendo sus evaluaciones pasadas;
+
+15
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+señala que una de las cualidades de los estados financieros es la “confiabilidad de la
+información”, es decir, que la información, entre otros, debe ser: a) Fidedigna, que
+represente de modo razonable los resultados y la situación financiera de la empresa,
+siendo posible su comprobación mediante demostraciones que la acreditan y confirman;
+b) Presentada reflejando la sustancia y realidad económica de las transacciones y otros
+eventos económicos independientemente de su forma legal; c) Neutral u objetiva, es
+decir libre de error significativo, parcialidad por subordinación a condiciones particulares
+de la empresa; d) Prudente, es decir, cuando exista incertidumbre para estimar los
+efectos de ciertos eventos y circunstancias, debe optarse por la alternativa que tenga
+menos probabilidades de sobrestimar los activos y los ingresos, y de subestimar los
+pasivos y los gastos;
+d)
+Por lo expuesto, se concluye que en el caso
+analizado se cumple con el principio de tipicidad;
+Que, en cuanto a lo manifestado por AENZA de que la
+conducta que se le imputa en el primer cargo no califica como información inexacta,
+debe señalarse lo siguiente:
+i)
+Según el Diccionario de la Real Academia
+Española, el vocablo “inexacta” tiene el siguiente significado: “Que carece de exactitud”.
+Asimismo, por “exactitud” según el mencionado Diccionario se entiende: “cualidad de
+exacto” y uno de los significados del término “exacto” es: “Rigurosamente cierto o
+correcto”. Por consiguiente, por “inexacto” se puede entender que carece de exactitud,
+es decir que no es rigurosamente cierto o correcto;
+
+3. Confiabilidad, para lo cual la información debe ser:
+a) Fidedigna, que represente de modo razonable los resultados y la situación financiera de la empresa,
+siendo posible su comprobación mediante demostraciones que la acreditan y confirman.
+b) Presentada reflejando la sustancia y realidad económica de las transacciones y otros eventos
+económicos independientemente de su forma legal.
+c) Neutral u objetiva, es decir libre de error significativo, parcialidad por subordinación a condiciones
+particulares de la empresa.
+d) Prudente, es decir, cuando exista incertidumbre para estimar los efectos de ciertos eventos y
+circunstancias, debe optarse por la alternativa que tenga menos probabilidades de sobrestimar los activos
+y los ingresos, y de subestimar los pasivos y los gastos.
+e) Completa, debiendo informar todo aquello que es significativo y necesario para comprender, evaluar
+e interpretar correctamente la situación financiera de la empresa los cambios que ésta hubiere
+experimentado, los resultados de las operaciones y la capacidad para generar flujos de efectivo.
+f) Comparabilidad, la información de una empresa es comparable a través del tiempo, lo cual se logra a
+través de la preparación de los estados financieros sobre bases uniformes.
+
+16
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+ii)
+En ese sentido, debe tenerse en cuenta que del
+28
+considerando 35, numerales vi y vii29 de la RESOLUCIÓN, se desprende lo siguiente:
+
+28
+“(vi) Al respecto, se debe señalar que las afirmaciones del Emisor carecen de fundamento y/o no son
+exactas por lo siguiente:
+
+
+
+De la comparación de los Estados Financieros Intermedios Separados al 31 de diciembre de
+2016 presentados el 26 de enero de 2017 y posteriormente presentado el 15 de noviembre de
+2017, que se exponen en los cargos, se aprecia una diferencia sustancial. Esta diferencia en los
+resultados del periodo, se muestra en el “Estado Separado de Ganancias y Pérdidas” presentado
+el 26 de enero de 2017, donde se declara una utilidad del período ascendente a S/ 9’924,000
+frente a los Estados Financieros Intermedios Separados presentados el 15 de noviembre de
+2017, donde en el “Estado Separado de Ganancias y Pérdidas” se muestra una pérdida del
+período ascendente a S/ 117’057,000, es decir, no solo varió el resultado de utilidad a pérdida,
+sino que el resultado varió significativamente y en negativo en 1280%.
+
+
+
+Asimismo, se evidencia una diferencia sustancial entre los Estados Financieros Intermedios
+Separados al 31 de diciembre de 2016 presentados el 15 de noviembre de 2017, donde se
+reporta en el “Estado Separado Intermedio de Ganancias y Pérdidas” una pérdida del período
+ascendente a S/ 117’057,000, frente a la Información Financiera Anual Auditada Separada
+correspondiente al mismo ejercicio 2016 presentados el 13 de junio de 2018, en el cual se reportó
+en su “Estado Separado de Ganancias y Pérdidas” una pérdida del período ascendente a
+S/ 509’022,000, es decir, la pérdida según la última información financiera se incrementó en
+335%, monto significativo que indicaría que la información presentada al mercado en los Estados
+Financieros Intermedios Separados al 31 de diciembre de 2016 presentados el 26 de enero y el
+15 de noviembre de 2017 son inexactos frente a la información contenida en la Información
+Financiera Anual Auditada Separada correspondiente al ejercicio 2016, presentados el 12 y 13
+de junio de 2018.
+En este contexto, es importante señalar que según los artículos 3 y 4 del Reglamento de
+Información Financiera, los EEFF tienen como objetivo fundamental, entre otros, la presentación
+razonable de la información sobre la situación financiera y la información de los EEFF debe ser
+fidedigna, es decir, que represente de modo razonable los resultados y la situación financiera de
+la empresa, siendo posible su comprobación mediante demostraciones que la acreditan y
+confirman, y prudente, es decir, cuando exista incertidumbre para estimar los efectos de ciertos
+eventos y circunstancias, debe optarse por la alternativa que tenga menos probabilidades de
+sobrestimar los activos y los ingresos, y de subestimar los pasivos y los gastos.
+De acuerdo a lo anterior, el Emisor no habría presentado EEFF razonables, fidedignos y
+respetando el principio de prudencia, considerando los cambios exorbitantes que se presentaron
+entre la información contenida entre los Estados Financieros Intermedios Separados al 31 de
+diciembre de 2016 presentados el 26 de enero y el 15 de noviembre de 2017 frente a la
+información contenida en la Información Financiera Anual Auditada Separada correspondiente al
+ejercicio 2016, presentados el 12 y 13 de junio de 2018, lo cual determinó que la pérdida según
+la última información financiera se incremente en 335%.
+Respecto al argumento que señala que los cambios se realizaron en aplicación de la NIC 10, se
+debe señalar que la aplicación de la NIC 10 debe verse en armonía con las demás Normas
+Internacionales de Información Financiera emitidas por el International Accounting Standards
+Board (IASB) vigentes internacionalmente (en adelante, NIIF), con lo previsto en el Reglamento
+de Información Financiera y con el cumplimiento del plazo máximo para la presentación de la
+información financiera anual auditada, en el presente caso la del ejercicio 2016.28
+En ese sentido, no es razonable y prudente mantener un periodo económico abierto o
+argumentos en el sentido de que los estados financieros no habían sido aprobados, por un plazo
+excesivamente prolongado, toda vez que el retraso en la elaboración de los estados financieros
+ocasiona que la información financiera que será divulgada deje de ser oportuna y útil y no se
+permita una correcta toma de decisiones por parte de los usuarios de la misma.
+En este contexto, en el Marco Conceptual para la Información Financiera emitido por el IASB se
+señala: “Oportunidad significa que los responsables de la toma de decisiones dispongan a tiempo
+de información, de forma que ésta tenga la capacidad de influir en sus decisiones”
+En el presente caso el Emisor pretende sostener que en aplicación de la NIC 10, en el periodo
+económico 2016 se puede incorporar todo los hechos que sucedan a partir del 31 de diciembre
+de 2016 hasta el 12 junio de 2018, fecha de aprobación de los Estado Financieros Auditados
+Individuales Anuales 2016 (esto es aproximadamente 18 meses después), es decir, incorporar
+
+
+
+
+
+
+
+
+
+
+17
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+
+
+
+
+
+hechos que ocurrieron por casi 18 meses desde el cierre del ejercicio 2016, lo cual además no
+observa lo establecido en los artículos 3 y 4 del Reglamento de Información Financiera y el plazo
+máximo para la presentación de la información financiera anual auditada del ejercicio 2016.28
+En efecto, el Emisor modificó la información de un mismo periodo hasta en dos oportunidades,
+lo cual es evidencia de la presentación de información inexacta, tal como se expone en los
+cargos, el Informe y en la presente Resolución.
+Asimismo, es importante señalar que la presentación de información inexacta al mercado de
+valores atenta contra el principio de transparencia de la información, el cual constituye un pilar
+fundamental para el funcionamiento y desarrollo del mercado de valores. De acuerdo con dicho
+principio, la información puesta a disposición de los inversionistas y el público en general debe
+cumplir con determinadas condiciones, como la veracidad, suficiencia y oportunidad, con el fin
+de proteger a los inversionistas y promover mercados eficientes y transparentes.
+La transparencia de la información “(…) permite formarse un juicio más certero sobre las
+características de los activos que están comprando, el estado real de las empresas que los
+emiten, la solvencia profesional de sus gestores así como de las entidades intermediarias. Sin
+información, o con una parcial, o engañosa, disminuye la confianza de los inversores en el
+mercado de valores (…)”.
+
+
+
+Por otro lado, cabe agregar que el párrafo 41 de la NIC 34 señala que los procedimientos de
+medición de estimaciones que deben seguirse en los estados financieros intermedios, deben
+estar diseñados para asegurar que la información resultante sea fiable y revelar de forma
+apropiada, toda la información financiera significativa que sea relevante para la comprensión de
+la situación financiera o la rentabilidad de la entidad.
+ De lo anterior se tiene que los Estados Financieros Intermedios Separados presentados por el
+Emisor debieron ser fiables en relación a los hechos económicos que reportan, lo cual en el
+presente caso no se evidencia, pues las cifras cambian radicalmente entre la información
+presentada en los Estados Financieros Anuales Auditados Separados el 13 de junio de 2018,
+con la presentada el 26 de enero de 2017 y 15 de noviembre de 2017.
+29
+(vii) Por tanto, en el presente procedimiento administrativo sancionador queda fehacientemente
+demostrado en los hechos que son de conocimiento público, que el Emisor presentó información
+inexacta en los Estados Financieros Intermedios Separados al 31 de diciembre de 2016 presentados
+y divulgados al mercado, el 26 de enero de 2017 y el 15 de noviembre de 2017, incumpliendo de esta
+forma con lo establecido en el artículo 10 de la LMV, situación que resulta reprochable en la medida que
+no actuó con la diligencia requerida, afectando de esta manera la transparencia del mercado de valores,
+las decisiones que se adoptaron a partir de la información financiera revelada y la confianza de los
+inversionistas, potenciales inversionistas y demás grupos de interés. Sin perjuicio de esta conclusión, es
+preciso indicar que también se ha evidenciado inobservancia de lo previsto en el artículo 4 del Reglamento
+de Información Financiera, específicamente lo establecido en el literal a) numeral 3 de la citada disposición.
+En el presente PAS, es necesario destacar y tener presente que el primer cargo imputado al Emisor y la
+infracción que se ha determinado fue cometida por este, se refiere a que presentó información inexacta en
+sus EEFF 4Q 2016 que fueron difundidos al mercado en dos (02) oportunidades, tanto el 26 de enero de
+2017 como el 15 de noviembre de 2017; y que tal conducta constituye una infracción de naturaleza muy
+grave que se encuentra tipificada en el inciso 1.4, numeral 1 del Anexo I del Reglamento de Sanciones, y
+que es pasible de ser sancionada, con multa mayor de cincuenta (50) UIT y hasta setecientas (700) UIT.
+Asimismo, y en esa línea, es necesario destacar y tener en cuenta, que esta infracción no se refiere al
+incumplimiento por parte del Emisor de las NIIF, y que ha sido este, quien en sus argumentos de descargo
+y/o alegatos de defensa, ha señalado expresamente a determinadas NIIF tal como se expone en sus
+escritos y en la presente Resolución.
+Por otro lado, y dejando a salvo lo concluido en los párrafos precedentes, es necesario agregar que los
+hechos expuestos, es decir, los cambios significativos en las cifras de los estados financieros, los espacios
+de tiempo que se tomó el Emisor para cada divulgación —de aproximadamente 09 y 7 meses,
+respectivamente—, y los argumentos del mismo para justificar tales cambios; no solo son preocupantes
+para los fines de la transparencia de la información financiera que se divulga, sino que son indicio de que
+los estados financieros del Emisor que se habrían divulgado al mercado en ese lapso de tiempo (16 meses)
+no fueron elaborados de conformidad con el estándar aplicable (NIIF), con el rigor necesario, que no
+funcionó el sistema de control interno relacionado con la elaboración de sus estados financieros; y que el
+sistema de cumplimiento normativo y de gestión de riesgos del Emisor tampoco fueron efectivos para evitar
+la inexactitud de la información financiera que se difundía al mercado, tal como la que ha sido objeto de
+cargos en los diferentes procedimientos administrativos sancionadores a que se refiere el propio Emisor en
+sus descargos.
+
+18
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+a)
+
+Existen diferencias sustanciales entre los EFI
+presentados el 26 de enero de 2017 por AENZA y los
+referidos estados financieros presentados el 15 de noviembre de 2017, pues en los
+resultados del periodo, se muestra en el “Estado Separado de Ganancias y Pérdidas”
+presentado el 26 de enero de 2017, una utilidad del período ascendente a S/ 9’924,000
+frente a los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre de
+2017, donde en el “Estado Separado de Ganancias y Pérdidas” se muestra una pérdida
+del período ascendente a S/ 117’057,000, es decir, no solo varió el resultado de utilidad
+a pérdida, sino que el resultado varió significativamente y en negativo en 1280%;
+
+SEPARADOS IV TRIMESTRE 2016
+
+b) Existe diferencia sustancial entre los EFI SEPARADOS IV
+TRIMESTRE 2016 presentados el 15 de noviembre de 2017, donde se reporta en el
+“Estado Separado Intermedio de Ganancias y Pérdidas” una pérdida del período
+ascendente a S/ 117’057,000, frente a los EFI AUDITADOS SEPARADOS correspondiente
+al mismo ejercicio 2016 presentados el 13 de junio de 2018, en el cual se reportó en su
+“Estado Separado de Ganancias y Pérdidas” una pérdida del período ascendente a
+S/ 509’022,000, es decir, la pérdida según la última información financiera se incrementó
+en 335%;
+c) Las diferencias expuestas en los párrafos precedentes
+muestran que AENZA presentó información distinta respecto del mismo período
+analizado, lo que permite sostener que la referida empresa no cumplía con lo dispuesto
+por los artículos 3 y 4 del REGLAMENTO DE INFORMACIÓN FINANCIERA, que establecen que
+los estados financieros tienen como objetivo fundamental, entre otros la de presentar
+razonablemente información sobre la situación financiera y la información de los estados
+financieros debe ser fidedigna, que represente de modo razonable los resultados y la
+situación financiera de la empresa, siendo posible su comprobación mediante
+demostraciones que la acreditan y confirman. Asimismo, debe ser prudente, es decir,
+cuando exista incertidumbre para estimar los efectos de ciertos eventos y
+circunstancias, debe optarse por la alternativa que tenga menos probabilidades de
+sobrestimar los activos y los ingresos, y de subestimar los pasivos y los gastos;
+d) De otro lado, no encontramos razonable ni constituye
+fundamento legal válido lo que hace AENZA, de que en aplicación de la NIC 10, en el
+período 2016 incorpora los hechos que sucedieron desde el 31 de diciembre de 2016
+hasta el 12 junio de 2018, fecha de aprobación de los EFI AUDITADOS SEPARADOS, es
+decir, incluye hechos que ocurrieron aproximadamente dieciocho (18) meses después,
+que como se ha indicado anteriormente, no se condice con lo dispuesto por los artículos
+3 y 4 del REGLAMENTO DE INFORMACIÓN FINANCIERA que tiene como objetivo esencial,
+entre otros, la presentación razonable de información sobre la situación financiera y que
+además la información de los estados financieros debe ser fidedigna. Además, debe
+indicarse que tampoco se cumple con el plazo máximo para la presentación de la
+información financiera anual auditada del ejercicio 201630;
+
+30 El plazo límite para que el Emisor cumpla con presentar sus estados financieros separados anuales
+
+auditados al 31 de diciembre de 2016 era el 15 de abril de 2017. Sin embargo, a raíz de las solicitudes
+presentadas por AENZA para que se le exceptúe de dicha obligación y se le amplíe el plazo para
+presentarlos, la SMV considerando el sustento formulado, le otorgó dos (2) prórrogas, las cuales vencieron
+el 14 de agosto de 2017 y el 31 de octubre de 2017. No obstante ello, la referida empresa recién presentó
+los mencionados estados financieros el 13 de junio de 2018.
+
+19
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+e) También, debe señalarse que no se podría permitir que
+se mantenga un periodo económico abierto o que los estados financieros no habían sido
+aprobados, por un plazo excesivamente prolongado, pues ello ocasionaría que la
+información financiera que se divulgue deje de ser oportuna y útil y no permitiría una
+adecuada toma de decisiones por parte de los usuarios de la misma;
+f) Por otra parte, cabe indicar que en el caso analizado
+tampoco se cumple con el párrafo 41 de la NIC 3431, pues los EFI SEPARADOS IV
+TRIMESTRE 2016 presentados por AENZA no resultan fiables en relación a los hechos
+económicos que reportan, pues conforme se verifica en los párrafos precedentes, las
+cantidades cambian drásticamente respecto en los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 26 de enero de 2017 y los EFI SEPARADOS IV TRIMESTRE 2016 remitidos
+el 15 de noviembre de 2017, con los EFI AUDITADOS SEPARADOS;
+g) Como puede apreciarse de lo expuesto, en los
+considerandos anteriores, existen varios elementos que permiten sostener válidamente
+que la información presentada por AENZA en los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 26 de enero de 2017 y los EFI SEPARADOS IV TRIMESTRE 2016 remitidos
+el 15 de noviembre de 2017 es información inexacta. En ese sentido, debe destacarse
+que la presentación de información inexacta al mercado de valores afecta el principio de
+transparencia, el cual resulta imprescindible para el funcionamiento y desarrollo del
+mercado de valores, que conlleva que los participantes en éste accedan en forma
+oportuna, completa, fidedigna y clara a la información relativa a los aspectos relevantes
+de las sociedades emisoras y de los valores emitidos, y por ende, la información que se
+pone a disposición de los inversionistas y el público debe ser veraz, suficiente y
+oportuna, máxime si se trata de información financiera que se difunde en el mercado, y
+que sirve para adoptar decisiones de inversión;
+Que, por otra parte discrepamos de lo manifestado por
+AENZA, en el sentido de que solo puede determinarse la información inexacta mediante
+pericias contables, por cuanto la SMV, conforme a su Ley Orgánica32, dicta las normas
+para elaborar y presentar los estados financieros individuales y consolidados y cualquier
+otra información complementaria, cuidando que reflejen razonablemente la situación
+financiera, los resultados de las operaciones y los flujos de efectivo de las empresas y
+entidades comprendidas dentro del ámbito de supervisión, de acuerdo con las normas
+31
+
+Señala que los procedimientos de medición de estimaciones que deben seguirse en los estados
+financieros intermedios, deben estar diseñados para asegurar que la información resultante sea fiable y
+revelar de forma apropiada, toda la información financiera significativa que sea relevante para la
+comprensión de la situación financiera o la rentabilidad de la entidad.
+32
+
+Texto Único Ordenado de la Ley Orgánica de la SMV, aprobado por Decreto Legislativo Nº 26126 y sus
+modificatorias.
+"Artículo 5. Atribuciones del Directorio de la Superintendencia del Mercado de Valores (SMV)
+Son atribuciones del Directorio de la Superintendencia del Mercado de Valores (SMV) las siguientes:
+c) Dictar las normas para la elaboración y presentación de estados financieros individuales y consolidados
+y cualquier otra información complementaria, cuidando que reflejen razonablemente la situación financiera,
+los resultados de las operaciones y los flujos de efectivo de las empresas y entidades comprendidas dentro
+del ámbito de su supervisión, de acuerdo con las normas internacionales de información financiera (NIIF),
+así como controlar su cumplimiento. Esta norma no alcanza a las entidades que participan en el mercado
+de valores y que se encuentran bajo la competencia de la Superintendencia de Banca, Seguros y
+Administradoras Privadas de Fondos de Pensiones (SBS).
+
+20
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+internacionales de información financiera (NIIF), así como controla su cumplimiento, por
+lo que se encuentra facultada para realizar las acciones de supervisión que considere
+necesarias respecto de las empresas dentro de su ámbito de aplicación mediante
+acciones de supervisión in situ o extra situ, por ello en el caso analizado no es necesario
+realizar una pericia contable como pretende sostener AENZA, toda vez que la SMV
+dentro de su estructura orgánica cuenta con los órganos competentes para realizar: i)
+La supervisión o fiscalización de las actividades de las personas que se encuentran
+dentro del ámbito de la SMV; ii) La instrucción del procedimiento sancionador y iii) La
+imposición de las sanciones por la comisión de infracciones a las normas del mercado
+de valores, mercado de productos o sistema de fondos colectivos. Por ello, en el
+presente caso para la imputación de cargos y sanción impuesta por la RESOLUCIÓN, se
+realizaron las actuaciones necesarias dentro del respectivo PAS conforme al
+ordenamiento jurídico, por lo que no se ha vulnerado el principio de verdad material;
+Que, en lo que respecta al argumento de AENZA de que
+los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017 y los EFI
+SEPARADOS IV TRIMESTRE 2016 remitidos el 15 de noviembre de 2017 no contienen
+información inexacta según el criterio de exactitud señalado en RESOLUCIÓN SUP 092,
+debe señalarse lo siguiente:
+i) La RESOLUCIÓN SUP 092 fue emitida el 30 de julio de
+2014 y resuelve el recurso de apelación interpuesto contra la Resolución de
+Superintendencia Adjunta SMV Nº 368-32013-SMV/11, que sanciona a un emisor por
+presentar información inexacta en un hecho de importancia determinado, teniendo como
+base legal el artículo 30 del TUO LMV33 y el artículo 6 del Reglamento de Hechos de
+Importancia, Información Reservada y Otras Comunicaciones, aprobado por Resolución
+CONASEV Nº 107-2002-EF/94.10, en adelante ANTERIOR REGLAMENTO DE HECHOS DE
+IMPORTANCIA, vigente al momento de ocurridos los hechos, así como el numeral 1.4 del
+inciso 1 del Anexo I del REGLAMENTO DE SANCIONES;
+ii) La RESOLUCIÓN si bien sanciona a un Emisor por la
+presentación de información inexacta, se refiere a una situación distinta de la
+sancionada en la RESOLUCIÓN SUP 092, pues se trata de un Emisor que presenta la
+misma información financiera (EFI SEPARADOS IV TRIMESTRE 2016) en dos oportunidades
+(el 26 de enero de 2017 y el 15 de noviembre de 2017) que por las razones señaladas
+en los considerandos precedentes califica como información inexacta; siendo además
+su sustento legal el artículo 10 del TUO LMV y los artículos 3 y 4 del REGLAMENTO DE
+INFORMACIÓN FINANCIERA;
+iii)
+Además, debe tenerse en cuenta que para
+determinar el criterio de información inexacta en la Resolución de Superintendente Nº
+064-2021-SMV/02 de 30 de junio de 2021, en adelante RESOLUCIÓN SUP 064-2021, que
+declaró infundado el recurso de apelación interpuesto por AENZA contra la Resolución
+de Superintendencia Adjunta SMV Nº 209-2018-SMV/11, que sancionó a AENZA34, por
+haber comunicado información inexacta en los estados financieros consolidados
+intermedios al 31 de diciembre de 2016 remitidos el 26 de enero de 2017 y el 30 de
+33
+
+Texto según el artículo 28 de la Ley del Mercado de Valores, Decreto Legislativo Nº 861.
+
+34
+
+Con una multa de trescientas (300) UIT, por la comisión de una (1) infracción de naturaleza muy grave
+tipificada en el Anexo I, numeral 1, inciso 1.4 del REGLAMENTO DE SANCIONES.
+
+21
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+octubre de 2017, se tomó como elemento las diferencias sustanciales en los estados
+financieros, lo que reafirma la posición adoptada sobre el particular en la RESOLUCIÓN;
+iv)
+Los criterios contenidos en la RESOLUCIÓN SUP 092
+no han sido considerados por la SMV como precedente de observancia obligatoria35;
+Que, respecto de lo manifestado por AENZA acerca de
+que: i) Las diferencias entre los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26
+de enero de 2017 y los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 15 de
+noviembre de 2017 cumplen con ser exactos, debido a que ella cumplió con mantener
+a sus inversionistas informados de su situación financiera, mientras que sus EFI
+AUDITADOS SEPARADOS, se mantenían abiertos en cumplimiento de lo previsto en el
+párrafo 8 de la NIC 10. Sin embargo, la RESOLUCIÓN cuestiona la aplicación de la norma
+de contabilidad alegando equivocadamente que los estados financieros de AENZA
+estaban “cerrados” cuando se introdujeron los ajustes en los EFI SEPARADOS IV
+TRIMESTRE 2016 presentados el 15 de noviembre de 2017, en desconocimiento de lo
+previsto en el párrafo 3 de la NIC 1036 y el artículo 114 de la Ley General de Sociedades;
+ii) La RESOLUCIÓN afirma que los estados financieros de AENZA se cerraron porque
+ignora la naturaleza preliminar o intermedia de los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 26 de enero de 2017 y de los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 15 de noviembre de 2017 y, en general, de cualquier estado financiero
+intermedio; iii) Las diferencias entre los aludidos estados financieros se debe a ajustes
+por la aplicación de la NIC 10, por lo que pese a que los hechos materia de ajuste
+ocurrieron con posterioridad a la divulgación de los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 26 de enero de 2017, las normas contables exigen que en caso de que
+los estados financieros que no hayan sido cerrados, como es la posición de la empresa,
+la información sea actualizada en el marco del período abierto, debe señalarse lo
+siguiente:
+i)
+AENZA tuvo conocimiento de sus obligaciones de
+información como Emisor ante la SMV, pues a través de la Circular N° 081-2016SMV/11.1 del 3 de febrero del 2016, y del Oficio Circular Nº 007-2017-SMV/11.1 del 9
+de enero 2017, se le comunicó que siendo importante para la toma de decisiones de los
+inversionistas la información financiera que las empresas emisoras de valores divulgan
+al mercado, resultaba imperativo que estas adopten las medidas y acciones que resulten
+necesarias para la observancia plena de las Normas Internacionales de Información
+35 “Artículo VI.- Precedentes administrativos
+
+1. Los actos administrativos que al resolver casos particulares interpreten de modo expreso y con carácter
+general el sentido de la legislación, constituirán precedentes administrativos de observancia obligatoria por
+la entidad, mientras dicha interpretación no sea modificada. Dichos actos serán publicados conforme a las
+reglas establecidas en la presente norma.
+2. Los criterios interpretativos establecidos por las entidades, podrán ser modificados si se considera que
+no es correcta la interpretación anterior o es contraria al interés general. La nueva interpretación no podrá
+aplicarse a situaciones anteriores, salvo que fuere más favorable a los administrados.
+3. En todo caso, la sola modificación de los criterios no faculta a la revisión de oficio en sede
+administrativa de los actos firmes.”
+36 Precisa AENZA que el párrafo 3 de la NIC 10 define a los “hechos ocurridos después del periodo sobre
+el que se informa” como aquellos que ocurran: “(…) entre el final del periodo sobre el que se informa y la
+fecha de autorización de los estados financieros para su publicación (…)”.
+
+22
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Financiera (NIIF), que emite el International Accounting Standards Board (IASB) vigentes
+internacionalmente y, en lo que resulte aplicable, el REGLAMENTO DE INFORMACIÓN
+FINANCIERA;
+ii)
+Los Emisores deben observar los Principios37
+referidos al Mercado de Valores, entre los cuales se establece que se realizará una
+difusión completa, puntual y exacta de los resultados financieros;
+iii) La información financiera que todo Emisor presenta de
+manera periódica ante la SMV, organismo regulador y supervisor del mercado de valores
+38
+, tiene la condición de información financiera cerrada. Cabe referir que la información
+financiera sea separada o consolidada y que correspondan a periodos Intermedios o
+Anuales, se encuentra sujeta a las mismas exigencias normativas, así como, también
+cuenta con la aprobación del órgano societario respectivo lo cual le brinda validez para
+su publicación y difusión en la oportunidad de su presentación. Además, debe señalarse
+que AENZA no señala en forma expresa en que norma aplicable se indica que los
+estados financieros intermedios, como los EFI SEPARADOS IV TRIMESTRE 2016 tienen el
+carácter de estados financieros preliminares, o que tienen la categoría de abiertos y
+tampoco ha demostrado en que se basa para deducir, que por tener ese carácter se
+
+37 Objetivos y Principios para la Regulación de los Mercados de Valores –IOSCO.
+
+38
+Texto Único Ordenado de la Ley Orgánica de la SMV, aprobado por Decreto Legislativo Nº 26126 y sus
+modificatorias.
+“Artículo 1. Definición, finalidad y funciones de la Superintendencia del Mercado de Valores (SMV)
+La Superintendencia del Mercado de Valores (SMV) es un organismo técnico especializado adscrito al
+Ministerio de Economía y Finanzas que tiene por finalidad velar por la protección de los inversionistas, la
+eficiencia y transparencia de los mercados bajo su supervisión, la correcta formación de precios y la difusión
+de toda la información necesaria para tales propósitos, a través de la regulación, supervisión y promoción.
+Tiene personería jurídica de derecho público interno y goza de autonomía funcional, administrativa,
+económica, técnica y presupuestal, constituyendo un pliego presupuestario. Rige su funcionamiento de
+acuerdo a las disposiciones que contiene la presente Ley y su reglamento de organización y funciones. Son
+funciones de la Superintendencia del Mercado de Valores (SMV) las siguientes:
+a. Dictar las normas legales que regulen materias del mercado de valores, mercado de productos y sistema
+de fondos colectivos.
+b. Supervisar el cumplimiento de la legislación del mercado de valores, mercado de productos y sistemas
+de fondos colectivos por parte de las personas naturales y jurídicas que participan en dichos mercados.
+(…)..
+c. Promover y estudiar el mercado de valores, el mercado de productos y el sistema de fondos colectivos.
+Asimismo, corresponde a la Superintendencia del Mercado de Valores (SMV) supervisar el cumplimiento
+de las normas internacionales de auditoría por parte de las sociedades auditoras habilitadas por un colegio
+de contadores públicos del Perú y contratadas por las personas naturales o jurídicas sometidas a la
+supervisión de la SMV en cumplimiento de las normas bajo su competencia, para lo cual puede impartir
+disposiciones de carácter general concordantes con las referidas normas internacionales de auditoría y
+requerirles cualquier información o documentación para verificar tal cumplimiento.
+(…).” Asimismo, según el artículo 5 inciso c) de la citada norma, el Directorio de la SMV, la tiene, entre
+otras, la atribución de dictar las normas para la elaboración y presentación de estados financieros
+individuales y consolidados y cualquier otra información complementaria, cuidando que reflejen
+razonablemente la situación financiera, los resultados de las operaciones y los flujos de efectivo de las
+empresas y entidades comprendidas dentro del ámbito de su supervisión, de acuerdo con las normas
+internacionales de información financiera (NIIF), así como controlar su cumplimiento. Esta norma no alcanza
+a las entidades que participan en el mercado de valores y que se encuentran bajo la competencia de la
+Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones (SBS).
+
+23
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+encuentra permitido que se divulgue al mercado nuevos estados financieros con cifras
+y resultados diferentes a los estados financieros difundidos previamente. En ese sentido,
+se ratifica que para la SMV los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de
+enero de 2017 contienen información financiera cerrada;
+iv) Las interpretaciones elaboradas por AENZA, partiendo
+del supuesto de los estados financieros intermedios constituyen una información
+“abierta” o “preliminar” contravienen la propia naturaleza y objetivo de la información
+financiera requerida por la SMV en su condición de órgano regulador y supervisor del
+mercado de valores, promoviendo posiciones erróneas como sostener que la NIC 10
+resulta de aplicación al caso analizado y que puede actualizar la información en el marco
+de un período abierto;
+Que, en cuanto a lo sostenido por AENZA en sus
+ALEGATOS, en el sentido de que la NIC 10 indicada en el párrafo 3, la necesidad de
+identificar los hechos posteriores al final del periodo y anteriores a la autorización de los
+estados financieros, con el objetivo de realizar los ajustes correspondientes para reflejar
+la incidencia de dichos acontecimientos y que el hecho de que los estados financieros
+hayan sido publicados en enero de 2017 no afectaba la obligación de la empresa de
+realizar los ajustes sobre los hechos posteriores, debe reafirmarse que la aludida NIC
+10, permite el ajuste de los estados financieros para reflejar hechos que ocurren
+después de la fecha de cierre (31 de diciembre de 2016), pero antes de la fecha en que
+los estados financieros son autorizados para su publicación (26 de enero de 2017);
+Que, en lo concerniente a lo manifestado por AENZA en
+sus ALEGATOS, respecto de que en su opinión, la SMV asimila el concepto de información
+inexacta al de materialidad sustentándose solo en el hecho de se hayan realizado
+ajustes, debe señalarse lo siguiente:
+i) El tipo infractorio contenido en el inciso 1.4 del numeral
+1 del Anexo I del REGLAMENTO DE SANCIONES, vigente al momento de ocurridos los
+hechos, no establece que la información inexacta se configura solo cuando existe
+materialidad significativa o magnitud material, simplemente tipifica esa conducta como
+aquella en que se presente información inexacta, sin restricciones acerca del tipo de
+información, es decir puede tratarse de cualquier información, no solo de información
+financiera. Se refiere por lo tanto a la información que carece de exactitud, sin distinguir
+si existe o no significativa materialidad. Precisa, el citado tipo infractorio que la
+información debe ser presentada a la SMV, a la Bolsa, a la Bolsa de Productos, a la
+entidad encargada del Mecanismo Centralizado, al inversionista y en general a cualquier
+otro sujeto del mercado de valores o de productos;
+ii)
+El tipo infractorio bajo análisis no comprende en
+forma expresa dentro de su configuración los errores contables con significativa
+materialidad, como pretende sostener en forma tajante AENZA en sus ALEGATOS, por lo
+que discrepamos de este argumento de que con este tipo infractorio podría sancionarse
+por incurrir en errores contables materiales significativos generados por no observar las
+NIC durante el proceso de preparación, pues existía una infracción específica al
+respecto establecida en el inciso 2.12 del numeral 2 del Anexo I del REGLAMENTO DE
+SANCIONES, tipo infractorio aplicable para errores con significativa materialidad o no;
+
+24
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+iii)
+No obstante lo expuesto, no puede dejar de
+señalarse que en el caso analizado se verifican diferencias sustanciales entre los EFI
+SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de 2017 y los EFI SEPARADOS
+IV TRIMESTRE 2016 presentados el 15 de noviembre de 2017; situación reconocida por la
+propia empresa en sus ALEGATOS como un hecho no controvertido;
+Que, en cuanto a lo señalado por AENZA en sus
+ALEGATOS, respecto de que si la SMV considera que la referida empresa no ha preparado
+de forma correcta los correspondientes estados financieros separados, lo cual niega,
+debió imputarse la infracción que tipifica dicha conducta, (inciso 2.1239 del numeral 2 del
+Anexo I del REGLAMENTO DE SANCIONES, vigente al momento de ocurridos los hechos),
+debe señalarse lo siguiente:
+i) El inciso 2.12 del numeral 2 del Anexo I del
+REGLAMENTO DE SANCIONES, vigente al momento de ocurridos los hechos, tipifica como
+infracción grave, aquellas conductas referidas a la presentación de información
+financiera cuya preparación no ha observado las NIC o NIIF, es decir, que no cumple
+con los estándares de elaboración de la información financiera, que aseguran la
+presentación de estados financieros confiables, fidedignos y objetivos y, por lo tanto,
+que resultan razonables;
+ii) Conforme se explicó en considerandos precedentes, la
+conducta infractora a que se refiere el inciso 2.12 del numeral 2 del Anexo I del
+REGLAMENTO DE SANCIONES, es independiente de la establecida en el inciso 1.4 del
+numeral 1 del Anexo I del REGLAMENTO DE SANCIONES, por cuanto tiene elementos
+distintos y obedecen a conductas diferentes. Por consiguiente, no es correcto afirmar
+que al contar con un tipo de infracción muy grave referido a la presentación de
+información inexacta, nunca podría aplicarse la infracción contenida en el inciso 2.12 del
+numeral 2 del Anexo I del REGLAMENTO DE SANCIONES.
+iii)
+Dado que en el caso analizado, se verifican
+evidentes inexactitudes en los en los EFI SEPARADOS IV TRIMESTRE 2016 presentados el
+26 de enero de 2017 y los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 15 de
+noviembre de 2017, es decir respecto de la misma información financiera, teniendo en
+cuenta además que los EFI SEPARADOS IV TRIMESTRE 2016 presentados el 26 de enero de
+2017 contienen información cerrada y divulgada al mercado, por lo que los inversionistas
+tomaron en cuenta dicha información para adoptar sus decisiones de inversión, se
+consideró en el Oficio Nº 2637-2020-SMV/11.2 de 28 de agosto de 2020 (en adelante,
+
+39
+
+“2.12. Presentar a la SMV, a la Bolsa, a la Bolsa de Productos, a la entidad encargada del mecanismo
+centralizado de negociación, al inversionista o en general a cualquier otro Participante del mercado de
+valores o de productos, información financiera preparada sin observar las Normas Internacionales de
+Contabilidad en el Perú o las Normas Internacionales de Información Financiera, según corresponda, los
+pronunciamientos técnicos emitidos por la profesión contable del país, normas contables establecidas por
+los órganos de supervisión y control o sin observar las normas contenidas en el Reglamento de Información
+Financiera”. Recogido en el inciso 2.8 del numeral 2 del Nuevo Reglamento de Sanciones que dispone:
+“2.8 Presentar a la SMV, a la Bolsa, a la entidad encargada del mecanismo centralizado de negociación, al
+inversionista o, en general, a cualquier otro Participante, información financiera preparada sin observar las
+Normas Internacionales de Información Financiera, emitidas por el Consejo Internacional de Normas de
+Información Financiera (International Accounting Standard Board - IASB) y/o las normas contables de
+preparación y presentación de información financiera emitidas por la SMV, según corresponda.”
+
+25
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+OFICIO DE CARGOS), en el Informe Nº 426-2021-SMV/11.240 (en adelante, INFORME DE
+INSTRUCCIÓN) y en la RESOLUCIÓN como la infracción adecuada a la conducta en la que
+incurrió AENZA en el caso analizado, posición con la que coincidimos. De otro, cabe
+indicar que podría ocurrir que en algún caso se le impute a una empresa ambas
+conductas infractoras: la de presentación de información financiera inexacta y la de
+presentar información financiera cuya preparación no ha observado las NIC o las NIIF,
+pues como se ha explicado se trata de infracciones distintas;
+Que, con relación a lo señalado por AENZA en el sentido
+de que el primer cargo imputado en la RESOLUCIÓN no cumple con el principio de
+razonabilidad previsto en el numeral 3 del artículo 248 del TUO LPAG VIGENTE, en lo
+referente a los criterios de sanción: “Existencia o no de intencionalidad”, y “Perjuicio
+económico y/o repercusión en el mercado”, debe señalarse lo siguiente:
+(i)
+En cuanto al criterio “Existencia o no de
+intencionalidad”, la RESOLUCIÓN señala en su considerando 56, que “con relación a las
+infracciones cometidas, se considera que ha quedado demostrado en los hechos, que
+el accionar del emisor fue negligente, al no haber actuado con la debida diligencia ante
+una obligación conocida por ésta.” Es decir, la RESOLUCIÓN, precisa que no se advierte
+intencionalidad en la conducta de AENZA, pero si una actuación negligente, en la
+medida que ella, en su condición de emisor y por ende participante en el mercado de
+valores, conoce el alcance de las normas del mercado de valores que le son aplicables
+o exigibles, así como las responsabilidades en que incurre por el no cumplimiento de las
+mismas, no haciendo además alusión a la demora en la presentación de la información
+financiera cuestionada, como pretende sostener AENZA en su recurso de apelación;
+(ii)
+En lo que respecta al criterio “Perjuicio económico
+causado y/o repercusión en el mercado”, la RESOLUCIÓN en su considerando 45 señala:
+“(…) es importante señalar que al día siguiente de la revelación de los Estados
+Financieros Intermedios Separados al 31 de diciembre de 2016, comunicada el 15 de
+noviembre de 2017, se tiene que la acción GRAMONC1 del Emisor cerró en la Bolsa de
+Valores de Lima (BVL) a la baja en 0.91% con relación al día anterior. Del mismo modo,
+cerró a la baja la acción GRAM en la NYSE en 2.09%. Esta caída también se produjo al
+día siguiente de la publicación de los Estados Financieros Intermedios Separados al 31
+de diciembre de 2016. Si bien el perjuicio económico generado por la comisión de la
+infracción no podría ser medido fiablemente, por una serie de factores, es razonable
+sostener que sí hubo un perjuicio económico para los tenedores de los valores
+mobiliarios del Emisor y para quienes realizaron operaciones con esos valores”;
+(iii)
+De la lectura del citado considerando se verifica
+que se trata del análisis del criterio “perjuicio económico”, en el que se muestra en forma
+objetiva que la acción GRAMONC1 de AENZA cerró en la Bolsa de Valores de Lima
+(BVL) a la baja en 0.91% con relación al día anterior a la revelación de los EFI
+SEPARADOS IV TRIMESTRE 2016 presentados el 15 de noviembre de 2017, y lo mismo
+sucede con la acción GRAM en la NYSE que cerró a la baja en 2.09%, por lo que
+teniendo en cuenta lo señalado, puede sostenerse válidamente que sí hubo un perjuicio
+económico para los tenedores de los valores mobiliarios del Emisor y para quienes
+realizaron operaciones con esos valores;
+
+40 Emitido por la Intendencia General de Cumplimiento de Conductas.
+
+26
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+(iv)
+Por consiguiente, para efectos de la determinación
+de que sí hubo perjuicio económico se toma en cuenta un elemento adicional, como es
+el comportamiento de los valores de AENZA en la BVL y en la NYSE, por lo que no se
+limita al sustento de elaboración de los EFI SEPARADOS IV TRIMESTRE 2016 o inexactitud
+de la información como pretende argumentar AENZA. Además, solo se precisa que no
+es factible determinar con precisión el perjuicio económico generado en el caso
+analizado. De otro lado, debe señalarse que no estamos de acuerdo con lo manifestado
+por AENZA en el sentido de que se habría producido perjuicio para los inversionistas en
+sus decisiones de inversión en el caso de que la referida empresa no hubiese aprobado
+los ajustes en los EFI SEPARADOS IV TRIMESTRE 2016 remitidos el 26 de enero de 2017
+y el 15 de noviembre de 2017; más bien, la presentación de información distinta respecto
+de una misma información disminuye la confianza y seguridad respecto de la
+información que se difunde en el mercado de valores;
+(v) Por lo expuesto, no se observa vulneración al principio
+de razonabilidad en lo que respecta a los criterios de sanción “Existencia o no de
+intencionalidad” y “Perjuicio económico causado y/o repercusión en el mercado”;
+Que, en lo que respecta a lo sostenido por AENZA de que
+en la imposición de la sanción por la supuesta infracción cometida de acuerdo con el
+primer cargo formulado en la RESOLUCIÓN se habría vulnerado el principio Non Bis in
+Idem, debe señalarse según la normativa administrativa peruana, el referido principio,
+prohíbe la imposición sucesiva o simultánea de una pena y una sanción por el mismo
+hecho en los casos en que exista identidad del sujeto, hecho y fundamento. Dicha
+prohibición se extiende a las sanciones administrativas, salvo el supuesto de
+continuación de infracciones. Cabe destacar, por consiguiente, que dicho principio
+requiere la verificación concurrente de tres (3) identidades: sujeto, hecho y fundamento;
+Que, en cuanto a la triple identidad, que se requiere para
+que se configure el Non Bis Idem, debe indicarse lo siguiente:
+i)
+La identidad de sujeto se refiere al sujeto
+investigado o sancionado; por lo que para la aplicación del Non Bis in Idem en un caso
+específico, bastaría con que se trate del mismo sujeto involucrado;
+ii)
+La identidad de hecho implica que no se puede
+sancionar dos veces por un mismo hecho. Esta identidad comprende, sin lugar a dudas,
+un aspecto fáctico. Asimismo, debe tenerse en cuenta que el Non Bis in Idem tiene un
+doble contenido: i) procesal y ii) material. Desde su vertiente procesal, implica respetar
+el derecho de una persona de no ser enjuiciado dos veces por el mismo hecho; o no ser
+juzgado dos veces por los mismos hechos, es decir, que un mismo supuesto fáctico no
+puede ser objeto de dos procesos distintos o que se inicien dos procesos con el mismo
+objeto. Desde su vertiente material, expresa la imposibilidad de que recaigan dos
+sanciones sobre el mismo sujeto por la misma infracción, puesto que tal proceder
+constituiría un exceso del poder sancionador41;
+41
+
+La Sentencia del Tribunal Constitucional 2050-2002-AA/TC señala:
+“18.El derecho a no ser enjuiciado dos veces por el mismo hecho, esto es, el principio del ne bis in idem
+"procesal", está implícito en el derecho al debido proceso reconocido por el artículo 139°, inciso 3), de la
+Constitución. Esta condición de contenido implícito de un derecho expreso, se debe a que, de acuerdo con
+la IV Disposición Final y Transitoria de la Constitución, los derechos y libertades fundamentales se aplican
+e interpretan conforme a los tratados sobre derechos humanos en los que el Estado peruano sea parte. Y
+
+27
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+iii)
+Respecto de la identidad de fundamento, debe
+indicarse que si bien en la doctrina y en la jurisprudencia no hay uniformidad, se
+sostiene, sin embargo, que existe identidad de fundamento cuando el bien jurídico
+protegido en las distintas normas sancionadoras u ordenamientos es el mismo, en
+cambio si los bienes jurídicos protegidos son diversos no se aplicaría el principio del
+Non Bis in Idem;
+Que, teniendo en cuenta las consideraciones antes
+expuestas, así como lo manifestado por AENZA en su recurso de apelación, entre otros,
+en el sentido de que: i) A la fecha se le han seguido tres (3) PAS, por supuesta
+inexactitud de información referida al ejercicio 201642; ii) La RESOLUCIÓN reproduce la
+argumentación de los demás PAS para sustentar sus conclusiones; iii) Las imputaciones
+de inexactitud se basan sobre las mismas valorizaciones hechas, los ajustes realizados
+son idénticos y son consecuencia de exactamente los mismos hechos, corresponde en
+el caso analizado determinar si la RESOLUCIÓN trasgrede el principio del Non Bis in Idem,
+debe señalarse lo siguiente:
+i) En el PAS Nº 1 (expediente 2018014683), se emitió la
+Resolución de Superintendencia Adjunta SMV N° 209-2018-SMV/11 (en adelante,
+RESOLUCIÓN 209-2018), que sancionó a AENZA con una multa de trescientas (300) UIT,
+por la comisión de una (1) infracción de naturaleza muy grave tipificada en el Anexo I,
+numeral 1, inciso 1.4 del REGLAMENTO DE SANCIONES, vigente al momento de ocurridos
+los hechos, por haber comunicado información inexacta en los estados financieros
+consolidados intermedios al 31 de diciembre de 2016 remitidos el 26 de enero de 2017
+y el 30 de octubre de 201743, respectivamente. Posteriormente, mediante Resolución de
+Superintendente Nº 064-2021-SMV/02 de 30 de junio de 2021 se declaró infundado el
+recurso de apelación interpuesto por AENZA contra la Resolución de Superintendencia
+Adjunta SMV N° 209-2018-SMV/11;
+
+el derecho al debido proceso se encuentra reconocido en el artículo 8.4° de la Convención Americana de
+Derechos Humanos, a tenor del cual: (...) Durante el proceso, toda persona tiene derecho, en plena
+igualdad, a las garantías mínimas:(...)4. El inculpado absuelto por una sentencia firme no podrá ser
+sometido a nuevo juicio por los mismos hechos";
+19.El principio ne bis in idem tiene una doble configuración: por un lado, una versión sustantiva y, por otro,
+una connotación procesal:
+En su formulación material, el enunciado según el cual, «nadie puede ser castigado dos veces por un mismo
+hecho», expresa la imposibilidad de que recaigan dos sanciones sobre el mismo sujeto por una misma
+infracción, puesto que tal proceder constituiría un exceso del poder sancionador, contrario a las garantías
+propias del Estado de Derecho. Su aplicación, pues, impide que una persona sea sancionada o castigada
+dos (o más veces) por una misma infracción cuando exista identidad de sujeto, hecho y fundamento.
+(…)
+a. En su vertiente procesal, tal principio significa que «nadie pueda ser juzgado dos veces por los mismos
+hechos», es decir, que un mismo hecho no pueda ser objeto de dos procesos distintos o, si se quiere, que
+se inicien dos procesos con el mismo objeto. Con ello se impide, por un lado, la dualidad de procedimientos
+(por ejemplo, uno de orden administrativo y otro de orden penal) y, por otro, el inicio de un nuevo proceso
+en cada uno de esos órdenes jurídicos (dos procesos administrativos con el mismo objeto, por ejemplo).
+(…)”.
+42
+i) Expediente Nº 2018014683: PAS N° 1; ii) Expediente Nº 2020002999: PAS N° 2; y iii) Expediente Nº
+2020008599 (materia del presente análisis).
+43
+
+El subrayado es nuestro.
+
+28
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+ii) En el PAS Nº 2 (expediente Nº 2020002999) se emitió
+la Resolución de Superintendencia Adjunta SMV N° 038-2021-SMV/11 (en adelante,
+RESOLUCIÓN 038-2021), se sancionó a AENZA con una multa de doscientas (200) UIT,
+por haber incurrido en una (1) infracción de naturaleza muy grave, tipificada en el inciso
+1.4, numeral 1, del Anexo I del REGLAMENTO DE SANCIONES, vigente al momento de
+ocurridos los hechos, por haber presentado información inexacta en sus estados
+financieros consolidados intermedios al 31 de diciembre de 2016, remitidos el 15 de
+noviembre de 2017. Posteriormente, mediante Resolución de Superintendente Nº 0682021-SMV/02 de 16 de julio de 2021 se declaró improcedente por extemporáneo el
+recurso de apelación interpuesto por AENZA contra la Resolución de Superintendencia
+Adjunta SMV N° 038-2021-SMV/11;
+iii) En el PAS Nº 3 (expediente Nº 2020008599), que es
+materia del presente análisis y en el que se está evaluando el recurso de apelación
+interpuesto por AENZA contra la RESOLUCIÓN, se sancionó a la referida empresa con una
+multa de quinientas (500) UIT por haber incurrido, entre otras, en una (01) infracción de
+naturaleza muy grave tipificada en el inciso 1.4, numeral 1 del Anexo I, del REGLAMENTO
+DE SANCIONES, por la presentación de información inexacta en los EFI SEPARADOS IV
+TRIMESTRE 2016, remitidos el 26 de enero de 2017 y los EFI SEPARADOS IV TRIMESTRE
+2016 remitidos el 15 de noviembre de 2017;
+iv) De la revisión de la RESOLUCIÓN 209-2018, de la
+RESOLUCIÓN 038-2021 y de la RESOLUCIÓN se desprende lo siguiente:
+a) En las referidas resoluciones, dado que el sujeto
+involucrado es AENZA, se considera que existe identidad en el sujeto;
+b) En lo que respecta a los hechos44, como puede
+apreciarse si bien en el PAS Nº 1, PAS Nº 2 y PAS Nº 3 se sanciona a AENZA por la
+presentación de información inexacta, éstos tratan de diferente información financiera,
+así tenemos que el PAS Nº 3 se refiere a EFI SEPARADOS IV TRIMESTRE 2016 (estados
+financieros separados al 31 de diciembre 2016) remitidos el 26 de enero de 2017 y EFI
+SEPARADOS45 IV TRIMESTRE 2016 (estados financieros separados al 31 de diciembre
+2016 el 15 de noviembre de 2017), en cambio el PAS Nº 1 se refiere a estados
+financieros consolidados intermedios46 al 31 de diciembre de 2016, presentados el 26
+de enero de 2017 y el 30 de octubre de 2017, respectivamente; y PAS Nº 2 (RESOLUCIÓN
+038-2021) se refiere a estados financieros consolidados intermedios al 31 de diciembre
+de 2016, remitidos el 15 de noviembre de 2017, por lo que se concluye que en el
+presente caso no existe identidad de hecho entre el PAS Nº 3 y los PAS Nº 1 y PAS Nº
+2, pues no se trata del mismo hecho;
+44
+
+Según el Diccionario de la Lengua Española de Real Academia Española (Diccionario RAE), el término
+“hecho” tiene varias acepciones, entre las que destacan: 1. Acción u obra; 2. Cosa que sucede; 3. Asunto
+o materia de que se trata. En ese sentido, dado que uno de los significados del término “hecho” es “Acción
+u obra”, considerando la naturaleza de la infracción imputada a AENZA, para efectos del presente análisis
+se tomará en cuenta dicho significado. Adicionalmente, cabe mencionar que el referido diccionario entiende
+la palabra “Acción”, como el “Ejercicio de la posibilidad de hacer”.
+
+45
+
+Debe precisarse que los estados financieros separados muestran la situación financiera del propio Emisor.
+
+46
+
+Debe indicarse que los estados financieros consolidados muestran la situación financiera del Emisor, en
+su calidad de matriz (controladora), junto con la de sus subsidiarias, como si fuesen los de una sola
+empresa.
+
+29
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+c) En cuanto al fundamento, debemos identificar el bien
+jurídico tutelado por el PAS Nº 3 (RESOLUCIÓN) y por el PAS Nº 1 (RESOLUCIÓN 2092018) y el PAS Nº 2 (RESOLUCIÓN 038-2021). Así tenemos que: i) En el PAS Nº 3, en el
+considerando 4247 de la RESOLUCIÓN; ii) En el PAS Nº 1, en los considerandos 2648, 28
+literal viii) cuarto párrafo49 de la RESOLUCIÓN 209-2018 y iii) En el PAS Nº 2, en el
+considerando 4450 de la RESOLUCIÓN 038-2021, se precisa que el bien jurídico protegido
+es la transparencia del mercado, por lo tanto, se trataría del mismo fundamento;
+d) Por lo expuesto, teniendo en cuenta que no se acredita
+la identidad de hecho, se concluye que en el caso materia de análisis no se habría
+trasgredido el principio del Non Bis In Idem, pues no existe una triple identidad del PAS
+47
+
+“42.Que, en cuanto a la gravedad del daño al interés público y/o bien jurídico protegido, la información
+presentada por el Emisor, referida a la remisión de sus Estados Financieros Intermedios Separados al 31
+de diciembre de 2016, presentada el 26 de enero de 2017, reportando como resultado del ejercicio una
+utilidad de S/ 9’924,000; para, posteriormente, en la presentación de sus Estados Financieros Intermedios
+Separados al 31 de diciembre de 2016, del 15 de noviembre de 2017, reportar como resultado del ejercicio
+una pérdida de S/ 117´057,000 y, luego, en la presentación de sus Estados Financieros Auditados Anuales
+Separados al 31 de diciembre de 2016, reportar como resultado del ejercicio una pérdida del período
+ascendente a S/ 509’022,000, es decir, con una diferencia de S/ 391’965,000 en pérdidas respecto a la
+información presentada el 15 de noviembre del 2017. Esto afecta al interés público y también a la
+transparencia del mercado (bien jurídico)47, por cuanto presenta tres informaciones financieras con
+resultados muy diferenciados en las pérdidas. Esto debido a que la remisión de sus Estados Financieros
+Intermedios Separados al 31 de diciembre de 2016, ya debió haber contenido la información del ejercicio
+2016. Por tanto, resulta claro que hay un daño al interés público, pues no debieron existir tales diferencias
+al tratarse de estados financieros que reflejan la misma información del ejercicio.
+48
+
+“26.Que, la presentación veraz, exacta, suficiente y oportuna de la información periódica o eventual por
+parte de los emisores de valores inscritos en el RPMV constituye una obligación fundamental para la
+transparencia del mercado de valores, por lo que su incumplimiento, afecta la transparencia del mercado;
+que es considerada un bien jurídico protegido, asimismo afecta el funcionamiento y desarrollo del mercado
+de valores y potencialmente a los inversionistas y potenciales inversionistas de dicho mercado;”
+49
+
+“28.
+
+(viii)
+cuarto párrafo
+“Asimismo, no es posible sostener que con la presentación de los ajustes a los estados financieros
+intermedios consolidados al 31 de diciembre de 2016, mediante el hecho de importancia del 30 de octubre
+de 2017, se haya reparado la infracción, pues la afectación a la transparencia del mercado de valores como
+bien jurídico49 ya se había producido previamente y no es posible repararla.”
+50
+
+“44.Que, respecto a la gravedad del daño al interés público y/o bien jurídico protegido, de acuerdo a lo
+señalado en la presente Resolución sobre el perjuicio económico causado y repercusión en el mercado, la
+información presentada por el Emisor, primero referido a la remisión de sus Estados Financieros
+Intermedios Consolidados al 31 de diciembre de 2016, donde reportó como resultado del ejercicio una
+pérdida de S/ 56’410,000 para posteriormente el 12 de junio de 2018, en la presentación de sus Estados
+Financieros Consolidados Auditados Anuales al 31 de diciembre de 2016, reportando como resultado del
+ejercicio una pérdida de S/ 451’598,000, es decir, con una diferencia de S/ 395’188,000 en pérdidas, si
+afecta al interés público y afecta también a la transparencia del mercado (bien jurídico), por cuanto presenta
+dos informaciones financieras con resultados muy diferenciados en las pérdidas, pues, la remisión de sus
+Estados Financieros Intermedios Consolidados al 31 de diciembre de 2016, ya debió haber contenido la
+información del ejercicio 2016, por lo tanto resulta claro que hay un daño al interés público por cuanto no
+debió existir estas diferencias tan significativas, al tratarse de estados financieros elaborados a una misma
+fecha de corte y del mismo ejercicio económico”;
+
+30
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+Nº 3 (en el que se emite la RESOLUCIÓN y que es materia del caso analizado) con los
+PAS Nº 1 y Nº 2, por lo que carece de objeto emitir pronunciamiento respecto de otros
+aspectos adicionales señalados por AENZA tales como que la RESOLUCIÓN reproduce
+la argumentación de los demás PAS mencionados, entre otros;
+Que, en lo concerniente a lo sostenido por AENZA que la
+RESOLUCIÓN sería nula por transgredir el principio de concurso de infracciones, debe
+señalarse que discrepamos de dicho argumento, por cuanto de la revisión y análisis
+efectuado de la RESOLUCIÓN, se desprende que en el caso analizado AENZA incurrió
+en dos conductas infractoras: i )Presentación de información inexacta en los EFI
+SEPARADOS IV TRIMESTRE 2016 remitidos el 26 de enero de 2017 y nuevamente
+remitidos el 15 de noviembre de 2017 y ii) No comunicación de un hecho de importancia
+con significativa repercusión en el mercado referido a la aprobación de los ajustes a los
+EFI SEPARADOS IV TRIMESTRE 2016 remitidos el 15 de noviembre de 2017; por lo tanto,
+con sujeción a lo dispuesto por el artículo 1551 del REGLAMENTO DE SANCIONES, se le ha
+impuesto la sanción por la infracción más grave;
+Que, adicionalmente, debe destacarse que en el presente
+procedimiento únicamente son materia de análisis las infracciones imputadas en el
+OFICIO DE CARGOS, y no otras infracciones que se le hayan imputado a AENZA en otros
+PAS;
+Que, en cuanto a la supuesta vulneración al principio de
+presunción de licitud regulado en el artículo 248 numeral 9 del TUO LPAG VIGENTE52,
+debe señalarse que ello no ha ocurrido en el caso analizado, en la medida que la
+RESOLUCIÓN en sus numerales vi) y vii) del considerando 35, y numerales i) al vii) del
+considerando 37 describe y evidencia los elementos que sustentan la comisión de la
+falta imputada en el primer cargo53;
+Que, igualmente discrepamos de lo manifestado por
+AENZA respecto de que la RESOLUCIÓN no cuente con la motivación correspondiente y
+de que ello genera una afectación a su derecho al debido procedimiento previsto en el
+51
+“Artículo 15.- Concurso de infracciones
+En el caso de concurso de infracciones, se aplica lo dispuesto en el numeral 6 del artículo 230 de la Ley
+de Procedimiento. Asimismo, cuando varias conductas califiquen como más de una infracción, se impone
+la sanción que corresponde a la infracción más grave.”
+
+52
+
+Artículo 248.- Principios de la potestad sancionadora administrativa
+La potestad sancionadora de todas las entidades está regida adicionalmente por los siguientes principios
+especiales:
+(…)
+9. Presunción de licitud.- Las entidades deben presumir que los administrados han actuado apegados a sus
+deberes mientras no cuenten con evidencia en contrario.
+53
+
+Cabe indicar que según el tratadista Christian Guzmán Napuri en “Los Procedimientos Administrativos
+Sancionadores en las Entidades de la Administración Pública (Gaceta Jurídica. Primera Edición Mayo
+2016.Lima.Perú) señala: “Por el principio de presunción de licitud, las entidades deben presumir que los
+administrados han actuado apegados a sus deberes mientras no cuenten con evidencia en contrario. Este
+principio resulta similar en el ámbito penal a la llamada presunción de inocencia contenida en nuestra
+Constitución, que sin embargo no debe ser confundida con el principio de indubio pro reo, que posee un
+origen y naturaleza distintos”.
+
+31
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+inciso 1.254 del numeral 1 del artículo IV del Título Preliminar del TUO LPAG VIGENTE, por
+cuanto para imponer la sanción a AENZA se ha seguido el procedimiento administrativo
+sancionador conforme al ordenamiento jurídico vigente, evaluándose dentro del mismo,
+los elementos que sustentan la comisión de la falta imputada, los cuales, en lo que
+respecta al primer cargo (información inexacta en los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 26 de enero de 2017 y EFI SEPARADOS IV TRIMESTRE 2016 remitidos el
+15 de noviembre de 2017) han sido descritos y evidenciados en la RESOLUCIÓN y
+específicamente en los numerales vi) y vii) del considerando 35, y numerales i) al vii) del
+considerando 37 formándose al respecto convicción en el órgano sancionador, por lo
+que no se verifica en el caso analizado un supuesto de falta de motivación, ni se observa
+una afectación al debido procedimiento;
+Que adicionalmente, debe indicarse que en el caso
+analizado no se ha vulnerado el principio de verdad material establecido en el inciso
+1.1155 del numeral 1 del artículo IV del Título Preliminar del TUO LPAG VIGENTE, por
+cuanto la decisión adoptada por la RESOLUCIÓN se sustenta en la verificación de las
+consideraciones desarrolladas en la misma, las que evidencian en forma clara las
+infracciones en que incurrió AENZA, para lo cual se realizaron las actuaciones
+necesarias conforme a la normativa vigente;
+Que, en lo que respecta a lo manifestado por AENZA en
+sus ALEGATOS, en el sentido de que incluso en aquellos casos en los que se haya
+verificado que la documentación presentada califica como falsa o que contiene
+54 “Artículo IV. Principios del procedimiento administrativo
+
+1.El procedimiento administrativo se sustenta fundamentalmente en los siguientes principios, sin perjuicio
+de la vigencia de otros principios generales del Derecho Administrativo:
+(…)
+1.2Principio del debido procedimiento.- Los administrados gozan de los derechos y garantías implícitos al
+debido procedimiento administrativo. Tales derechos y garantías comprenden, de modo enunciativo mas
+no limitativo, los derechos a ser notificados; a acceder al expediente; a refutar los cargos imputados; a
+exponer argumentos y a presentar alegatos complementarios; a ofrecer y a producir pruebas; a solicitar el
+uso de la palabra, cuando corresponda; a obtener una decisión motivada, fundada en derecho, emitida por
+autoridad competente, y en un plazo razonable; y, a impugnar las decisiones que los afecten.
+La institución del debido procedimiento administrativo se rige por los principios del Derecho administrativo.
+La regulación propia del Derecho Procesal es aplicable solo en cuanto sea compatible con el régimen
+administrativo.”
+55 “Artículo IV. Principios del procedimiento administrativo
+
+1.El procedimiento administrativo se sustenta fundamentalmente en los siguientes principios, sin perjuicio
+de la vigencia de otros principios generales del Derecho Administrativo:
+(…)
+1.11. Principio de verdad material.- En el procedimiento, la autoridad administrativa competente deberá
+verificar plenamente los hechos que sirven de motivo a sus decisiones, para lo cual deberá adoptar todas
+las medidas probatorias necesarias autorizadas por la ley, aun cuando no hayan sido propuestas por los
+administrados o hayan acordado eximirse de ellas.
+En el caso de procedimientos trilaterales la autoridad administrativa estará facultada a verificar por todos
+los medios disponibles la verdad de los hechos que le son propuestos por las partes, sin que ello signifique
+una sustitución del deber probatorio que corresponde a estas. Sin embargo, la autoridad administrativa
+estará obligada a ejercer dicha facultad cuando su pronunciamiento pudiera involucrar también al interés
+público.”
+
+32
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+información inexacta, debe verificarse la existencia de responsabilidad por parte del
+presunto agente infractor, debe señalarse que la RESOLUCIÓN se pronuncia sobre el
+particular en su considerando 56, al precisar que el accionar de AENZA fue negligente,
+al no haber actuado con la debida diligencia ante una obligación conocida por éste, por
+lo que no procede eximir de responsabilidad a la referida empresa en el caso analizado;
+Que, de otro lado, en cuanto al INFORME ROGAMA, opinión
+contable independiente presentada por AENZA, este Despacho manifiesta su
+discrepancia con dicho informe, pues conforme a las razones expuestas y desarrolladas
+en los considerandos de la presente resolución, los EFI SEPARADOS IV TRIMESTRE 2016
+presentados el 26 de enero de 2017 constituye información financiera cerrada,
+conteniendo por ello, el citado INFORME ROGAMA, una posición distinta a la adoptada por
+la SMV, en otro caso similar56, respecto de la aplicación de la NIC 10 y de otras normas
+de contabilidad;
+Que, en cuanto a lo manifestado por AENZA, respecto de
+que con el segundo cargo que se le imputa se habría vulnerado el principio de tipicidad,
+toda vez que ella con la comunicación de los hechos de importancia del 30 de octubre
+de 2017, el 7 de noviembre de 2017, así como con la publicación de los EFI SEPARADOS
+IV TRIMESTRE 2016 presentados el 26 de enero de 2017 y de los EFI SEPARADOS IV
+TRIMESTRE 2016 presentados el 15 de noviembre de 2017, cumplió con lo dispuesto por
+los numerales 1057 y 1258 del Anexo 1 del REGLAMENTO DE HECHOS DE IMPORTANCIA
+debe señalarse lo siguiente:
+i)
+El segundo cargo que se imputa a AENZA consiste
+en la “No comunicación de un hecho de importancia con significativa repercusión en el
+mercado referido a la aprobación de los ajustes a los EFI SEPARADOS IV TRIMESTRE 2016
+remitidos el 15 de noviembre de 2017, con la explicación de las variaciones incurridas y
+los motivos de los mismos;”;
+ii)
+El artículo 5 del REGLAMENTO DE HECHOS DE
+IMPORTANCIA, dispone: “5.1. En el Anexo que forma parte del presente Reglamento, se
+incluye una lista enunciativa de hechos, actos, acuerdos y decisiones, que tiene como
+finalidad facilitar al Emisor la identificación, calificación y clasificación de la información
+que podría calificar como un hecho de importancia (…)”;
+iii)
+
+Asimismo, el Anexo 1 del REGLAMENTO DE HECHOS
+
+DE IMPORTANCIA establece:
+
+56 Expediente N° 2018014683 - Resolución de Superintendente N° 064-2021-SMV/02 de 30.06.21, que
+resuelve el recurso de apelación interpuesto por AENZA contra la Resolución de Superintendencia Adjunta
+N° 209-2018-SMV/11.
+57 El numeral 10 del referido anexo I, se refiere a la aprobación y presentación de información financiera y
+sus modificaciones.
+
+58
+
+El numeral 12 del referido Anexo 1 se refiere a “Cambios relevantes en los resultados o en el patrimonio neto,
+precisándose el motivo de los mismos.”
+
+33
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+“10. Aprobación y presentación de información financiera,
+memoria anual, así como sus respectivas modificaciones o subsanaciones. Deberá
+adjuntarse la respectiva información financiera y memoria anual, según sea el caso.
+12. Cambios relevantes en los resultados o en el
+patrimonio neto, precisándose el motivo de los mismos.”
+Esto significa que las modificaciones o subsanaciones de
+la información financiera deben ser comunicadas como hecho de importancia,
+adjuntándose la referida información financiera. Asimismo, cuando se trate de cambios
+relevantes en los resultados o en el patrimonio neto, en el hecho de importancia
+respectivo se debe precisar el motivo de los mismos”;
+iv)
+El numeral 9.1 del artículo 9 del REGLAMENTO DE
+HECHOS DE IMPORTANCIA, dispone: “El Emisor debe informar su hecho de importancia
+tan pronto como tal hecho ocurra o el Emisor tome conocimiento del mismo, y en ningún
+caso más allá del día en que este haya ocurrido o haya sido conocido. (…)”;
+v)
+En el caso analizado, según la RESOLUCIÓN, se
+verifica que AENZA el 15 de noviembre de 2017 presentó sus EFI SEPARADOS IV
+TRIMESTRE 2016 con ajustes contables como una regularización de la información
+presentada mediante hecho de importancia el 26 de enero de 2017, sin embargo, no
+comunicó como hecho de importancia con significativa repercusión en el mercado
+referido a la aprobación de los ajustes realizados en los referidos estados financieros,
+con la explicación de las variaciones incurridas y los motivos de los mismos, no obstante
+que constituye un cambio relevante la variación de los resultados del período y el
+patrimonio entre lo presentado en los EFI SEPARADOS IV TRIMESTRE 2016 remitidos el 26
+de enero de 2017 y el 15 de noviembre de 2017, respectivamente. La variación del
+resultado del período es de S/ 126’981,000 en pérdidas y en el patrimonio es de S/
+127’723,000. Por lo tanto, de los hechos descritos se verifica que AENZA incurrió en la
+infracción tipificada en el inciso 2.14 del numeral 2 del Anexo I del REGLAMENTO DE
+SANCIONES;
+vi)
+El hecho de importancia del 30 de octubre de 2017
+y el hecho de importancia del 7 de noviembre de 2017, que según la referida empresa
+explican los ajustes y cambios en sus resultados, corresponden a los ajustes que
+AENZA realizó a los estados financieros consolidados intermedios al 31 de diciembre
+de 2016, presentados ante la SMV el 26 de enero de 2017, y no a los ajustes en los EFI
+SEPARADOS IV TRIMESTRE 2016, por lo que no desvirtúan el segundo cargo imputado y
+además, no se configura trasgresión al principio de tipicidad;
+vii)
+Por consiguiente, resulta irrelevante en el presente
+caso lo manifestado por AENZA de que ella, al presentar los EFI SEPARADOS IV
+TRIMESTRE 2016 el 15 de noviembre de 2017 habría cumplido con lo dispuesto por el
+referido numeral 10 del Anexo 1 del REGLAMENTO DE HECHOS DE IMPORTANCIA;
+Que, de otro lado debe señalarse que discrepamos de lo
+señalado por AENZA en el sentido de que la RESOLUCIÓN realiza imputaciones no
+relacionadas a los cargos, por cuanto en el tercer párrafo de la sección iv) ubicada en
+la página 25 de la RESOLUCIÓN, únicamente se está haciendo referencia a que la
+
+34
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+normativa59 contempla una única fecha de aprobación de los estados financieros por
+parte del órgano societario respectivo y no requieren a las entidades que presenten
+nuevos estados financieros. Por ello, dentro de este contexto se precisa que las normas
+vigentes no requieren ni regulan la presentación de nuevos estados financieros que
+cuentan con una versión previamente difundida, por lo que debe quedar claro que
+cualquier información financiera que se presente a la SMV debe cumplir con la NIIF, tal
+como lo establecen las normas citadas;
+Que, además no estamos de acuerdo con lo señalado por
+AENZA de que la RESOLUCIÓN pretende impedir que ella cumpla con su deber de
+transparencia con sus inversionistas, puesto que conforme se ha explicado y sustentado
+en considerandos anteriores, en el caso analizado, entre otros, ha quedado evidenciado
+y acreditado que AENZA presentó información inexacta en los EFI SEPARADOS IV
+TRIMESTRE 2016 presentados el 26 de enero de 2017 y nuevamente remitidos el 15 de
+noviembre de 2017, por lo que con dicha conducta trasgredió el principio de
+transparencia, pilar fundamental para el funcionamiento del mercado de valores, según
+el cual la información puesta a disposición de los inversionistas y el público en general
+debe cumplir con determinadas condiciones, como la veracidad, suficiencia y
+oportunidad, con el fin de proteger a los inversionistas y promover mercados eficientes
+y transparentes. Por consiguiente, lo que justamente se busca con la RESOLUCIÓN es
+evitar que los participantes en el mercado lleven a cabo conductas, como la de AENZA,
+que atenten contra la transparencia;
+Que, cabe indicar, que los participantes del mercado de
+valores confían en que la información —incluyendo los estados financieros— que se
+difunden en el mercado, y que sirven para adoptar decisiones de inversión, es veraz y
+no de carácter “preliminar” y que no puede ser reemplazada en cualquier momento por
+otra sin ninguna consecuencia. Dichos participantes, y el mercado en general, asumen
+que la información que es difundida por un emisor ha sido preparada con la debida
+diligencia y cumpliendo los estándares de calidad y contenido correspondientes;
+Que, de otro lado, en cuanto a la determinación de la multa
+que concierne aplicar en el caso analizado, conforme a lo dispuesto por el artículo 15
+del REGLAMENTO DE SANCIONES, se ha producido un concurso real de infracciones por
+lo que corresponde sancionar a AENZA con la infracción más grave, esto es, por incurrir
+en una infracción de naturaleza muy grave tipificada en el inciso 1.4, del numeral 1 del
+Anexo 1 del REGLAMENTO DE SANCIONES, por la presentación de información inexacta
+en sus EFI SEPARADOS IV TRIMESTRE 2016 remitidos el 26 de enero de 2017 y
+nuevamente remitidos el 15 de noviembre de 2017;
+Que, en el presente caso el órgano instructor quien tuvo a
+su cargo la evaluación de los indicios remitidos por la Intendencia General de
+Supervisión de Conductas y de la evaluación de los descargos remitidos por AENZA a
+
+59
+
+Legislación local - a la que hace referencia el Comité de Interpretaciones de las NIIF, en adelante CINIIF,
+las Normas sobre preparación y presentación de estados financieros y memoria anual por parte de las
+entidades supervisadas por la SMV, aprobadas mediante Resolución SMV Nº 016-2015-SMV/01, el
+Reglamento de Oferta Pública Primaria y de Venta de Valores Mobiliarios, aprobado mediante Resolución
+CONASEV 141-98-EF/94.10 y la normativa actual aplicable a los emisores de oferta pública.
+
+35
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+los cargos que le fueron imputados, recomendó a la SASCM aplicar a AENZA una multa
+de 200 UIT60;
+Que, por su parte la SASCM coincidió con los argumentos
+expuestos por el órgano instructor y añadió un nuevo elemento para efectos de la
+determinación de la multa, el hecho de importancia comunicado por AENZA el 21 de
+mayo de 2021;
+Que, la SASCM fundamentó su decisión de incrementar de
+doscientas (200) a quinientas (500) UIT la multa, en base al hecho de importancia de
+21 de mayo de 2021, mediante el cual AENZA, comunicó a la SMV, que en dicha fecha
+suscribió un “Acta de Acuerdo Preparatorio de Colaboración y Beneficios (el Acuerdo)
+con el Equipo Especial de Fiscales que se avocan a dedicación exclusiva al
+conocimiento de las investigaciones vinculadas con Delitos de Corrupción de
+Funcionarios y Conexos en los que habría incurrido la empresa Odebrecht y otros (la
+Fiscalía) y la Procuraduría Pública Ad Hoc, que investigan los delitos de corrupción de
+funcionarios lavado de activos y conexos en los que habría incurrido la empresa
+Odebrecht y otros, y la Procuraduría Pública Ad Hoc para las investigaciones y procesos
+vinculados a delitos de corrupción de funcionarios, lavado de activos y conexos en los
+que habría incurrido la empresa Odebrecht y otros (la Procuraduría)”. Mediante el
+Acuerdo, “reconoce que fue usada por algunos de sus ex directivos para la comisión de
+hechos ilícitos hasta el 2016 y se compromete al pago de una reparación civil al Estado
+por S/ 321 916,404.60 y US $ 40 723,725.00 sujeta a un plazo de pago de 12 años y
+garantizada por un fideicomiso de garantía, una hipoteca de primera rango y una cuenta
+de reserva por un monto equivalente a la cuota a pagar en el siguiente año. La vigencia
+del Acuerdo está sujeto a la homologación judicial y sus términos y condiciones
+específicos están sujetos a reserva”, debiendo destacarse que no existía medio
+probatorio alguno, ni justificación, ni fundamento distinto a los expuestos por el órgano
+instructor que pudiesen acreditar el referido incremento de la multa;
+Que, con relación a ese punto AENZA sostiene en sus
+ALEGATOS que la RESOLUCIÓN “no incluye una suficiente motivación respecto al aumento
+de la multa lo cual es totalmente abusivo y arbitrario”;
+Que, respecto a ese extremo, este despacho considera
+que efectivamente no existe motivación suficiente para la sanción impuesta, no
+encontrándose de acuerdo con el importe de la multa impuesta en la RESOLUCIÓN, en la
+medida que no existe una adecuada motivación para incrementar a quinientas (500) UIT
+la sanción de doscientas (200) UIT que el órgano instructor en su oportunidad propuso
+y sustentó a la SASCM. En efecto, la RESOLUCIÓN emitida por la SASCM menciona
+como sustento de dicho incremento, el hecho de importancia de 21 de mayo de 2021,
+mediante el cual AENZA reconoció que fue utilizada por sus ex directivos para la
+comisión de hechos ilícitos hasta el año 2016, en el marco del Acuerdo Preparatorio de
+Colaboración y Beneficios suscrito con la Fiscalía y con la Procuraduría Pública Ad Hoc
+60 Valor de la UIT (2017): S/4,050 (Decreto Supremo N° 353-2016-EF). De conformidad con lo señalado en el inciso s)
+
+del artículo 4 del REGLAMENTO DE SANCIONES:
+“Artículo 4.- Términos y Definiciones.- Para los efectos del presente Reglamento, los vocablos siguientes tienen el
+alcance que se indica:
+(…)
+s. UIT: Unidad Impositiva Tributaria vigente al momento de la comisión de la infracción.”
+
+36
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+que se avocan a dedicación exclusiva al conocimiento de las investigaciones vinculadas
+con delitos de corrupción de funcionarios, lavado de activos y conexos en los que habría
+incurrido la empresa Odebrecht y otros; hecho de importancia difundido que no
+constituye fundamento legal para el incremento de la sanción, más aún si se tiene en
+cuenta que se aprecia que el referido hecho de importancia no tiene vinculación directa
+con los cargos imputados en el presente procedimiento;
+Que, durante el uso de la palabra los representantes de
+AENZA, además de reafirmarse en que la apelación debería ser declarada fundada por
+los argumentos expuestos en el recurso de apelación y ALEGATOS, mencionaron que la
+decisión de la primera instancia no ha respetado el debido procedimiento cuando se
+aumentó la multa a quinientas (500) UIT, pues dicho incremento no fue debidamente
+motivado, y que la sanción impuesta resulta excesiva y confiscatoria;
+Que, al respecto debe tenerse en cuenta que es una
+garantía de todos los administrados, que las decisiones que se adopten sobre ellos, se
+encuentren debidamente motivadas. En ese sentido, debe señalarse que el Tribunal
+Constitucional Peruano en el fundamento de 3 de la sentencia 04103-2009-PA/TC61,
+señala: “El derecho a la motivación de las resoluciones administrativas es de especial
+relevancia. Consiste en el derecho a la certeza, el cual supone la garantía de todo
+administrado a que las sentencias estén motivadas, es decir que exista un razonamiento
+jurídico explícito entre los hechos y las leyes que las aplican (…). Constituye una
+exigencia o condición impuesta para la vigencia efectiva del principio de legalidad,
+presupuesto ineludible de todo Estado de derecho. A ello se debe añadir la estrecha
+vinculación que existe entre la actividad administrativa y los derechos de las personas.
+Es indiscutible que la exigencia de motivación suficiente de sus actos es una garantía
+de razonabilidad y no arbitrariedad de la decisión administrativa (…)”; criterio compartido
+en las sentencias 00312-2011-PA/TC62, 03741-2011-PA/TC63; 06256-2013-PA/TC64;
+Que, además la motivación para incrementar a quinientas
+(500) UIT la sanción de doscientas (200) UIT propuesta por el órgano instructor,
+consistente en la comunicación por parte de AENZA del hecho de importancia de 21 de
+mayo de 2021, no resulta válida, por cuanto:
+i)
+El hecho de importancia de 21 de mayo de 2021
+está referido a un reconocimiento por parte de AENZA, de que ella fue utilizada por sus
+“ex directivos para cometer hechos ilícitos”, es decir por la comisión de delitos hasta el
+año 2016, de ello no se aprecia que dicha afirmación lleve implícito que ésta asuma
+responsabilidad por la presentación de información inexacta, menos aún si se toma en
+cuenta que en su escrito de apelación de veintiséis (26) páginas, se dedica a
+61
+
+Sentencia recaída en el expediente 04103-2009-PA/TC del proceso de amparo seguido por la señora
+María Carmela Serquen Campos.
+62
+Sentencia recaída en el expediente 00312-2011-PA/TC del proceso de amparo seguido por el señor
+Gregorio Condor Pizarro.
+63
+Sentencia recaída en el expediente 03741-2011-PA/TC del proceso de amparo seguido por el señor Felix
+Padilla Cruz.
+64
+
+Sentencia recaída en el expediente 06256-2013-PA/TC del proceso de amparo seguido por la señora
+Claudina Ramos Gonzales.
+
+37
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+fundamentar por qué considera que no existe ese tipo infractorio y las razones por las
+cuales la apelación debe ser declarada fundada, desestimándose la sanción impuesta
+por la SASCM, la que afirma constituye un exceso de punición, que resulta confiscatoria;
+ii)
+El referido hecho de importancia del 21 de mayo
+de 2021 y por ende el Acuerdo celebrado POR AENZA con la Fiscalía y la Procuraduría
+Pública mencionado en los considerandos anteriores, no señala ni hace referencia
+alguna a las faltas administrativas en que incurrió dicha empresa en el caso analizado
+consistentes en: i) Presentación de información inexacta en sus EFI SEPARADOS IV
+TRIMESTRE 2016 que fueron divulgados el 26 de enero de 2017 y el 15 de noviembre de
+2017; y ii) No comunicación del hecho de importancia con significativa repercusión en el
+mercado referido a la aprobación de los ajustes a los EFI SEPARADOS IV TRIMESTRE 2016
+que fueron divulgados el 15 de noviembre de 2017, con la explicación de las variaciones
+incurridas y los motivos de los mismos;
+iii) Se verifica, por tanto, que no existe una vinculación
+directa entre el contenido del hecho de importancia de 21 de mayo de 2021 y las faltas
+administrativas imputadas en el presente procedimiento, por lo que la comunicación del
+referido hecho de importancia no constituye de modo alguno fundamento legal
+sostenible para incrementar la multa a quinientas (500) UIT, por lo que no correspondía
+considerarlo como factor para efectos de la determinación de la multa;
+iv) Además, debe tenerse en cuenta que las decisiones de
+la autoridad administrativa deben respetar las garantías al debido procedimiento, así
+como el ordenamiento jurídico vigente, situación que no ocurre en este extremo de la
+RESOLUCIÓN, pues al incrementarse la multa sin contar con una justificación válida se
+convierte en arbitraria y desproporcionada, conforme se desprende de la sentencia
+04103-2009-PA/TC, mencionada en considerandos precedentes;
+v)
+Por las razones expuestas, este Despacho estima
+que no se ha motivado en forma suficiente el incremento de la multa impuesta como
+sanción, por lo que corresponde en este extremo declarar fundado el recurso de
+apelación interpuesto por AENZA, y graduar la multa que corresponde imponerse a
+AENZA imponiéndosele una multa de 200 UIT acorde con lo debidamente sustentado y
+motivado por el órgano instructor;
+Que, por último discrepamos de lo manifestado por AENZA
+de que por los argumentos expuestos en su recurso de apelación y ALEGATOS, así como
+durante el uso de la palabra efectuado por sus representantes, en el supuesto negado
+que se considere la imposición de una sanción de multa, está debería ser entre 25 a 50
+UIT, por cuanto en atención a la evaluación de los criterios de sanción realizada en la
+RESOLUCIÓN, así como a que en los considerandos de la presente resolución se han
+desarrollado en forma clara los elementos y las razones por las que se sancionó a la
+referida empresa por la comisión de las infracciones señaladas en la RESOLUCIÓN; y,
+Estando a lo dispuesto por el numeral 26 del artículo 12°
+del Reglamento de Organización y Funciones de la SMV, aprobado por Decreto
+Supremo N° 216-2011-EF;
+
+38
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+“Año de la unidad, la paz y el desarrollo”
+
+RESUELVE:
+Artículo 1°.- Declarar fundado en parte el recurso de
+apelación interpuesto por AENZA S.A.A. contra la Resolución de Superintendencia
+Adjunta SMV N° 068-2021-SMV/11, en el extremo del monto de la multa impuesta
+mediante el artículo 3º de la Resolución de Superintendencia Adjunta N° 068-2021SMV/11.
+Artículo 2°.- Graduar el monto de la multa impuesta
+mediante el artículo 3º de la Resolución de Superintendencia Adjunta N° 068-2021SMV/11 a doscientas (200) UIT vigentes a la fecha de la comisión de las infracciones
+señaladas en los artículos 1 y 2 de la referida resolución, equivalente a S/ 810,000.00
+(Ochocientos Diez Mil y 00/100 Soles), por las razones expuestas en la parte
+considerativa de la presente resolución.
+Artículo 3°.- Dar por agotada la vía administrativa.
+Artículo 4°.- Transcribir la presente resolución a AENZA
+S.A.A.
+Artículo 5°.- Disponer la difusión de la presente
+resolución en la Página Institucional de la Superintendencia del Mercado de Valores en
+la Plataforma Digital Única del Estado Peruano (www.gob.pe/smv).
+
+Regístrese, comuníquese y publíquese.
+
+Lorena Masias Quiroga
+Superintendente del Mercado de Valores
+
+39
+
+

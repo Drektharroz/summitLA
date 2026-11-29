@@ -1,0 +1,922 @@
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Resolución de Superintendencia Adjunta SMV
+Nº 029-2024-SMV/11
+Lima, 16 de mayo de 2024
+
+Sumilla:
+
+Sancionar a Dunas Energía S.A.A. con una
+(01) amonestación por haber incurrido en
+una (01) infracción de naturaleza leve,
+tipificada en el inciso 3.1., numeral 3 del
+Anexo I del Reglamento de Sanciones.
+
+Administrado : DUNAS ENERGÍA S.A.A.
+Asunto
+
+: Procedimiento Administrativo Sancionador de única instancia
+
+Tipo Principal : Inciso 3.1. del numeral 3 del Anexo I del Reglamento de
+Sanciones
+INFRACCIONES LEVES
+Expediente N° : 2023037221
+VISTOS:
+El expediente administrativo N° 2023037221, conteniendo
+el procedimiento administrativo sancionador iniciado por la Intendencia General de
+Cumplimiento de Conductas de la Superintendencia del Mercado de Valores – SMV (en
+adelante, la IGCC), en contra de Dunas Energía S.A.A. (en adelante, Emisor); así como
+el Informe N° 443-2024-SMV/11.2 del 12 de abril de 2024 (en adelante, el Informe),
+emitido por la IGCC;
+CONSIDERANDO:
+I.
+
+FUNCIÓN Y COMPETENCIA DE LA SASCM
+
+1.
+Que, la IGCC —órgano instructor de los
+procedimientos administrativos sancionadores (en adelante, el PAS) a que se refiere el
+presente caso—, ha puesto en conocimiento de la Superintendencia Adjunta de
+Supervisión de Conductas de Mercados de la SMV (en adelante, SASCM), el PAS del
+expediente administrativo N° 2023037221 con el fin de que emita decisión como órgano
+sancionador de única instancia en dicho PAS. De este modo, la SASCM asume
+competencia en observancia del ejercicio de la función de supervisión y de la facultad
+sancionadora de la Superintendencia del Mercado de Valores – SMV establecidas
+
+1
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+mediante el Texto Único Concordado de su Ley Orgánica, Decreto Ley Nº 26126 (en
+adelante, LOSMV), y el Texto Único Ordenado de la Ley del Mercado de Valores,
+Decreto Legislativo N° 861, aprobado por Decreto Supremo N° 020-2023-EF-11 (en
+adelante, TUO de la LMV); así como por lo previsto en el Reglamento de Sanciones,
+aprobado por Resolución SMV N° 035-2018-SMV/01 (en adelante, Reglamento de
+Sanciones); y, en los artículos 42 y 43 del Reglamento de Organización y Funciones de
+la Superintendencia del Mercado de Valores – SMV, aprobado por Decreto Supremo Nº
+216-2011-EF (en adelante, ROF-SMV), en el sentido de que es función específica de
+la SASCM, imponer sanciones en única instancia administrativa por la comisión
+de infracciones cuyo control de cumplimiento corresponda a la referida
+Superintendencia Adjunta. Asimismo; la SASCM cuenta con las facultades para dictar
+medidas correctivas tendientes a revertir la situación alterada por la comisión de la
+infracción;
+II.
+
+HECHOS, CARGO Y DESCARGOS DEL EMISOR
+
+2.1
+
+Hechos
+
+2.
+Que, se evaluó si el Emisor cumplió con comunicar
+oportunamente hechos de importancia;
+2.2
+
+Cargos
+
+3.
+Que, como resultado de dicha evaluación, mediante
+Oficio N° 5254-2023-SMV/11.2 del 21 de noviembre de 2023 (en adelante, el Oficio de
+Cargos), se formularon cargos al Emisor, porque no habría cumplido con presentar,
+dentro del plazo establecido, el hecho el hecho de importancia referido a la designación
+de la firma Caipo y Asociados S. Civil de R.L., firma miembro de KPMG, como sociedad
+auditora externa para el ejercicio 2022, que debió ser comunicado el 22 de marzo de
+2022, fecha en que se aprobó su designación en Junta Universal de Accionistas; no
+obstante, fue comunicado mediante hecho de importancia del 24 de marzo de 2022
+(Expediente N° 2022011624);
+4.
+Que, este incumplimiento se encuentra tipificado en
+el inciso 3.1 del numeral 3 del Anexo I del Reglamento de Sanciones;
+2.3
+
+Descargos
+
+5.
+Que, mediante escrito presentado el 4 de diciembre
+de 2023, el Emisor presentó sus descargos, señalando lo siguiente:
+i)
+
+1
+
+El 22 de marzo de 2022, el Emisor comunicó como hecho de importancia la
+designación de su Auditor Externo para el año 2022, aprobada por la Junta General
+de Accionistas, celebrada en el mismo día; sin embargo, tras detectar un error
+material, mediante hecho de importancia del 24 de marzo de 2022, el Emisor
+procedió a regularizar la información precisando que el Auditor Externo designado
+era Caipo y Asociados S. Civil de R.L., firma miembro de KPMG. En ese sentido, el
+
+Mediante Decreto Supremo N° 020-2023-EF, publicado el 10 de febrero de 2023 en el Diario Oficial El
+Peruano se aprobó el Texto Único Ordenado de la Ley del Mercado de Valores, Decreto Legislativo N° 861.
+
+2
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Emisor señala que ha cumplido con lo dispuesto en el numeral 9.1 del artículo 9°
+del Reglamento de Hechos de Importancia e Información Reservada, aprobado por
+Resolución SMV N° 005-2014-SMV/01 (en adelante, Reglamento de Hechos de
+Importancia), y que cualquier sanción sería contraria a los principios de
+informalismo y culpabilidad.
+ii)
+
+Con relación al principio de informalismo, el Emisor señala que este principio es
+aplicado por entidades de la Administración Pública como la SMV, y busca evitar
+perjuicios al administrado por cuestiones formales cuando las mismas pueden ser
+subsanadas, siempre y cuando no se afecten derechos de terceros o el interés
+público. Además añade, que la SMV ha aplicado este principio al resolver
+procedimientos sancionadores, incluso archivando imputaciones, de acuerdo a lo
+establecido en la Resolución de Superintendencia Adjunta SMV N° 044-2023SMV/11 del 20 de abril de 2023.
+
+iii) Asimismo, el Emisor señala que realizó la regularización inmediatamente después
+de identificar la necesidad de precisar ciertos aspectos del hecho de importancia
+reportado el 22 de marzo de 2022. Además señala que esta acción no causó daño
+a terceros ni al interés público, dado que:
+
+
+Sus accionistas son Grupo Energía Bogotá S.A. ESP (en adelante, “GEB”) y
+Perú Power Company S.A.C. siendo esta última empresa controlada por GEB.
+En ese sentido, la regularización no ha perjudicado a ningún tercero o al interés
+público puesto que los accionistas de Dunas Energía son compañías miembros
+del GEB.
+
+
+
+La afectación a la transparencia del mercado de valores es mínima, ya que no
+se dejó en un estado de indefensión a posibles inversionistas, y la designación
+del Auditor Externo fue informada el 22 de marzo de 2022, y en menos de
+cuarenta y ocho horas después se proporcionó la precisión correspondiente
+con el nombre del auditor designado.
+
+De acuerdo con lo expuesto, el Emisor señala que aplicarle una sanción
+contravendría al principio de informalismo, ya que la regularización se realizó tan
+pronto como se identificó el error formal, sin afectar los derechos de terceros ni el
+interés público.
+iv) Por otro lado, con relación al principio de culpabilidad, el Emisor señala que “(…)
+los principios que rigen el derecho penal también deben regir al derecho
+administrativo sancionador (…). En ese sentido, debe tomarse en consideración
+que el principio de culpabilidad, según el cual para la imposición de una sanción por
+la verificación de una infracción, debe exigirse dolo o cuando menos culpa,
+excluyendo toda sanción de carácter objetivo. El Emisor cita como referencia la
+sentencia emitida por el Tribunal Constitucional, que recae en el Expediente N°
+2868-20041AA/TC, la cual señala:
+“(…). Un límite a la potestad sancionadora del Estado está representado por el
+principio de culpabilidad. Desde este punto de vista, la sanción (…) solo puede
+sustentarse en la comprobación de responsabilidad subjetiva del agente infractor
+(…). En ese sentido, no es constitucionalmente aceptable que una empresa sea
+sancionada por un acto u omisión de un deber jurídico que no le sea imputable.”
+
+3
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+v)
+
+Por tal razón, el Emisor indica que para la imposición de una sanción en el ámbito
+de un procedimiento administrativo sancionador, no basta verificar el cumplimiento
+del principio de causalidad, sino también el cumplimiento del principio de
+culpabilidad. En el presente caso, el Emisor señala que procedió a regularizar la
+información del hecho de importancia sobre la designación de su Sociedad Auditora
+en un plazo menor a 48 horas, lo que denota una actitud diligente, y la falta de dolo
+en su conducta; en consecuencia, en aplicación del principio de culpabilidad no
+correspondería sancionarlo.
+
+vi) En virtud a lo expuesto, el Emisor señala que la regularización del Hecho de
+Importancia no ha constituido una vulneración significativa o sustancial a la finalidad
+de la Ley del Mercado de Valores - LMV.
+vii) Por otra parte, el Emisor señala los criterios que deben tomarse en cuenta para
+evaluar la sanción a ser impuesta, según lo siguiente:
+
+
+El Emisor no cuenta con antecedente alguno dentro del plazo indicado en el
+Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018SMV/01 (en adelante, Reglamento de Sanciones).
+
+
+
+La infracción imputada no constituye una conducta reincidente de conformidad
+a lo señalado en el Reglamento de Sanciones.
+
+
+
+En relación con las circunstancias de la comisión de la infracción, tan pronto
+como el Emisor detectó el error material en su reporte del hecho de importancia
+del 22 de marzo de 2022 procedió a efectuar la regularización respectiva (24
+de marzo de 2022). En ese sentido transcurrieron menos de cuarenta y ocho
+(48) horas desde el reporte original y la regularización.
+
+
+
+En relación con el perjuicio causado y la repercusión en el mercado,
+consideramos que el impacto fue mínimo por las razones expuestas. Asimismo,
+se debe tomar en consideración que el Emisor efectuó la regularización
+correspondiente, sin que existiese un requerimiento de la SMV.
+
+
+
+No ha significado la obtención de un beneficio ilegal.
+
+
+
+La probabilidad de detección es alta toda vez que el Emisor procedió a efectuar
+la regularización a la brevedad por lo que la SMV tiene conocimiento de la
+conducta de la empresa.
+
+
+
+No se ha causado un daño de gravedad al interés público. Los accionistas son
+empresas del GEB y la regularización efectuada por el Emisor ocurrió en un
+plazo menor de cuarenta y ocho (48) horas por lo que la potencial afectación a
+la transparencia del mercado resultaría mínima.
+
+
+
+No ha existido intencionalidad dirigida a efectuar un reporte incorrecto, toda vez
+que al haberse identificado la necesidad de efectuar la precisión se procedió a
+regularizar el hecho de importancia reportado.
+
+En virtud a lo expuesto, el Emisor considera que, en aplicación de los criterios
+contenidos en el TUO de la LMV y el Texto Único Ordenado de la Ley del Procedimiento
+Administrativo General, aprobado por Decreto Supremo N° 004-2019-JUS (en adelante,
+TUO de la LPAG), desarrollados en el Reglamento de Sanciones, no corresponde la
+
+4
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+imposición de una sanción, sin embargo, en el hipotético y negado caso que se
+considerase lo contrario, la sanción a ser impuesta debería ser una amonestación;
+6.
+Que, mediante TUO de la LPAG, que contiene
+normas comunes para las actuaciones de la función administrativa del Estado y regula
+todos los procedimientos administrativos desarrollados en las entidades, incluyendo los
+procedimientos especiales. Asimismo, el numeral 3) del artículo 248 del TUO de la
+LPAG, señala los criterios referentes a la graduación de la sanción: (a) El beneficio ilícito
+resultante por la comisión de la infracción, (b) La probabilidad de detección de la
+infracción, (c) La gravedad del daño al interés público y/o bien jurídico protegido, (d) EI
+perjuicio económico causado, (e) La reincidencia por la comisión de la misma infracción
+dentro del plazo de un (1) año desde que quedó firme la resolución que sancionó la
+primera infracción, (f) Las circunstancias de la comisión de la infracción, y (g) La
+existencia o no de intencionalidad en la conducta del infractor;
+7.
+Que, los cargos formulados y los criterios referentes
+a la graduación de la sanción han sido materia de evaluación en el Informe, el cual ha
+sido puesto en conocimiento de la SASCM;
+8.
+Que, en observancia de lo dispuesto por el numeral
+5 del artículo 255 del TUO de la LPAG, mediante Oficio N° 1515-2024-SMV/11 del 16
+de abril de 2024, se remitió al Emisor el Informe, para que este formule sus alegaciones
+dentro del plazo de cinco (5) días hábiles, los cuales no han sido presentados;
+III.
+
+CUESTIONES A DETERMINAR
+9.
+
+Que, en el presente PAS corresponde determinar lo
+
+siguiente:
+(i)
+
+Si el Emisor incurrió o no en la infracción señalada en el Oficio de Cargos e
+Informe;
+
+(ii)
+
+Si corresponde o no imponer una sanción al Emisor;
+
+IV.
+
+ANÁLISIS
+
+4.1
+
+Normatividad aplicable
+
+Hechos de importancia
+10. Que, sobre la obligación de comunicar hechos de
+importancia, el artículo 30 del TUO de la LMV señala: “El registro de un determinado
+valor o programa de emisión acarrea para su emisor la obligación de informar a la SMV
+y, en su caso, a la bolsa respectiva o entidad responsable de la conducción del
+mecanismo centralizado, de los hechos de importancia, incluyendo las negociaciones
+en curso, sobre sí mismo, el valor y la oferta que de éste se haga, así como la de divulgar
+tales hechos en forma veraz, suficiente y oportuna. La información debe ser
+proporcionada a dichas instituciones y divulgada tan pronto como el hecho ocurra o el
+emisor tome conocimiento del mismo, según sea el caso”. (Subrayado agregado);
+11. Que, es oportuno indicar que el numeral 5.1 del
+artículo 5 del Reglamento de Hechos de Importancia e Información Reservada,
+
+5
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+aprobado por Resolución SMV N° 005-2014-SMV/01 (en adelante, Reglamento de
+Hechos de Importancia) señala lo siguiente: “5.1. En el Anexo que forma parte del
+presente Reglamento, se incluye una lista enunciativa de hechos, actos, acuerdos y
+decisiones, que tiene como finalidad facilitar al Emisor la identificación, calificación y
+clasificación de la información que podría calificar como un hecho de importancia. Toda
+referencia a Anexo en el presente artículo entiéndase referida al Anexo 1.”;
+12. Que, de acuerdo con lo anterior, el numeral 11 del
+Anexo 1 del Reglamento de Hechos de Importancia, establece que constituyen hechos
+de importancia: “Designación y resolución de contrato con su sociedad de auditoría.”
+(Subrayado agregado);
+13. Que, en consecuencia, se habría incumplido el
+numeral 9.1 del artículo 9 del Reglamento de Hechos de Importancia, que señala que
+“El Emisor debe informar su hecho de importancia tan pronto como tal hecho ocurra o
+el Emisor tome conocimiento del mismo, y en ningún caso más allá del día en que este
+haya ocurrido o haya sido conocido (…)”. (Subrayado agregado);
+14. Que, el incumplimiento en la presentación oportuna
+de hechos de importancia se encuentra tipificado en el inciso 3.1 del numeral 3 del
+Anexo I del Reglamento de Sanciones, que señala que constituye infracción leve:
+“Presentar fuera del plazo establecido, o hacerlo de manera incompleta, o, sin observar
+las especificaciones técnicas aprobadas por la SMV o sin comunicar la aprobación por
+parte del órgano societario correspondiente, a la SMV, a la Bolsa, a la entidad encargada
+del mecanismo centralizado de negociación o a cualquier otra entidad o sujeto del
+mercado de valores, la información financiera individual o consolidada auditada, los
+estados financieros intermedios individuales o consolidados, informe de gerencia,
+informe especial de auditoría, hechos de importancia y, memorias anuales.” (Subrayado
+agregado);
+15. Que, de acuerdo con el artículo 35 del Reglamento
+de Sanciones, dicha infracción es sancionable con amonestación o multa no menor de
+una (1) UIT y hasta veinticinco (25) UIT;
+4.2
+
+Evaluación del caso
+
+16. Que, en el expediente administrativo N°
+2023037221, que contiene la documentación del presente PAS, se aprecia que
+mediante Memorándum N° 3232-2022-SMV/11.1 del 21 de julio de 2022 (Expediente N°
+2022029924), la Intendencia General de Supervisión de Conductas (en adelante, IGSC)
+—órgano de la Superintendencia del Mercado de Valores – SMV que tiene dentro de
+sus funciones y facultades, la supervisión del cumplimiento de las normas aplicables a
+los emisores con valores inscritos en el Registro Público el Mercado de Valores - RPMV,
+evaluando los indicios de posibles infracciones, y remite, para su consideración, los
+informes de indicios de infracción respectivos, a la IGCC—, remitió a la IGCC, el
+resultado de su evaluación, y específicamente lo referido al presente caso;
+17. Que, se debe tener presente que los procedimientos
+y formas legales con que la IGSC conduce su actividad de fiscalización y/o de
+supervisión y al concluirla con un informe de indicios de infracción, determinan que su
+pronunciamiento u opinión sobre un tema específico de supervisión —que inclusive
+
+6
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+hasta puede contener una decisión, como por ejemplo, la adopción de medidas
+correctivas—, sea un opinión sobre el fondo del asunto; debiendo precisarse que dicha
+opinión y el informe de indicios de infracción de la IGSC, no es vinculante para la IGCC,
+según se establece en el segundo párrafo del artículo 9 del Reglamento de Sanciones23;
+18. Que, de este modo se tiene que en la evaluación de
+los hechos relacionados con el presente PAS han intervenido y participado previamente
+a la emisión de la presente Resolución, otros dos (2) órganos administrativos de la
+Superintendencia del Mercado de Valores – SMV, funcionalmente independientes entre
+sí y de este Despacho; primero la IGSC que en su oportunidad reportó los indicios de
+infracción y luego la IGCC que, como resultado de su evaluación, formuló el Oficio de
+Cargos y el Informe; y en este punto del PAS corresponde al Despacho de la SASCM
+emitir pronunciamiento conteniendo su decisión respecto a los cargos mencionados,
+siendo preciso indicar que por la naturaleza del mismo, tal como se ha señalado
+previamente, será una decisión de única instancia administrativa;
+19. Que, de manera previa al análisis de los descargos
+presentados por el Emisor, se debe señalar que la formulación de los cargos se basó
+en la comunicación extemporánea del hecho de importancia referido a la designación
+de su sociedad auditora para el ejercicio 2022;
+20. Que, con relación a los descargos presentados por
+el Emisor, corresponde indicar lo siguiente:
+(i)
+
+2
+
+3
+
+El Emisor ha manifestado en su descargo que, el 22 de marzo de 2022, informó
+como hecho de importancia la designación del auditor externo para el ejercicio
+2022, aprobada durante la Junta General de Accionistas celebrada en la misma
+fecha. Sin embargo, debido a un error material, el 24 de marzo de 2022, en vía de
+regularización del hecho de importancia anterior, el Emisor precisó que la firma
+designada como Auditor Externo era Caipo y Asociados S. Civil de R.L.,
+perteneciente al grupo KPMG. En ese sentido, el Emisor sostiene que ha cumplido
+
+En el artículo 245 del TUO de la LPAG se señala como formas o modos en que la actividad de
+fiscalización podría concluirse las siguientes: 1) Constancia de conformidad de la actividad desarrollada
+por el administrado; 2) Recomendación de mejoras o correcciones de la actividad desarrollada por el
+administrado; 3) La advertencia de la existencia de incumplimientos no susceptibles de ameritar la
+determinación de responsabilidades administrativas; 4) La recomendación del inicio de un procedimiento
+con el fin de determinar las responsabilidades administrativas que correspondan; 5) La adopción de
+medidas correctivas y 6) Otras formas según lo establezcan las leyes especiales.
+«Artículo 9.- INDAGACIONES PRELIMINARES COMO CONSECUENCIA DE ACCIONES DE
+SUPERVISIÓN
+(…)
+Cuando dichos órganos concluyen que existen indicios suficientes de posibles infracciones
+administrativas remiten los informes correspondientes a las Intendencias Generales de Cumplimiento,
+las que determinan si corresponde iniciar o no un procedimiento administrativo sancionador. De ser el
+caso, las Intendencias Generales de Cumplimiento podrán realizar inspecciones o investigaciones
+adicionales de los indicios reportados. En el caso de las posibles infracciones en el ámbito del
+Reglamento de la Actividad de Financiamiento Participativo Financiero y sus Sociedades
+Administradoras, las indagaciones preliminares son realizadas por la Intendencia General de
+Investigación e Innovación, dependencia que de existir indicios suficientes de posibles infracciones
+administrativas determinará si corresponde iniciar o no un procedimiento administrativo sancionador.
+(…)».
+
+7
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+con lo estipulado en el numeral 9.1 del artículo 9 del Reglamento de Hechos de
+Importancia.
+(ii) Sobre el particular, es necesario subrayar que, si bien el Emisor comunicó el 22 de
+marzo de 2022 como hecho de importancia la designación de su firma auditora para
+el ejercicio 2022, dicha comunicación no se realizó de manera completa. Esto se
+evidenció al efectuarse, el 24 de marzo de 2022, una regularización al hecho de
+importancia del 22 de marzo de 2022, precisando que Caipo y Asociados S. Civil
+de R.L., miembro de KPMG, había sido designada como firma auditora. Este lapso
+de dos (2) días calendario de retraso en la rectificación constituye una falta de
+oportunidad en la comunicación. Por consiguiente, se considera que la
+comunicación fue extemporánea, ya que debería haberse corregido de manera
+inmediata, conforme lo estipula el inciso 12.1 del artículo 12 del Reglamento de
+Hechos de Importancia. Por lo tanto, el Emisor no cumplió con lo dispuesto en el
+numeral 9.1 del artículo 9 del Reglamento de Hechos de Importancia, al no
+comunicar el referido hecho de importancia de manera completa y oportuna el
+mismo día de su ocurrencia.
+(iii) Por otro lado, con relación al argumento del Emisor que señala que el Principio de
+Informalismo, utilizado por entidades como la SMV, para prevenir perjuicios al
+administrado por cuestiones formales subsanables, sin afectar derechos de
+terceros o el interés público, y a modo de ejemplo, cita la Resolución de
+Superintendencia Adjunta SMV N° 044-2023-SMV/11 del 20 de abril de 2023;
+corresponde indicar que el Emisor tiene la obligación de informar de manera
+completa y oportuna el hecho de importancia sobre la designación de su sociedad
+auditora, lo cual implica que se debe indicar la sociedad auditora que la junta
+general de accionistas apruebe, conforme lo dispone los artículos 3 y 4 del
+Reglamento de Hechos de Importancia y el numeral 11 del Anexo 1 del referido
+reglamento, por ser de interés de los inversionistas contar con dicha información y
+sobre todo, por la transparencia del mercado, lo cual no ocurrió en el presente caso,
+debido a que en el hecho de importancia del 22 de marzo de 2022 no se indicó el
+nombre de la sociedad auditora, lo cual fue recién completado mediante hecho de
+importancia del 24 de marzo de 2022.
+(iv) En ese sentido, no se trata de una cuestión formal que pueda ser subsanada, pues
+en los casos presentación extemporánea de información periódica o eventual, como
+es el presente PAS, el literal c) del artículo 28 del Reglamento de Sanciones,
+dispone en que supuestos no aplica la subsanación voluntaria como eximente de
+responsabilidad, comprendiendo entre ellos: “La presentación extemporánea o
+incompleta, o la no presentación de hechos de importancia, información
+financiera y memorias anuales”. (Resaltado y subrayado agregado).
+(v) En consecuencia, conforme a la normativa señalada, no es atendible el argumento
+del Emisor que indica que subsanó la conducta infractora tras advertir el error
+material, puesto que no aplica la subsanación voluntaria en los casos de
+presentación incompleta y extemporánea de hechos de importancia, entre otros,
+conforme a lo dispuesto en el literal c) del artículo 28 del Reglamento de Sanciones.
+(vi) Asimismo, con relación a la Resolución de Superintendencia Adjunta SMV N° 0442023-SMV/11 del 20 de abril de 2023 que hace mención el Emisor; corresponde
+indicar que no resulta aplicable al presente caso, puesto que el hecho de
+
+8
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+importancia materia de evaluación en la referida resolución fue comunicado de
+manera completa y oportuna, solo que no había sido comunicado usando el formato
+estructurado, lo cual fue regularizado de manera posterior, es por ello, que se aplicó
+el Principio de Informalismo4, debido a que el mercado había tomado conocimiento
+de manera oportuna del hecho de importancia, a diferencia del presente caso, que
+el Emisor no comunicó el hecho de importancia de manera completa ni oportuna.
+Por lo tanto, no ha habido ninguna afectación o vulneración al Principio de
+Informalismo.
+(vii) En consecuencia, de acuerdo a lo a norma antes citada, no es correcto la afirmación
+del Emisor cuando señala que subsanó la infracción materia de cargos, debido a
+que no es posible normativamente subsanar la infracción sobre la presentación
+extemporánea del hecho de importancia sobre la designación de su sociedad
+auditora, que debió ser comunicado el 22 de marzo de 2022; no obstante, ha sido
+comunicado el 24 de marzo de 2022.
+(viii) Por otro lado, con relación al argumento del Emisor, referido a que conforme al
+Principio de Culpabilidad, no correspondería imponerle una sanción, puesto que
+actuó diligentemente al regularizar la información sobre la designación de su
+Sociedad Auditora en menos de 48 horas, lo que sugiere ausencia de dolo en su
+conducta; corresponde indicar que la comunicación de información extemporánea
+de hechos de importancia constituye una infracción de carácter objetivo, que basta
+con la comisión de la conducta infractora, sin ponderación alguna de la
+intencionalidad del administrado, puesto que es obligación de los emisores
+comunicar sus hechos de importancia de manera completa y oportuna para así
+evitar cualquier posible afección a la transparencia en el mercado, bien jurídico
+tutelado por la SMV.
+(ix) Asimismo, con relación a los argumentos del Emisor, referidos a que la afectación
+a la transparencia del mercado de valores fue mínima, no causó daño a terceros ni
+al interés público, corresponde indicar que dichos argumentos serán evaluados al
+momento de determinación de la sanción.
+(x) De igual manera, en cuanto al descargo del Emisor donde solicita que se consideren
+los criterios de evaluación dispuestos en la LMV, así como en el numeral TUO de
+la LPAG, se debe señalar que estos aspectos serán analizados al momento de la
+determinación de la sanción;
+(xi) Asimismo, se deja constancia que, si bien el artículo 38 del Reglamento de
+Información Financiera fue modificado por la Quinta Disposición Complementaria
+Modificatoria de la Resolución SMV N° 013-2023-SMV/01, que aprobó las Normas
+sobre Preparación, Presentación y Difusión de Estados Financieros, Memoria Anual
+4
+
+“Artículo IV. Principios del procedimiento administrativo
+1. El procedimiento administrativo se sustenta fundamentalmente en los siguientes principios, sin
+perjuicio de la vigencia de otros principios generales del Derecho Administrativo:
+(…)
+1.6. Principio de informalismo.- Las normas de procedimiento deben ser interpretadas en forma
+favorable a la admisión y decisión final de las pretensiones de los administrados, de modo que sus
+derechos e intereses no sean afectados por la exigencia de aspectos formales que puedan ser
+subsanados dentro del procedimiento, siempre que dicha excusa no afecte derechos de terceros o el
+interés público. (…)”.
+
+9
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+e Informe de Gerencia aplicables a las entidades supervisadas por la
+Superintendencia del Mercado de Valores, que tuvo por efecto que se eliminara el
+plazo límite para la comunicación por parte de los Emisores de la designación de
+sus auditores independientes (que hasta antes de la modificación era el 30 de junio
+de cada año), debe quedar claro que la obligación de presentar el hecho de
+importancia aún se mantiene, la cual debe efectuarse en el plazo señalado en el
+artículo 9 del Reglamento de Sanciones, esto es, en la fecha en que se acordó la
+designación de la sociedad de auditoría; lo cual no sucedió en el plazo concreto,
+pues el hecho de importancia debió ser comunicado el 22 de marzo de 2022, fecha
+en que se aprobó la referida designación en Junta Universal de Accionistas; no
+obstante, fue comunicado mediante hecho de importancia del 24 de marzo de 2022
+(Expediente N° 2022011624).
+21. Que, conforme a todo lo expresado, habiéndose
+comprobado que el Emisor ha incurrido en una (1) conducta constitutiva de infracción,
+al no haber comunicado de manera oportuna la designación de su sociedad auditora
+para el ejercicio 2022, se procederá a determinar la sanción que sería aplicable, para
+cuyo efecto se tendrá en consideración el principio de razonabilidad y los criterios de
+sanción, contenidos en el artículo 344 de la TUO de la LMV, en el artículo 25 del
+Reglamento de Sanciones y lo dispuesto por el numeral 3 del artículo 248 del TUO de
+la LPAG, los cuales serán desarrollados en el siguiente apartado;
+V.
+
+DETERMINACIÓN DE LA SANCIÓN
+
+22. Que, habiéndose determinado la comisión de la
+infracción, corresponde determinar la sanción evaluando los Criterios aplicables al
+procedimiento administrativo sancionador por incumplimiento de las normas que regulan
+la remisión de información periódica o eventual, aprobados mediante Resolución SMV
+N° 006-2012-SMV/01 (en adelante, Criterios Especiales de Sanción); en concordancia
+con el artículo 25 del Reglamento de Sanciones y los criterios para la graduación de la
+sanción establecidos en el numeral 3) del artículo 248 del TUO de la LPAG y el artículo
+344 del TUO LMV;
+23. Que, sin embargo, cabe indicar que mediante el
+artículo 1 de la Resolución N° 007-2023-SMV/01 del 4 de setiembre de 2023, se aprobó
+el Régimen de Gradualidad de Sanciones por presentación extemporánea de
+información financiera, memoria anual y hechos de importancia (en adelante, Nuevo
+Régimen de Gradualidad de Sanciones), cuyo artículo 4 dispuso su vigencia a partir del
+1 de enero de 2024; y en el artículo 2 de la referida Resolución se deroga los Criterios
+Especiales de Sanciones;
+24. Que, conforme a lo anterior, considerando que la
+normativa ha sido modificada durante la tramitación del PAS, corresponde analizar si en
+el presente caso se deberán aplicar las disposiciones del Nuevo Régimen de
+Gradualidad de Sanciones en virtud al Principio de Retroactividad Favorable,
+establecido en el numeral 5 del artículo 248 del TUO de la LPAG, que señala que: “(…)
+son aplicables las disposiciones sancionadoras vigentes en el momento de incurrir el
+administrado en la conducta a sancionar, salvo que las posteriores le sean más
+favorables”;
+
+10
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+25. Que, en ese sentido, para efectos de determinar si
+corresponde una sanción de amonestación o multa, las normas antes mencionadas se
+encuentran en concordancia con lo dispuesto por el numeral 3) del artículo 248 del TUO
+de la LPAG y el artículo 344 del TUO de la LMV, que desarrollan los criterios de
+graduación de sanción: (i) los antecedentes de sanción del emisor, (ii) la reincidencia,
+(iii) las circunstancias de la comisión de la infracción, (iv) el perjuicio económico causado
+y su repercusión en el mercado, (v) el beneficio ilícito resultante de la comisión de la
+infracción, (vi) la probabilidad de detección de la infracción, (vii) la gravedad del daño al
+interés público y/o bien jurídico protegido y (viii) la existencia o no de intencionalidad en
+la conducta del infractor;
+26. Que, con relación a la gravedad del daño al interés
+público y/o bien jurídico protegido, es relevante señalar que con relación a la
+gravedad del daño al interés público y/o bien jurídico protegido, se debe indicar que la
+presentación oportuna de la información periódica o eventual por parte de los emisores
+de valores inscritos en el RPMV constituye una obligación fundamental en la
+transparencia del mercado de valores, de manera que los participantes del mercado
+puedan realizar sus decisiones de inversión adecuadamente informados. En
+consecuencia, si bien no se evidencia una gravedad del daño al interés público, el
+incumplimiento de la obligación de informar al mercado dentro de los plazos límites de
+parte de los emisores afecta la transparencia del mercado, la cual es considerada un
+bien jurídico protegido;
+27. Que, con relación a los antecedentes del infractor,
+se establece que son antecedentes del infractor las sanciones que le han sido impuestas
+por la SMV y que obtuvieron firmeza dentro de los cuatro (4) años anteriores al momento
+de la comisión de la infracción por sancionar. En aplicación de dicho criterio, se ha
+verificado que el Emisor cuenta con (1) antecedente de sanción, al haber sido
+sancionado por el mismo tipo infractor, mediante la resolución que se detalla a
+continuación:
+
+28. Que, respecto a reincidencia por la comisión de la
+misma infracción, se debe señalar que el literal b) del artículo 25 del Reglamento de
+Sanciones establece que se tiene en cuenta aquella sanción firme impuesta por la SMV
+dentro del plazo de un (1) año anterior a la comisión de la infracción por sancionar. Al
+respecto, de la verificación realizada en el Sistema de Sanciones de la SMV, se ha
+advertido que el Emisor no es reincidente;
+29. Que, con relación a la circunstancias de la
+comisión de la infracción, se debe señalar que se ha verificado que el Emisor ha
+
+11
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+comunicado de manera extemporánea el hecho de importancia referente a la
+designación de su sociedad auditora para el ejercicio 2022 que fue aprobada el 22 de
+marzo de 2022, que debió ser comunicada el mismo día de su aprobación; no obstante,
+fue comunicada mediante hecho de importancia del 24 de marzo de 2022, es decir, con
+dos (2) días calendario de retraso;
+30. Que, con relación al perjuicio económico causado
+y su repercusión en el mercado, se debe señalar que sí existe un perjuicio que incide
+en el mercado debido a que, el no difundir información relevante como los hechos de
+importancia de manera oportuna, produce una afectación a la transparencia del mercado
+de valores, la cual es considerada un bien jurídico protegido;
+31. Que, con relación al beneficio ilícito resultante de
+la comisión de la infracción, corresponde indicar que en el presente caso, no se
+cuenta con elementos suficientes para indicar que el Emisor obtuvo un beneficio ilegal
+como consecuencia de la comisión de las infracciones bajo evaluación;
+32. Que, con relación a la Probabilidad de detección
+de la infracción, se debe señalar que la falta de presentación oportuna de la
+información periódica o eventual se verifica mediante los sistemas internos de control,
+por lo que la probabilidad de detección es alta;
+33. Que, con relación a la existencia o no de
+intencionalidad en la conducta del infractor, se puede señalar que no se cuentan con
+elementos suficientes para indicar que el Emisor actuó con dolo en la comisión de las
+infracciones, por lo que este criterio no se habría configurado. Sin embargo, es preciso
+indicar que a pesar de que no haya indicios para señalar que el Emisor actuó con
+intencionalidad, sí se puede afirmar que la conducta del Emisor fue negligente, al no
+haber actuado con la diligencia exigible ante obligaciones ya conocidas por el Emisor;
+Sobre la aplicación de sanción de amonestación
+34. Que, al respecto, con relación a la sanción a
+proponer, se advierte que el apartado (ii) del numeral 4.2 de los Criterios Especiales de
+Sanción, describe como pauta para la aplicación de sanción de amonestación, la
+concurrencia de los siguientes supuestos: “(i) la afectación a la transparencia en el
+mercado sea mínima; ii) la infracción cometida no haya ocasionado un perjuicio concreto
+a los inversionistas o asociados; (iii) el sujeto infractor no cuente con antecedentes o
+teniéndolos se trate de infracciones tipificadas como faltas leves impuestas en los cuatro
+(4) años anteriores a la comisión de la infracción que se evalúa; (iv) el sujeto infractor
+no haya obtenido un beneficio por su conducta ilegal; y (v) no se haya acreditado que el
+infractor actuó con dolo en la comisión de la infracción.”;
+35. Que, cabe precisar que estas pautas para la
+aplicación de la sanción de amonestación también se encuentran recogidas en el inciso
+6.1 del artículo 6 del Nuevo Régimen de Gradualidad de Sanciones bajo los mismos
+términos, salvo lo referido a los antecedentes y reincidencia del infractor recogido en la
+nueva norma de la siguiente manera: “a. Cuando la afectación a la transparencia en el
+mercado sea mínima. Este enunciado está vinculado al criterio de la gravedad del daño
+al interés público y/o bien jurídico protegido; b. La infracción cometida no haya
+ocasionado un perjuicio concreto a los inversionistas o asociados; c. El sujeto infractor
+no cuente con antecedentes o teniéndolos se traten de sanciones correspondientes a
+
+12
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+infracciones leves impuestas por la SMV que hubieran adquirido firmeza en los cuatro
+(4) años anteriores a la comisión de la infracción que se evalúa; d. El sujeto infractor no
+sea reincidente; e. El infractor no haya obtenido beneficios por su infracción
+administrativa; y, f. No se haya acreditado que el infractor actuó con intencionalidad en
+la comisión de la infracción.”;
+36. Que, considerando lo anterior y tomando en cuenta
+las modificaciones normativas ocurridas durante la tramitación del presente PAS, de
+conformidad con el Principio de Retroactividad Favorable, y tal como se ha mencionado
+anteriormente, corresponde aplicar las disposiciones sancionatorias vigentes en el
+momento en que el administrado incurrió en la conducta sujeta a sanción en tanto que
+las disposiciones posteriores no resultan más favorables;
+37. Que, en consecuencia, en el presente caso la
+infracción cometida no ha ocasionado un perjuicio concreto a los inversionistas, el
+Emisor no es reincidente y sólo tiene antecedentes por infracciones leves, no ha
+obtenido beneficios ilícitos por su infracción administrativa ni se ha acreditado que actuó
+con intencionalidad en la comisión de la infracción, y si bien hubo una afectación a la
+transparencia de la información, esta fue mínima; motivos por los cuales esta
+Superintendencia Adjunta considera que se debe aplicar una sanción de amonestación;
+por lo tanto se ha verificado que la infracción materia de cargo cumple simultáneamente
+las condiciones establecidas en el inciso ii) del numeral 4.2 de los Criterios Especiales
+de Sanción, vigente al momento de la comisión de la infracción;
+38. Que, en ese sentido, esta Superintendencia Adjunta
+impone al Emisor una sanción de una (1) amonestación por haber comunicado de
+manera extemporánea el hecho de importancia referente a la designación de su
+sociedad auditora para el ejercicio 2022;
+39.
+Que, se le recuerda al Emisor que se debe informar
+como hecho de importancia las resoluciones firmes de sanciones impuestas por parte
+de las autoridades competentes, en el marco de lo dispuesto en el artículo 5 del
+Reglamento de Hechos de Importancia, y;
+Estando a lo dispuesto en los numerales 14 y 36 del
+artículo 43 del Reglamento de Organización y Funciones de la Superintendencia del
+Mercado de Valores, aprobado por Decreto Supremo N° 216-2011-EF;
+RESUELVE:
+Artículo 1º.- Declarar que Dunas Energía S.A.A. ha
+incurrido en una (1) infracción de naturaleza leve, tipificada en el inciso 3.1 del numeral
+3 del Anexo I del Reglamento de Sanciones, aprobado por Resolución SMV N° 0352018-SMV/01, por haber comunicado de manera extemporánea el hecho de importancia
+referente a la designación de su sociedad auditora del ejercicio 2022.
+Artículo 2º.- Sancionar a Dunas Energía S.A.A. con una
+(1) amonestación, por lo dispuesto en el artículo 1° de la presente Resolución.
+Artículo 3º.- La presente Resolución no agota la vía
+administrativa, pudiendo ésta ser impugnada ante esta Superintendencia Adjunta de
+Supervisión de Conductas de Mercados mediante la interposición del recurso de
+
+13
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+reconsideración, recurso administrativo reconocido en el artículo 218 del Texto Único
+Ordenado de la Ley N° 27444, Ley del Procedimiento Administrativo General, aprobado
+por Decreto Supremo N° 004-2019-JUS, dentro del plazo de quince (15) días hábiles
+contados a partir del día siguiente de su notificación, por tratarse de un procedimiento
+de única instancia administrativa.
+Artículo 4º.- En caso que la presente Resolución no sea
+objeto de impugnación, deberá ser publicada en la “Página Institucional de la SMV en
+la Plataforma Digital Única del Estado Peruano para Orientación al Ciudadano
+(www.gob.pe/smv)”, en observancia de lo dispuesto por el numeral 1 del artículo 7 de la
+“Política sobre difusión de proyectos normativos, normas legales de carácter general,
+agenda temprana y otros actos administrativos de la SMV”, aprobada por Resolución
+SMV N° 014-2014-SMV/01, y por lo dispuesto en el último párrafo del artículo 14 del
+Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01.
+Artículo 5º.- Transcribir la presente Resolución a Dunas
+Energía S.A.A.
+Regístrese, comuníquese y publíquese.
+
+Carlos Rivero Zevallos
+Superintendente Adjunto (e)
+Superintendencia Adjunta de Conductas de Supervisión de Mercados
+
+14
+
+

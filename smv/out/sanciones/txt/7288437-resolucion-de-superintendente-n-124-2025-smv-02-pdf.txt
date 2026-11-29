@@ -1,0 +1,599 @@
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+Firmado
+Digitalmente por:
+SOTOMAYOR
+REDOLET Silvia
+Grimanesa FAU
+20131016396
+soft
+Fecha:
+13/10/2025
+19:16:35
+Firmado
+Digitalmente por:
+SALAS MEZA
+Bruno Alberto
+FAU
+20131016396
+hard
+Fecha:
+13/10/2025
+19:16:52
+
+Resolución de Superintendente
+Nº 124-2025-SMV/02
+Lima, 13 de octubre de 2025
+El Superintendente del Mercado de Valores
+VISTOS:
+El expediente N° 2025000030 y el Informe N° 1465-2025SMV/06, de la Oficina de Asesoría Jurídica, mediante el cual emite opinión sobre el
+recurso de apelación interpuesto por QUALITAS COMPAÑÍA DE SEGUROS S.A. (en
+adelante, EMISOR) contra la Resolución de Superintendencia Adjunta SMV Nº 030-2025SMV/11 (en adelante, LA RESOLUCIÓN);
+CONSIDERANDO:
+1.
+Que, mediante la RESOLUCIÓN notificada el 13 de
+mayo de 2025, se sancionó a el EMISOR con una multa de 6.25 UIT, por haber incurrido
+en: (i) una infracción de naturaleza leve, tipificada en el inciso 3, numeral 3.1 del Anexo
+I del Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01
+y sus modificatorias (en adelante, REGLAMENTO DE SANCIONES), por no haber
+comunicado de forma suficiente y oportuna el hecho de importancia del 29 de marzo
+de 2023; y, (ii) una infracción de naturaleza grave, tipificada en el inciso 2.19 del
+numeral 2 del Anexo I del REGLAMENTO DE SANCIONES por no haber cumplido con el
+plazo mínimo requerido de doce (12) días, desde la comunicación del hecho de
+importancia (14 de abril de 2023) hasta la fecha determinada como fecha de registro
+(19 de abril de 2023), cuando la fecha de registro debió ser a partir del 04 de mayo de
+2023;
+2.
+Que, mediante escrito presentado el 02 de junio de
+2025, el EMISOR presentó recurso de apelación (en adelante, el RECURSO) contra la
+RESOLUCIÓN, en el extremo referido a la comunicación de la fecha de registro sin
+observar el plazo establecido en el Reglamento sobre Fecha de Corte, Registro y
+Entrega, aprobado por Resolución CONASEV Nº 069-2006-EF/94.10 (en adelante,
+Reglamento de Fecha de Corte, Registro y Entrega) y solicita que se reduzca la sanción
+impuesta;
+3.
+Que, mediante Resolución de Superintendente Nº
+068-2025-SMV/02 del 04 de junio de 2025, se calificó al presente procedimiento
+administrativo sancionador como de alta complejidad, conforme lo establecido en los
+numerales 2 y 3 del artículo 1 de la Resolución SMV N° 013-2024-SMV/01;
+I.
+
+ANÁLISIS DE LA PROCEDENCIA DEL RECURSO DE APELACIÓN
+
+4.
+Que, el numeral 109.1 del artículo 109 de la Ley N°
+27444, Ley del Procedimiento Administrativo General (en adelante, LPAG), establece
+lo siguiente:
+
+1
+
+Firmado
+Digitalmente por:
+PICHIHUA SERNA
+Zosimo Juan FAU
+20131016396 hard
+Fecha: 13/10/2025
+19:17:34
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+«Frente a un acto que se supone viola, afecta, desconoce o lesiona un derecho o
+interés legítimo, procede su contradicción en la vía administrativa en la forma
+prevista en esta Ley, para que sea revocado, modificado, anulado o sean
+suspendidos sus efectos»;
+5.
+Que, al respecto, el artículo 207 de la LPAG dispone
+que los recursos administrativos son de reconsideración y de apelación, y que su
+interposición debe plantearse en el plazo de quince (15) días perentorios. De manera
+complementaria, el inciso 134.1 del artículo 134 de la LPAG dispone que cuando el
+plazo es señalado por días, se entenderá por hábiles consecutivos, excluyendo del
+cómputo aquellos no laborables del servicio, y los feriados no laborables de orden
+nacional o regional;
+6.
+Que, además, los artículos 1131, 2092 y 2113 de la
+LPAG disponen los requisitos que debe cumplir el recurso de apelación;
+7.
+Que, examinado el marco jurídico antes señalado, se
+verifica que el recurso de apelación interpuesto cumple con los requisitos establecidos
+por la LPAG, dado que fue interpuesto dentro del plazo de quince (15) días hábiles
+desde notificado el acto administrativo, se encuentra fundamentado en cuestiones de
+puro derecho y cumple los demás requisitos establecidos por la normativa, por lo que
+corresponde emitir opinión sobre los fundamentos del mismo;
+II.
+
+RECURSO DE APELACIÓN
+
+8.
+Que, a continuación, se exponen en forma sucinta
+los argumentos contenidos en el RECURSO presentados por el EMISOR, así como la
+evaluación de estos;
+A. Respecto a la graduación de la sanción
+9.
+Que, el EMISOR señala su conformidad con el análisis
+de los criterios referidos a las circunstancias de la comisión de las infracciones, el
+perjuicio económico causado y repercusión en el mercado; la gravedad del daño al
+interés público y/o bien jurídico protegido; el beneficio ilegalmente resultante de la
+1
+
+2
+
+3
+
+“Artículo 113.- Requisitos de los escritos
+Todo escrito que se presente ante cualquier entidad debe contener lo siguiente:
+1. Nombres y apellidos completos, domicilio y número de Documento Nacional de Identidad o carné de
+extranjería del administrado, y en su caso, la calidad de representante y de la persona a quien
+represente.
+2. La expresión concreta de lo pedido, los fundamentos de hecho que lo apoye y, cuando le sea posible,
+los de derecho.
+3. Lugar, fecha, firma o huella digital, en caso de no saber firmar o estar impedido.
+4. La indicación del órgano, la entidad o la autoridad a la cual es dirigida, entendiéndose por tal, en lo
+posible, a la autoridad de grado más cercano al usuario, según la jerarquía, con competencia para
+conocerlo y resolverlo.”
+“Artículo 209.- Recurso de apelación
+El recurso de apelación se interpondrá cuando la impugnación se sustente en diferente interpretación
+de las pruebas producidas o cuando se trate de cuestiones de puro derecho, debiendo dirigirse a la
+misma autoridad que expidió el acto que se impugna para que eleve lo actuado al superior jerárquico.”
+“Artículo 211.- Requisitos del recurso
+El escrito del recurso deberá señalar el acto del que se recurre y cumplirá los demás requisitos previstos
+en el artículo 113 de la presente Ley.”
+
+2
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+comisión de la infracción; la existencia o no de intencionalidad en la conducta por cada
+una de las infracciones imputadas; la probabilidad de detección de la infracción; y,
+antecedentes y reincidencia en la comisión de las infracciones;
+10. Que, el EMISOR reitera que si bien su error fue
+consecuencia de una descoordinación operativa puntual de la persona encargada de
+enviar la información a través de la MVNet, no tuvo intención de incumplir y que corrigió
+su error enviando la información pendiente sobre la Junta Obligatoria Anual (en
+adelante, JOA) del 29 de marzo de 2023 de forma completa y voluntaria, a los 16 días
+de advertido el error, los días 14 y 15 de abril de 2023. Además, el EMISOR solicita que
+se considere que si bien reconoce que cuenta con los cuatro (4) antecedentes citados
+en la RESOLUCIÓN, no existen reincidencias, por lo que, este criterio no debería ser
+considerado con la misma fuerza agravante que si existiera una repetición específica
+del mismo comportamiento infractor;
+B. Sobre la función de la Superintendencia del Mercado de Valores - SMV
+11. Que, el EMISOR refiere que cuando la SMV detecta
+que un emisor bajo su supervisión ha incurrido en una infracción normativa, debe
+ejercer su potestad sancionadora dentro del marco del Estado de Derecho;
+12. Que, en consecuencia, señala el EMISOR, la SMV
+debe observar que conforme al ius puniendi estatal no corresponde perseguir un fin
+punitivo en sí mismo, sino asegurar la difusión oportuna y efectiva de la información
+necesaria, con miras a preservar los fines regulatorios. Por tanto, el EMISOR argumenta
+que la SMV debe ejercer su potestad sancionadora en estricta observancia de los
+principios y garantías del procedimiento administrativo sancionador;
+• Principio de razonabilidad
+13. Que, el EMISOR reitera que los márgenes de
+discreción con que inevitablemente actúan las autoridades administrativas para atender
+la salvaguarda de los intereses públicos que cautelan, deben ejercerse en observancia
+al principio de razonabilidad considerando que, en su caso, la sanción pecuniaria a
+graduar comprende un rango que versa entre una (1) UIT y veinticinco (25) UIT,
+conforme lo establecido por la RESOLUCIÓN;
+14. Que, también agrega que es necesario que la SMV
+evalúe el contexto específico de su incumplimiento a la normativa del mercado de
+valores; es decir, solicita una apreciación razonable de los hechos en relación con quien
+los hubiese cometido, no sólo contemplando los hechos en abstracto, sino “en cada
+caso” y tomando en cuenta “las circunstancias particulares del administrado”;
+15. Que, por otra parte, el EMISOR solicita que se tome
+en cuenta sus acciones voluntarias de subsanación y su compromiso por esclarecer e
+informar a la SMV respecto a las infracciones cometidas; y, exhorta a la correcta
+ponderación entre el bien jurídico trasgredido y la sanción a aplicar, considerando que
+la Superintendencia Adjunta de Supervisión de Conductas de Mercados (SASCM) no
+ha identificado una gravedad de daño al interés público protegido, configurándose
+únicamente una afectación a la transparencia del mercado como consecuencia del
+incumplimiento;
+16. Que, asimismo, el EMISOR reitera que respecto a la
+gravedad de la afectación a la transparencia del mercado generada, debe considerarse
+que la finalidad de establecer fechas de registro y entrega en un aumento de capital es
+
+3
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+garantizar que los inversionistas puedan conocer con la debida anticipación los
+beneficios y/o derechos derivados del mismo. Sin embargo, en el caso concreto, dicha
+finalidad no se ha visto vulnerada en ningún momento ya que el único accionista con
+capacidad jurídica para ejercer el derecho de suscripción preferente respecto al
+aumento de capital del 29 de marzo de 2023, estuvo presente y tuvo pleno conocimiento
+del acuerdo, así como de los días fijados para las fechas de registro y entrega de los
+certificados de suscripción preferente;
+17. Que, el EMISOR refiere que la afectación a la
+transparencia del mercado no ha tenido efectos reales ni generó perjuicios como
+consecuencia del retraso en la comunicación, toda vez que no existían inversionistas
+reales ni potenciales que tuvieran necesidad o interés en la comunicación de los
+detalles del aumento de capital acordado por la JOA ni en las fechas de registro o
+entrega para decidir si invertían en este o en los valores emitidos;
+• Principio de confianza legitima
+18. Que, el EMISOR señala que en su escrito de Alegatos
+presentado ante la SASCM refirió que la SMV tiene el deber de observar, al momento
+de graduar una sanción, la coherencia y unidad en sus decisiones previas. Este
+principio de congruencia, vinculado a la igualdad de trato entre administrados y a la
+seguridad jurídica que debe asegurar el ordenamiento jurídico, se encuentra
+respaldado por el principio de confianza legítima o predictibilidad, recogido en el
+numeral 1.15 del artículo IV del Título Preliminar de la LPAG. Dicho principio exige que
+las actuaciones de la Autoridad Administrativa sean congruentes con las expectativas
+legítimas de los administrados, que son generadas razonablemente por la práctica y
+antecedentes administrativos, salvo que existan motivos distintos para ello, siempre
+que se expliciten por escrito;
+19. Que, el EMISOR reitera que la RESOLUCIÓN refleja una
+falta de concordancia de la SMV respecto a sus decisiones anteriores, lo cual no solo
+vulnera el principio de confianza legítima, sino que también estaría comprometiendo los
+principios de igualdad ante la ley, razonabilidad y proporcionalidad que deben regir toda
+potestad sancionadora administrativa;
+20. Que,
+según
+el
+EMISOR,
+los
+diversos
+pronunciamientos emitidos por la SMV permiten identificar una línea de actuación
+administrativa que reconoce un tope de graduación de la sanción a imponer por la
+infracción cometida, lo cual genera una expectativa razonablemente fundada sobre cuál
+debería ser la respuesta jurídica de la SMV en el presente procedimiento administrativo
+sancionador;
+21.
+
+Que, sobre ello, el EMISOR refiere que:
+
+“(..) la RESOLUCIÓN no explica qué factores diferenciadores justificarían de manera
+congruente la imposición de una multa de 6.25 UIT (ya reducida en un 50% por
+reconocimiento de responsabilidad), cuando en otros procedimientos se optó por
+multas considerablemente menores o por la entrega de una amonestación en el
+marco de comisión del mismo tipo infractorio. Así, reiteramos lo expuesto
+previamente respecto a que, en la Resolución de Superintendencia Adjunta SMV
+No. 102-2021-SMV/11, se impuso una amonestación a SEDAPAL pese a haber
+incurrido en una infracción de la misma naturaleza y existían antecedentes. En tal
+oportunidad, la SMV fundamentó su decisión en la inexistencia de perjuicio
+económico; la ausencia de repercusión en el mercado, al no cotizar SEDAPAL en
+
+4
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+la Bolsa de Valores de Lima (“BVL”) con su acción común (SEDAPBC); la falta de
+beneficio ilegal; la inexistencia de dolo; y, el hecho de que SEDAPAL contaba con
+un único accionista, quien fue además el único beneficiario del aumento de capital.
+De ese modo, se evidencia que aquella evaluación también le puede ser aplicable
+al caso de Quálitas, cuya estructura accionarial se compone de dos únicos
+accionistas, de los cuales uno concentra el 99.99 % del capital y el otro se
+encontraba fallecido a la fecha de la JOA del 29 de marzo de 2023, y que Quálitas
+únicamente enlista sus acciones por obligación normativa de la Ley General del
+Sistema financiero, con lo cual sus acciones tampoco no cotizan en la BVL.
+Del mismo modo, en la Resolución de Superintendencia Adjunta SMV No. 0732024-SMV/11, la SMV impuso una multa de 5 UIT al BBVA por una infracción
+originada debido a un error en contabilizar los días inhábiles para determinar las
+fechas de registro y entrega correspondientes a la decisión de distribución de
+utilidades del ejercicio 2022. En ese caso, el BBVA contaba con más de 8,000
+accionistas minoritarios y sus acciones marcaban cotización en BVL, conforme
+consta en las memorias anuales de los ejercicios 2022 y 2023 del Banco BBVA
+PERÚ, evidenciando así un mayor riesgo de afectación al mercado y perjuicio
+económico causado por el potencial daño económico que la infracción pudo haber
+causado a los accionistas minoritarios del Banco BBVA. No obstante, aún en este
+caso, la multa ha sido menor a la impuesta a Quálitas en la Resolución, a pesar
+de las circunstancias particulares del presente PAS, reiterando que Quálitas
+cuenta con únicamente dos (2) accionistas, de los cuales uno concentra el 99.99%
+del capital social, y el otro ha fenecido.
+Por último, en el caso de Electro Sur Este S.A.A., Resolución de Superintendencia
+Adjunta SMV No. 073-2024-SMV/11, se impuso una multa de apenas 2.1 UIT por
+haber cometido el mismo tipo infractorio de Quálitas correspondiente a la
+infracción más grave, pese a tratarse de una sociedad anónima abierta con
+acciones clase “B” cotizadas en la BVL y, por tanto, con riesgo real de perjuicio a
+accionistas minoritarios y daño al mercado, así haya sido solamente un (1) día de
+retraso”.
+22. Que, considerando ello, el EMISOR solicita que la
+SMV revalué su decisión respecto a la sanción impuesta a la luz del principio de
+confianza legítima, o en su defecto, emita una motivación expresa que justifique la
+ruptura con su propia línea decisoria, en el marco del deber al debido procedimiento
+que debe garantizar, pues se ha evidenciado que existen casos previos comparables
+en los que se ha sancionado con multas de menor cuantía, pese a que las
+circunstancias fácticas evidenciaban un riesgo mayor de perjuicio al mercado y a los
+inversionistas;
+23. Que, el EMISOR señala que el daño al mercado es
+notoriamente menor, debido a que su representada no cotiza sus acciones en la Bolsa
+de Valores de Lima, que cuenta con una estructura accionarial concentrada –en la que
+uno de los accionistas posee el 99.99 % del capital social y el otro había fallecido al
+momento del aumento de capital de 2023, y que no se produjeron afectaciones
+económicas ni beneficios indebidos, pues no existió nadie que pudo haber estado
+interesado en el aumento de capital realizado;
+C. EVALUACIÓN DE LOS ARGUMENTOS EXPUESTOS
+A. Respecto a la graduación de la sanción
+
+5
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+24. Que, si bien el EMISOR manifiesta su conformidad
+con el análisis de los criterios de sanción desarrollados en la RESOLUCIÓN; también
+refiere que la autoridad administrativa no puede omitir aspectos de suma importancia
+para resolver de manera correcta y corresponde una adecuada evaluación de los
+criterios de sanción. En razón a ello, es relevante revisar la evaluación de los mismos
+por parte de la SASCM;
+25. Que, con relación a los “Antecedentes del
+Infractor”, se verifica que el EMISOR cuenta con cuatro (04) antecedentes de sanción
+los mismos que fueron detallados en la RESOLUCIÓN; y, además debe mencionarse que
+el referido criterio de sanción fue analizado en el considerando 43 de la RESOLUCIÓN;
+26. Que, en lo concerniente a la “Reincidencia” debe
+señalarse que se ha verificado que el EMISOR no se encuentra comprendido en los
+supuestos que configuran una reincidencia y además debe mencionarse que el referido
+criterio de sanción fue analizado en el considerando 44 de la RESOLUCIÓN;
+27. Que, en cuanto a lo señalado por el EMISOR acerca
+del “Perjuicio económico y su repercusión en el mercado”, debe mencionarse que
+la RESOLUCIÓN ha valorado este aspecto en el considerando 48, al precisar que no se
+ha evidenciado que los incumplimientos del Emisor hayan producido un perjuicio
+cuantificable, entendiéndose como un daño económico ocasionado a uno o varios
+inversionistas; , indicándose además que, ello no excluye la existencia de una
+afectación a la transparencia del mercado, respecto a lo que se ocupa el criterio
+“Gravedad del daño al interés público y/o bien jurídico protegido” (Considerando 41 de
+la RESOLUCIÓN);
+28. Que, con relación a las “Circunstancias de
+comisión de las infracciones”, corresponde señalar que el EMISOR no cumplió con el
+plazo mínimo requerido desde la comunicación del hecho de importancia (14 de abril de
+2023) hasta la fecha determinada como fecha de registro (19 de abril de 2023), según
+lo establecido en el Reglamento de Fecha de Corte, Registro y Entrega;
+29. Que, en lo que respecta a lo manifestado por el
+EMISOR sobre el “Beneficio ilícito resultante de la comisión de la infracción”, debe
+indicarse que no se ha llegado a evidenciar que el EMISOR haya obtenido un beneficio
+ilícito que guarde relación directa con la infracción objeto de apelación, aspecto que
+además se ha analizado en el considerando 49 de la RESOLUCIÓN;
+30. Que, acerca de lo sostenido por el EMISOR respecto
+de la “Gravedad del daño al interés público y/o bien jurídico protegido”, debe
+señalarse que si bien en la RESOLUCIÓN se indica que no se ha evidenciado una
+gravedad del daño al interés público, el incumplimiento de la obligación por parte del
+EMISOR de informar al mercado oportunamente afecta la transparencia del mercado, la
+cual es considerada un bien jurídico protegido. En razón de lo anterior, no debe
+confundirse los criterios de perjuicio económico y su repercusión en el mercado con este
+último (gravedad del daño al interés público y/o bien jurídico protegido), el primero
+analiza si se produjo algún perjuicio concreto o no en los inversionistas, mientras que el
+segundo pondera, como se ha indicado el bien jurídico de la transparencia en el
+mercado;
+31. Que, en lo referente a lo manifestado por el EMISOR
+sobre la “Existencia o no de intencionalidad en la conducta del infractor”, debe
+precisarse que no se ha evidenciado que el EMISOR haya actuado con intencionalidad
+
+6
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+en la comisión de las infracciones materia de apelación, debiéndose además señalar
+que dicha circunstancia fue analizada en el considerando 51 de la RESOLUCIÓN;
+32. Que, en ese sentido, es relevante señalar que, en el
+marco del ordenamiento del mercado de valores peruano, el deber de diligencia
+constituye una de las obligaciones fundamentales que recaen sobre los emisores que
+tienen sus acciones inscritas en la rueda de bolsa, como es el caso del recurrente;
+33. Que, el deber de diligencia implica que los emisores
+deben actuar con el cuidado, prudencia y responsabilidad en su participación en el
+mercado de valores. En ese sentido, el emisor no solo debe cumplir formalmente con
+las obligaciones legales y reglamentarias, sino también adoptar mecanismos internos
+que aseguren la entrega oportuna de la información que comunica al mercado, de
+acuerdo con el Reglamento de Fecha de Corte, Registro y Entrega;
+B. Sobre la función de la SMV
+34. Que, si bien es cierto que la potestad sancionadora
+de la SMV debe ejercerse dentro del marco del Estado de Derecho, ello no implica que
+la sola invocación del principio de razonabilidad permita eximir al EMISOR de
+responsabilidad cuando se ha verificado objetivamente la comisión de las infracciones
+materia de evaluación en el presente procedimiento administrativo sancionador. La
+finalidad de la potestad sancionadora administrativa no se limita únicamente a la
+prevención, sino también a generar los incentivos adecuados a fin de evitar que se
+presenten conductas infractoras, en cautela de la transparencia, integridad y confianza
+en el mercado de valores;
+• Principio de razonabilidad
+35. Que, los argumentos formulados por el EMISOR ya
+fueron analizados y debidamente valorados en la RESOLUCIÓN, así como el contexto en
+el que se produjeron los incumplimientos, concluyéndose que dichas circunstancias no
+desvirtúan la configuración de las infracciones ni eliminan la responsabilidad
+administrativa correspondiente;
+36. Que, asimismo, el argumento relativo a la
+inexistencia de daño grave al interés público también fue expresamente analizado en la
+RESOLUCIÓN, precisándose que la afectación al principio de transparencia constituye
+una vulneración suficiente para la imposición de sanción; posición que este Despacho
+comparte;
+• Principio de confianza legitima
+37. Que, los casos mencionados por el EMISOR tienen
+características diferentes a las del presente procedimiento y en atención a ello, las
+sanciones que se han impuesto en tales casos responden a sus particularidades, como
+son, número de antecedentes de sanción, número de días que se tardó en cumplir con
+su obligación de informar y/o presentar la información requerida por la normativa,
+naturaleza y número de infracciones sancionadas, entre otros. Por tal razón, no es
+correcto lo alegado por el recurrente y no se ha producido una vulneración del principio
+de confianza legítima;
+38. Que, en el presente procedimiento administrativo
+sancionador, la SMV ha observado el principio de predictibilidad, garantizando la
+
+7
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+seguridad jurídica, la confianza legítima y el trato equitativo previstos en el artículo IV,
+numeral 1.15 de la LPAG. La entidad impuso la sanción aplicando los criterios de
+sanción previamente establecidos, en la normativa vigente, no siendo correcta la
+apreciación del recurrente;
+39. Que, asimismo, las decisiones adoptadas fueron
+debidamente motivadas, exponiendo con claridad las razones que respaldan tanto la
+determinación de la infracción como la graduación de la sanción;
+40. Que, en esa línea corresponde precisar que en el
+presente procedimiento sancionador, la SASCM en aplicación del principio de
+razonabilidad
+y proporcionalidad, impuso una sanción correspondiente a una
+clasificación inferior a la prevista para las infracciones graves, de acuerdo con lo
+señalado en el artículo 6, tercer párrafo del REGLAMENTO DE SANCIONES4. Es decir, se
+aplicó una multa correspondiente a infracciones leves, que corresponde a una cuantía
+no menor de una (1) UIT ni mayor de veinticinco (25) UIT conforme el artículo 30 del
+REGLAMENTO DE SANCIONES5;
+41. Que, evaluados los criterios de sanción y los
+argumentos expuestos por el EMISOR, se concluye que no se han desvirtuado los
+fundamentos de la RESOLUCIÓN; en consecuencia, corresponde declarar infundada la
+apelación interpuesta; y,
+Estando a lo dispuesto por el numeral 26 del artículo 12
+del Reglamento de Organización y Funciones de la SMV, aprobado por Decreto
+Supremo N° 216-2011-EF y sus modificatorias;
+RESUELVE:
+Artículo 1°.- Declarar infundado el recurso de apelación
+interpuesto por el QUALITAS COMPAÑÍA DE SEGUROS S.A. contra la Resolución de
+Superintendencia Adjunta SMV Nº 030-2025-SMV/11.
+Artículo 2°.- Dar por agotada la vía administrativa.
+Artículo 3°.- Transcribir
+QUALITAS COMPAÑÍA DE SEGUROS S.A.
+
+la
+
+presente
+
+Resolución
+
+a
+
+Artículo 4°.- Disponer la difusión de la presente
+resolución en la Página Institucional de la Superintendencia del Mercado de Valores en
+
+4
+
+5
+
+Artículo 6.- CRITERIOS Y ATENUANTES A CONSIDERAR PARA LA IMPOSICIÓN DE SANCIONES
+Las sanciones administrativas que se impongan deberán tener en cuenta los criterios establecidos en
+el artículo 348º de la Ley o el artículo 7° del Decreto Ley N° 21907 sobre Empresas Administradoras de
+Fondos Colectivos, según corresponda; y el numeral 3 del artículo 230º de la Ley del Procedimiento.
+Asimismo, se tendrán en cuenta la declaración voluntaria de la comisión de la infracción, la contribución
+del infractor para su esclarecimiento y los atenuantes de responsabilidad establecidos en el artículo
+236°-A de la Ley del Procedimiento.
+Cuando la evaluación de los criterios y atenuantes antes mencionados permita concluir que no existe
+proporcionalidad entre la sanción a imponer y los hechos imputados, por excepción y mediante
+resolución fundamentada, se puede imponer una sanción correspondiente a una clasificación inferior a
+la prevista
+Artículo 30.- SANCIONES POR INFRACCIONES LEVES
+Por la comisión de infracciones leves, se impone al infractor una de las siguientes sanciones:
+a) Amonestación; o,
+b) Multa no menor de una (1) UIT ni mayor de veinticinco (25) UIT;
+
+8
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año de la recuperación y consolidación de la economía peruana"
+
+la Plataforma Digital Única del Estado Peruano (www.gob.pe/smv).
+Regístrese, comuníquese y publíquese.
+
+Zósimo Juan Pichihua Serna
+Superintendente del Mercado de Valores
+
+9
+
+

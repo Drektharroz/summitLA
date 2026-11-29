@@ -1,0 +1,2350 @@
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+Firmado
+Digitalmente por:
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+MENESES
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+CAMARGO Carlos
+Enrique FAU
+20131016396
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+hard
+Fecha: 9/01/2025
+12:12:18
+Firmado
+Digitalmente por:
+RIVERO
+ZEVALLOS Carlos
+Fabian FAU
+20131016396 soft
+Fecha: 9/01/2025
+17:15:21
+
+Resolución de Superintendencia Adjunta SMV
+Nº 003-2025-SMV/11
+Lima, 09 de enero de 2025
+
+Sumilla:
+
+Sancionar a Aenza S.AA. con una multa
+total de 95 UIT por haber incurrido en (05)
+infracciones de naturaleza grave tipificadas
+en los incisos 2.10, numeral 2 del Anexo I
+del Reglamento de Sanciones.
+
+Administrado :
+
+AENZA S.A.A.
+
+Asunto
+
+:
+
+Procedimiento Administrativo Sancionador de doble instancia
+administrativa
+
+Tipo Principal :
+
+Incisos 2.10 del numeral 2 del Anexo I del Reglamento de
+Sanciones
+INFRACCIONES GRAVES
+
+Expediente N° :
+
+2024015106
+El
+
+Superintendente
+
+Adjunto
+
+de
+
+Supervisión
+
+de
+
+Conductas de Mercados
+VISTOS:
+El expediente administrativo N° 2024015106 conteniendo
+el procedimiento administrativo sancionador iniciado por la Intendencia General de
+Cumplimiento de Conductas de la Superintendencia del Mercado de Valores – SMV (en
+adelante, la IGCC), en contra de Aenza S.A. (en adelante, Emisor); así como el Informe
+N° 1168-2024-SMV/11.2 del 23 de setiembre de 2024 (en adelante, el Informe), emitido
+por dicha Intendencia General;
+CONSIDERANDO:
+I.
+
+FUNCIÓN Y COMPETENCIA DE LA SASCM
+
+1.
+Que, la IGCC —órgano instructor de los
+procedimientos administrativos sancionadores (en adelante, el PAS) a que se refiere el
+presente caso—, ha puesto en conocimiento de la Superintendencia Adjunta de
+Supervisión de Conductas de Mercados de la SMV (en adelante, SASCM), el PAS del
+expediente administrativo N° 2023049772 con el fin de que emita decisión como órgano
+sancionador de primera instancia administrativa en dicho PAS. De este modo, la SASCM
+asume competencia en observancia del ejercicio de la función de supervisión y de la
+facultad sancionadora de la SMV establecidas mediante el Texto Único Concordado de
+su Ley Orgánica, Decreto Ley Nº 26126 (en adelante, LOSMV), y el Texto Único
+
+1
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Ordenado de la Ley del Mercado de Valores, Decreto Legislativo N° 861, aprobado por
+Decreto Supremo N° 020-2023-EF-11 (en adelante, TUO LMV); así como por lo previsto
+en el Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01
+(en adelante, Reglamento de Sanciones); y, en los artículos 42 y 43 del Reglamento de
+Organización y Funciones de la SMV, aprobado por Decreto Supremo Nº 216-2011-EF
+(en adelante, ROF-SMV), en el sentido de que es función específica de la SASCM,
+imponer sanciones en primera instancia administrativa por la comisión de
+infracciones cuyo control de cumplimiento corresponda a la referida
+Superintendencia Adjunta. Asimismo, la SASCM cuenta con las facultades para dictar
+medidas correctivas tendientes a revertir la situación alterada por la comisión de la
+infracción;
+2.
+Que, al presente PAS le corresponde dos (02)
+instancias administrativas de conformidad con el artículo 15 del Reglamento de
+Sanciones, y a lo establecido en el numeral 26 del artículo 12 del ROF-SMV, los cuales
+establecen que el Superintendente del Mercado de Valores resuelve las apelaciones
+contra las resoluciones emitidas en primera instancia por el Superintendente Adjunto de
+la SASCM, con excepción de los procedimientos de instancia única;
+II.
+
+HECHOS, CARGOS Y DESCARGOS DEL ADMINISTRADO
+
+2.1
+
+Hechos
+
+3.
+Que, se evaluó si el Emisor cumplió o no con
+comunicar los hechos de importancia referidos a: (i) la adenda al «Contrato de Emisión
+de Bonos Convertibles en Acciones de Aenza S.A.A.» suscrita el 12 de julio de 2021
+(Primera Adenda) (Cargo N° 1); (ii) la adenda al «Contrato de Emisión de Bonos
+Convertibles en Acciones de Aenza S.A.A.» suscrita el 24 de enero de 2022 (Segunda
+Adenda) (Cargo N° 2); (iii) el resultado final del proceso arbitral entre el Estado peruano
+y Empresa Concesionaria Chavimochic S.A.C, cuyo laudo arbitral fue notificado el 04 de
+octubre de 2022 (Cargo N° 3); (iv) el resultado final del proceso arbitral seguido por
+Cumbra Perú S.A. (su subsidiaria) y la Empresa de Generación Eléctrica Machu Picchu
+S.A., cuyo laudo arbitral fue emitido el 08 de julio de 2021 (Cargo N° 4); (v) el inicio del
+proceso judicial de anulación parcial del laudo arbitral emitido el 08 de julio de 2021 en
+el proceso arbitral seguido por Cumbra Perú S.A. y la Empresa de Generación Eléctrica
+Machu Picchu S.A. (Cargo N° 5); (vi) el inicio de un proceso contencioso administrativo,
+al haber ingresado el 30 de setiembre de 2021 la demanda ante la Sala Especializada
+en lo Contencioso Administrativo Transitoria contra la SMV, tramitado en el Expediente
+Judicial N° 02231-2021-0-1801-SP-CA-01 (Cargo N° 6); y, (vii) el inicio de un proceso
+contencioso administrativo, al haber ingresado el 15 de octubre de 2021 la demanda
+ante la Sala Especializada en lo Contencioso Administrativo Transitoria contra la SMV,
+tramitad en el Expediente Judicial N° 02359-2021-0-1801-SP-CA-01 (Cargo N° 7);
+2.2
+
+Cargos
+
+4.
+Que, como resultado de dicha evaluación, mediante
+Oficio Nº 1416-2024-SMV/11.2 del 12 de abril de 2024 (en adelante, el Oficio de
+Cargos), se formularon cargos al Emisor por no haber cumplido con la presentación de:
+(i) La comunicación sobre la adenda al «Contrato de Emisión de Bonos
+Convertibles en Acciones de Aenza S.A.A.» suscrita el 12 de julio de 2021; la
+1 Mediante Decreto Supremo N° 020-2023-EF, publicado el 10 de febrero de 2023 en el Diario Oficial El
+
+Peruano se aprobó el Texto Único Ordenado de la Ley del Mercado de Valores, Decreto Legislativo N°
+861.
+
+2
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+cual debió ser comunicada como hecho de importancia tan pronto como el
+hecho ocurrió o tomó conocimiento del mismo, es decir el 12 de julio de 2021;
+no obstante, no ha sido presentada hasta la fecha (Cargo N° 1).
+(ii) La comunicación sobre la adenda al «Contrato de Emisión de Bonos
+Convertibles en Acciones de Aenza S.A.A.» suscrita el 24 de enero de 2022; la
+cual debió ser comunicada como hecho de importancia tan pronto como el
+hecho ocurrió o tomó conocimiento del mismo, es decir el 24 de enero de 2022;
+no obstante, no ha sido presentada hasta la fecha (Cargo N° 2).
+(iii) La comunicación sobre el resultado final del proceso arbitral entre el Estado
+peruano y Empresa Concesionaria Chavimochic S.A.C, cuyo laudo arbitral fue
+notificado el 04 de octubre de 2022, según consta en la Nota 15 de las Notas
+de los estados financieros anuales consolidados auditados al 31 de diciembre
+de 2022 del Emisor (Expediente N° 2023026302); la cual debió ser comunicada
+como hecho de importancia tan pronto como el hecho ocurrió o tomó
+conocimiento del mismo, es decir el 04 de octubre de 2022; no obstante, no ha
+sido presentada hasta la fecha (Cargo N° 3).
+(iv) La comunicación sobre el resultado final del proceso arbitral seguido por
+Cumbra Perú S.A. (su subsidiaria) y la Empresa de Generación Eléctrica Machu
+Picchu S.A., cuyo laudo arbitral fue emitido el 08 de julio de 2021, según consta
+en la Memoria Anual correspondiente al ejercicio 2022 (Expediente N°
+2023022550); la cual debió ser comunicada como hecho de importancia tan
+pronto como el hecho ocurrió o tomó conocimiento del mismo; no obstante, no
+ha sido presentada hasta la fecha (Cargo N° 4).
+(v) La comunicación sobre el inicio del proceso judicial de anulación parcial del
+laudo arbitral emitido el 08 de julio de 2021 en el proceso arbitral seguido por
+Cumbra Perú S.A. y la Empresa de Generación Eléctrica Machu Picchu S.A.,
+al cual se hace referencia en el hecho de importancia del 25 de octubre de 2022
+(Expediente N° 2022042696); la cual debió ser comunicada como hecho de
+importancia tan pronto como el hecho ocurrió o tomó conocimiento del mismo;
+no obstante, no ha sido presentada hasta la fecha (Cargo N° 5).
+(vi) La comunicación sobre el inicio de un proceso contencioso administrativo, al
+haber ingresado el 30 de setiembre de 2021 la demanda ante la Sala
+Especializada en lo Contencioso Administrativo Transitoria contra la SMV
+(Expediente Judicial N° 02231-2021-0-1801-SP-CA-01); la cual debió ser
+comunicada como hecho de importancia tan pronto como el hecho ocurrió o
+tomó conocimiento del mismo, es decir el 30 de setiembre de 2021; no
+obstante, no ha sido presentada hasta la fecha (Cargo N° 6).
+(vii) La comunicación sobre el inicio de un proceso contencioso administrativo, al
+haber ingresado el 15 de octubre de 2021 la demanda ante la Sala
+Especializada en lo Contencioso Administrativo Transitoria contra la SMV
+(Expediente Judicial N° 02359-2021-0-1801-SP-CA-01); la cual debió ser
+comunicada como hecho de importancia tan pronto como el hecho ocurrió o
+tomó conocimiento del mismo, es decir el 15 de octubre de 2021; no obstante,
+no ha sido presentada hasta la fecha (Cargo N° 7).
+5.
+Que, las omisiones en la presentación de hechos de
+importancia antes descritas, se encuentran tipificadas como infracciones en el inciso
+
+3
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+2.102 del numeral 2 del Anexo I del Reglamento de Sanciones;
+2.3
+
+Descargos y alegatos
+
+6.
+Que, mediante escrito del 13 de mayo de 2024, el
+Emisor presentó sus descargos respecto de las imputaciones formuladas en su contra,
+por no presentar hechos de importancia;
+7.
+Que, a continuación se transcriben de manera
+resumida los descargos presentados por el Emisor sobre los cargos imputados:
+“1.1. Primer Cargo
+(…)
+En primer lugar, debemos aclarar que la emisión de los bonos convertibles en
+acciones bajo el Contrato de Emisión (los “Bonos Convertibles”) se realizó
+mediante una oferta privada. En ese sentido, debe tenerse en cuenta lo
+siguiente:
+a) La oferta privada de los bonos convertibles no requiere ser inscrita en el
+Registro Público del Mercado de Valores de la SMV (“RPMV”) y los documentos
+de la oferta, tal como el contrato de emisión, no requieren hacerse públicos como
+si se tratara de una oferta pública.
+b) En ese sentido, no resulta de aplicación a las ofertas privadas de valores las
+disposiciones del Reglamento de Oferta Pública Primera y de Venta de Valores
+Mobiliarios, aprobado por Resolución CONASEV Nº 00141-1998 (el “ROPP”);
+(…).
+Conforme a lo antes indicado, AENZA cumplió con comunicar oportunamente,
+como hecho de importancia, toda la información requerida por el Reglamento de
+HDI para las ofertas privadas de valores. Es decir, los principales términos y
+condiciones de la oferta privada de los Bonos Convertibles, así como el resultado
+de la colocación, de acuerdo a lo establecido en el Anexo 1 del Reglamento de
+HDI.
+Cabe señalar que cuando el literal 21 del Anexo 1 del Reglamento de HDI hace
+referencia a las condiciones de la emisión y/o venta, ello en ningún caso existe
+una obligación de comunicar como hecho de importancia todas las cláusulas del
+contrato de emisión. Esto es así, incluso en el caso de ofertas públicas en que
+este requerimiento se cumple mediante la publicación del aviso de oferta.
+En ese sentido, corresponde analizar si la Primera Adenda contiene información
+que califique como “hecho de importancia” bajo la definición del Reglamento de
+HDI. Al respecto, la Primera Adenda, tal como consta en el Anexo 1 de este
+escrito de Descargos, modifica los siguientes términos del Contrato de Emisión:
+(a) Se incluyó en el listado de gravámenes permitidos a la “garantía
+corporativa emitida por el Emisor en respaldo de obligaciones de GyM (ahora
+Cumbra Perú s.a.) a favor de Andritz Hydro GmbH, Andritz Hydro S.r.L.
+
+2
+
+El inciso 2.10. del numeral 2 del Anexo I del Reglamento de Sanciones señala que constituye infracción
+grave: “No comunicar hechos de importancia o no presentar información financiera individual o
+consolidada auditada, los estados financieros intermedios individuales o consolidados, informe de
+gerencia o informe especial de auditoría y memorias anuales”. (Subrayado agregado).
+
+4
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Unipersonale, Andritz Hydro S.A. y/o cualquier otra empresa afiliada a dichas
+empresas hasta por el monto de US$18’000,000.00 (Dieciocho millones y
+00/100 Dólares)”. Dicha definición era utilizada en el Contrato de Emisión para
+limitar la restricción del Emisor, y otras empresas señaladas en el Contrato de
+Emisión, a otorgar garantías personales o reales sobre sus activos.
+(b) El Ratio de Endeudamiento Consolidado y la forma de medir el Ratio de
+Cobertura de Servicio de Deuda.
+(c) Modificaciones puntuales referidas al quórum y mayorías para adoptar
+determinados acuerdos en Asamblea de Obligacionistas destinadas a corregir
+errores de referencias.
+(d) Se precisó en las condiciones precedentes de la emisión el plazo en el que
+debía ocurrir la Emisión.
+Tal como puede apreciarse, dicha información no tiene la capacidad de influir
+significativamente en las decisiones de inversión de un inversionista sensato
+respecto de los valores del emisor en cuestión o, lo que es lo mismo, que tiene
+capacidad de influir significativamente en el precio o la liquidez del valor. Dichos
+ajustes no contravienen ni modifican los principales términos y condiciones de la
+emisión que fueron publicados como hecho de importancia el 13 de enero de
+2021. Las modificaciones realizadas son ajustes que importan estrictamente a
+los destinatarios de la oferta privada y no impactan en modo alguno en el valor,
+la liquidez o la cotización de las acciones de AENZA.
+No obstante lo anterior, considerando que la emisión privada de Bonos
+Convertibles implicaba la potencial conversión en acciones de AENZA, las
+cuales sí están registradas en el RPMV, precisamos que la Primera Adenda no
+modifica el monto de emisión y/o el número de Bonos Convertibles a emitir –
+información en función de la cual se realizó la suscripción preferente - ni tampoco
+modifica la regulación sobre el ejercicio de la opción de conversión contenida en
+la cláusula vigésima del Contrato de Emisión. En adición a ello, respecto a la
+regulación sobre aumento de capital producido por la conversión en acciones de
+los Bonos Convertibles, AENZA cumplió con realizar las comunicaciones como
+hecho de importancia correspondientes conforme al Reglamento de HDI, tal
+como consta de los hechos de importancia publicados el 28 de febrero de 2022
+y 31 de marzo de 2022.
+Conforme a lo expuesto precedentemente, la Primera Adenda al Contrato de
+Emisión no califica como hecho de importancia y por tanto AENZA no ha
+cometido infracción alguna por no haber publicado dicha adenda como hecho de
+importancia. En ese sentido, solicitamos el archivo de este extremo del
+procedimiento administrativo sancionador (“PAS”).
+1.2. Segundo Cargo
+(…)
+Tal como hemos indicado en nuestros descargos al Primer Cargo, no existe
+disposición normativa alguna que califique como hecho de importancia per se a
+las adendas de contratos de emisión de valores de oferta privada, ni existe la
+obligación de remitir a la SMV copia de las adendas una vez formalizadas.
+Como señalamos en nuestros descargos al Primer Cargo, AENZA cumplió con
+comunicar como hechos de importancia la información de la oferta que, conforme
+
+5
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+al numeral 21 del Anexo 1 del Reglamento de HDI, debe ser reportada respecto
+de ofertas privadas. No obstante, no existe obligación alguna de comunicar
+hechos o eventos relacionados a ofertas privadas que se produzcan de manera
+posterior a la colocación de una oferta privadas, salvo por actos o hechos que
+por sus características y materialidad califiquen como hechos de importancia
+bajo el Reglamento de HDI.
+(…)
+Como puede apreciarse, todas las modificaciones realizadas al Contrato de
+Emisión en virtud de la Segunda Adenda están referidas al listado de los Bonos
+Convertibles por decisión de la Asamblea, lo cual ya era una posibilidad
+establecida en el Contrato de Emisión original. En ese sentido las modificaciones
+incorporadas por la Segunda Adenda no constituyen hechos de importancia en
+tanto que no tienen la capacidad de influir significativamente en el precio o la
+liquidez de los valores inscritos en el RPMV, es decir, en las acciones de AENZA.
+En adición a lo antes señalado, AENZA cumplió con comunicar oportunamente
+como hecho de importancia, el 25 de febrero de 2022, la emisión de la
+Resolución de Intendencia General SMV N° 016-2022-SMV/11.1 que dispuso el
+listado de los Bonos Convertibles. Conforme a lo expuesto precedentemente, la
+Segunda Adenda al Contrato de Emisión no califica como hecho de importancia
+y por tanto AENZA no ha cometido infracción alguna por no haber publicado
+dicha adenda como hecho de importancia. En ese sentido, solicitamos el archivo
+de esta imputación
+(…)
+1.3. Tercer Cargo
+(…)
+Sin embargo, en el caso del presente proceso arbitral, el resultado del mismo no
+tenía la capacidad de afectar significativamente al patrimonio o los negocios y
+actividades de AENZA, ni mucho menos tenían la capacidad de influir
+significativamente en el precio o liquidez de los valores de AENZA, por las
+siguientes razones:
+(i) Chavimochic no era una empresa subsidiaria o que forme parte del grupo
+económico de AENZA.
+(ii) AENZA tenía una inversión en Chavimochic, tal como se puede apreciar de
+los Estados Financieros Auditados Consolidados cerrados al 31 de diciembre de
+2022 (los “Estados Financieros Consolidados 2022”), que se adjuntan como
+Anexo 3 de este escrito.
+(iii) (…) Conforme a lo antes expuesto, en primer término, Chavimochic no
+formaba parte del grupo económico del Emisor por lo que AENZA no tenía la
+obligación de reportar como hechos de importancia la información sobre los
+procesos judiciales, arbitrales o administrativos iniciados contra dicha empresa.
+(…) Este análisis, sobre procesos arbitrales, corresponde realizarse
+considerando como parámetro lo señalado en el numeral 33 del Anexo 1 del
+Reglamento de HDI. Es decir, si el resultado del proceso arbitral tenía la
+capacidad de afectar significativamente al patrimonio o los negocios y
+actividades del Emisor
+
+6
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+(v) Al respecto, la nota 14 (A) (ii) de los Estados Financieros Consolidados 2022
+señala que, en virtud del resultado final del proceso arbitral mediante el
+consentimiento del Laudo Arbitral Chavimochic, se produjeron los siguientes
+impactos en AENZA: (a) se generó un deterioro en la inversión de AENZA por
+S/14.5 millones; y (b) se generó la obligación de AENZA de asumir un total de
+US$7.5 millones respecto de la ejecución parcial de la fianza de Fiel
+Cumplimiento de la Concesionaria.
+(…)
+(vi) Conforme a los Estados Financieros Consolidados 2022, al 31 de diciembre
+de 2022, el total de pasivos consolidados de AENZA ascendía a
+S/4,688,432,000.00 y el total de los activos consolidados ascendía a
+S/5,921,280,000.00. En ese sentido, el deterioro en la inversión
+(S/14’500,000.00) por la terminación anticipada del Contrato de Concesión,
+determinada en el Laudo Arbitral Chavimochic, representaba al 31 de diciembre
+de 2022 únicamente el 0.3% de los pasivos consolidados, y el 0.24% de los
+activos consolidados. Asimismo, si el análisis se efectuara en función de los
+Estados Financieros Auditados Separados de AENZA al 31 de diciembre de
+2022 (los “Estados Financieros Separados 2022” adjuntos como Anexo 4), el
+deterioro de la inversión representaba a dicha fecha, únicamente el 1.15% de los
+pasivos individuales (los pasivos totales ascendían a S/1,264,202,000) y el
+0.62% de los activos individuales (los activos totales ascendían a
+S/2,326,784,000).
+(…)
+(vii) Es claro que el monto de la ejecución de la Garantía de Fiel Cumplimiento
+que le correspondía asumir a AENZA, al 31 de diciembre de 2023, ascendente
+a US$8.9 millones equivalente a S/32.1 millones; no era material para el
+patrimonio de AENZA
+Como se puede apreciar, el impacto del resultado final del proceso arbitral en
+AENZA era totalmente inmaterial. Los montos derivados del Laudo Arbitral
+Chavimochic que afectaron a AENZA no representaban impactos significativos
+en los Estados Financieros de AENZA, sino que, por el contrario, eran mínimos.
+Por tanto, la información de la conclusión del proceso arbitral no tenía la
+capacidad de afectar significativamente el patrimonio o los negocios y
+actividades de AENZA, ni mucho menos tenían la capacidad de influir
+significativamente en el precio o liquidez de los valores de AENZA.
+1.4. Cuarto Cargo
+Como acreditaremos en esta sección, el impacto del resultado final del proceso
+arbitral no tuvo un impacto significativo en el patrimonio o los negocios y
+actividades de AENZA, ni mucho menos tenían la capacidad de influir
+significativamente en el precio o liquidez de los valores de AENZA.
+(…) La emisión del Laudo Arbitral EGEMSA no era información material, es decir,
+no constituía información que tuviera la capacidad de influir significativamente en
+el precio o la liquidez de los valores de AENZA. Ello, conforme a las siguientes
+razones:
+(iv) Tal como se comunicó en el hecho de importancia del 25 de octubre de 2022,
+la declaración de la validez del Laudo Arbitral EGEMSA generó una provisión
+
+7
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+contable en los estados financieros de Cumbra por US$11.2 millones. Ahora
+bien, ¿cómo afectó dicha provisión al patrimonio de AENZA?
+Conforme a los Estados Financieros Consolidados 2022, la provisión ascendía
+al 25 de octubre de 2022 a S/44,800,000.00 aproximadamente (considerando
+como tipo de cambio: S/4.00, vigente a dicha fecha).
+(…)
+(ix) Conforme a los Estados Financieros Consolidados 2022, al 31 de diciembre
+de 2022, el total de pasivos de AENZA consolidados ascendía a S/4,575,274,000
+y el total de los activos consolidados ascendía a S/5,921,280,000.00. En ese
+sentido, la provisión (S/44’800,000.00 aprox.), representaba al 31 de diciembre
+de 2022 únicamente el 0.9% de los pasivos consolidados, y el 0.76% de los
+activos consolidados. Asimismo, si el análisis se efectuara en función de los
+Estados Financieros trimestrales no auditados consolidados de AENZA del
+cuarto trimestre del 2022 (los “Estados Financieros Trimestrales IV- 2022”
+adjuntos como Anexo 7), la provisión representaba a dicha fecha, únicamente el
+0.98% de los pasivos (los pasivos totales ascendían a S/4,587,997,000) y el
+0.76% de los activos (los activos totales ascendían a S/5,900,572,000).
+(x) Como se puede apreciar, el impacto del resultado final del proceso arbitral en
+AENZA era totalmente inmaterial. Los montos derivados del Laudo Arbitral
+EGEMSA que afectaron a AENZA no representaban impactos significativos en
+los Estados Financieros de AENZA, por el contrario, eran mínimos. Por tanto, la
+información de la conclusión del proceso arbitral no tenía la capacidad de afectar
+el patrimonio o los negocios y actividades de AENZA, ni mucho menos tenían la
+capacidad de influir significativamente en el precio o liquidez de los valores de
+AENZA.
+(xi) En ese sentido el resultado final del proceso arbitral entre el Cumbra y
+EGEMSA no calificaba respecto de AENZA como hecho de importancia y por
+tanto AENZA no ha cometido infracción alguna por no haber publicado dicha
+información como hecho de importancia.
+1.5. Quinto Cargo
+(…)
+Tal como en el cargo precedente, el inicio del referido proceso judicial no
+constituía información que tuviera la capacidad de influir significativamente en el
+precio o la liquidez de los valores de AENZA. Esto es así, ya que tal como hemos
+visto en el Cuarto Cargo, el resultado final de la controversia entre Cumbra y
+EGEMSA no tuvo impacto significativo en el patrimonio o los negocios y
+actividades de AENZA.
+(…)
+En ese sentido el resultado final del proceso arbitral seguido entre Cumbra y
+EGEMSA; y el inicio del proceso judicial de anulación parcial del Laudo Arbitral
+EGEMSA no calificaba respecto de AENZA como un hecho de importancia y por
+tanto AENZA no ha cometido infracción alguna por no haber publicado dicha
+información como hecho de importancia. En esa línea, solicitamos el archivo de
+ambas imputaciones.
+1.6. Sexto y Sétimo Cargo
+
+8
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+La presentación de las Demandas no calificaba como hecho de importancia y
+por tanto AENZA no ha cometido infracción alguna por no haber publicado dicha
+información como hecho de importancia, por las siguientes razones:
+(ii) La Primera Demanda tiene como pretensión declarar la nulidad de la
+Resolución de Superintendente N° 064-2021-SMV/02 de fecha 30 de junio de
+2021 que confirmó la Resolución de Superintendencia Adjunta SMV N° 2092018-SMV/11 de fecha 30 de noviembre de 2018, mediante la cual, la SMV
+concluyó que AENZA había incurrido en la infracción de presentar información
+inexacta en sus Estados Financieros Trimestrales Consolidados al 31 de
+diciembre de 2016 y la sancionó con una multa de 300 UIT (en total, S/
+1’215,000.00).
+En ese sentido, el monto correspondiente a este proceso ascendería a
+S/1’215,000.00, el cual corresponde al monto de la multa impugnada. Al
+respecto, dicho monto es manifiestamente inmaterial considerando el patrimonio
+de AENZA. El proceso iniciado en virtud de la Primera Demanda no tiene la
+capacidad afectar al patrimonio o los negocios y actividades del Emisor. En ese
+sentido, el inicio del presente proceso judicial no constituye hecho de
+importancia.
+(iii) Respecto del Sétimo Cargo, debemos señalar que AENZA no forma parte
+del proceso judicial bajo el Expediente Judicial N° 02570-2021-0-1801-SP-CA01 que menciona el Oficio de Cargos. Sobre dicho expediente recae un proceso
+contencioso administrativo ajeno a AENZA y la SMV. No obstante, entendemos
+que el Oficio de Cargos se refiere a la demanda contencioso administrativa
+iniciada por AENZA mediante la presentación de la demanda correspondiente el
+15 de octubre de 2021. La Segunda Demanda tiene como pretensión declarar la
+nulidad de la Resolución de Superintendencia Adjunta SMV N° 038-2021SMV/11 del 29 de abril de 2021 mediante la cual la SMV declaró que AENZA
+había incurrido en una infracción muy grave al haber presentado información
+inexacta en los estados financieros intermedios consolidados al 31 de diciembre
+de 2016, y la multó con 200 UIT (S/810,000.00). Mediante Resolución de
+Superintendente Nº 068-2021-SMV/02, se declaró improcedente el recurso de
+apelación presentado por AENZA contra la Resolución de Superintendencia
+Adjunta SMV N° 038-2021-SMV/11, agotándose así la vía administrativa. En ese
+sentido, el monto correspondiente a este proceso ascendería a S/810,000.00, el
+cual corresponde al monto de la multa impugnada. Al respecto, dicho monto es
+manifiestamente inmaterial considerando el patrimonio de AENZA. El proceso
+iniciado en virtud de la Segunda Demanda no tiene la capacidad afectar al
+patrimonio o los negocios y actividades del Emisor. En ese sentido, el inicio del
+presente proceso judicial no constituye hecho de importancia.
+Sobre la base de lo anterior, hacemos notar al órgano instructor que carece de
+sustento recomendar la imposición de sanciones por las imputaciones realizadas
+en el PAS. En caso no se archiven las referidas imputaciones, en el presente
+caso se estará configurando una vulneración a diversos principios que rigen la
+actividad de las autoridades administrativas. Así, por ejemplo, el Principio de
+Tipicidad, previsto en el numeral 44, artículo 248° de la LPAG, establece que
+solo son conductas sancionables aquellas previstas con precisión indubitable en
+normas con rango de ley y que calzan en la conducta del administrado”.
+8.
+
+Que, mediante Decreto Supremo N° 004-2019-JUS,
+
+9
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+se aprobó el Texto Único Ordenado de la Ley del Procedimiento Administrativo General,
+Ley N° 27444 (en adelante, TUO de la LPAG), que contiene normas comunes para las
+actuaciones de la función administrativa del Estado y regula todos los procedimientos
+administrativos desarrollados en las entidades, incluyendo los procedimientos
+especiales. Asimismo, el numeral 3) del artículo 248 del TUO de la LPAG, señala los
+criterios referentes a la graduación de la sanción: (a) El beneficio ilícito resultante por la
+comisión de la infracción, (b) La probabilidad de detección de la infracción, (c) La
+gravedad del daño al interés público y/o bien jurídico protegido, (d) EI perjuicio
+económico causado, (e) La reincidencia por la comisión de la misma infracción dentro
+del plazo de un (1) año desde que quedó firme la resolución que sancionó la primera
+infracción, (f) Las circunstancias de la comisión de la infracción, y (g) La existencia o no
+de intencionalidad en la conducta del infractor;
+9.
+Que, los cargos formulados y los criterios referentes
+a la graduación de la sanción han sido materia de evaluación en el Informe, el cual ha
+sido puesto en conocimiento de la SASCM;
+10. Que, en observancia de lo dispuesto por el numeral
+5 del artículo 255 del TUO de la LPAG, mediante Oficio N° 4293-2024-SMV/11 del 24
+de setiembre de 2024, se remitió al Emisor el Informe, para que este formule sus
+alegaciones dentro del plazo de cinco (05) días hábiles. En atención al referido oficio,
+mediante escrito del 27 de setiembre de 2024, el Emisor solicitó una ampliación de cinco
+(05) días hábiles adicionales. Dicha solicitud mediante Oficio N° 4359-2024-SMV/11 del
+27 de setiembre de 2024, fue atendida por esta Superintendencia Adjunta, quién le
+otorgó cinco (05) días hábiles adicionales al plazo señalado en el Oficio N° 4293-2024SMV/11, para que el Emisor presente sus alegatos;
+11. Que, mediante escrito del 11 de octubre de 2024, el
+Emisor presentó sus alegatos al Informe, y solicitó hacer el uso de la palabra para
+exponer sus argumentos;
+12. Que, a continuación se transcriben de manera
+resumida los alegatos presentados por el Emisor sobre el Informe:
+“RECONOCIMIENTO DE RESPONSABILIDAD
+En línea con lo establecido en el literal (a) del artículo 26 del Reglamento de
+Sanciones, declaramos voluntariamente, y de manera expresa, que
+reconocemos la comisión de las infracciones imputadas por el Cuarto,
+Quinto, Sexto y Séptimo Cargo.
+El presente reconocimiento de responsabilidad respecto a las infracciones
+imputadas bajo el Cuarto, Quinto, Sexto y Séptimo Cargo se efectúa de forma
+precisa, concisa, clara, expresa e incondicional.
+(…)
+En ese sentido, dado que el reconocimiento de AENZA se ha realizado antes de
+la fecha de vencimiento para la presentación de descargos al Informe,
+solicitamos a la Superintendencia Adjunta que aplique la reducción de 30% al
+monto de la multa que corresponda imponerse, de conformidad con la normativa
+aplicable.
+(…)
+3.1. Primer Cargo:
+
+10
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+(…)
+Conforme indicamos en nuestro escrito de descargos de fecha 13 de mayo
+de 2024, la emisión de los bonos convertibles en acciones bajo el Contrato
+de Emisión (los “Bonos Convertibles”) se realizó mediante una oferta
+privada. En ese sentido, (i) los documentos de la oferta, tal como el contrato
+de emisión, no requieren registrarse en el Registro Público del Mercado de
+Valores (“RPMV”) de la SMV, ni hacerse públicos como si se tratara de una
+oferta pública; y (ii) no le resultaba aplicable las disposiciones del
+Reglamento de Oferta Pública Primaria y de Venta de Valores Mobiliarios,
+aprobado por Resolución CONASEV Nº 00141-1998 (el “ROPP”); que,
+entre otras disposiciones, establece en su artículo 24, literal h), la
+obligación de remitir a la SMV y a la BVL, las modificaciones de las
+condiciones de la emisión o venta, dentro de los tres (3) días siguientes de
+acordada.
+(…)AENZA comunicó oportunamente los hechos de importancia
+vinculados a la oferta de los Bonos Convertibles conforme al detalle
+indicado en nuestro escrito de descargos de fecha 13 de mayo de 2024
+(…)
+Conforme explicamos a continuación, dichas modificaciones no califican
+como hechos de importancia.
+(a) En primer lugar, de acuerdo al Informe, la inclusión en el listado de
+gravámenes permitidos a la garantía corporativa emitida por el Emisor
+en respaldo de obligaciones de GyM (ahora Cumbra Perú s.a.) a favor
+de Andritz Hydro GmbH, Andritz Hydro S.r.L. Unipersonale, Andritz
+Hydro S.A. y/o cualquier otra empresa afiliada a dichas empresas hasta
+por el monto de US$18’000,000.00 (Dieciocho millones y 00/100
+Dólares), habría flexibilizado la posibilidad de otorgar garantías
+específicas para empresas vinculadas al grupo económico hasta por el
+20% del valor de la emisión.
+Al respecto, dicha definición era utilizada en el Contrato de Emisión en
+relación a la restricción aplicable a AENZA como emisor de los Bonos
+Convertibles, y otras empresas señaladas en el Contrato de Emisión, a
+otorgar garantías personales o reales sobre sus activos en el marco de
+las operaciones habituales que desarrollan las empresas de su grupo
+económico. En ese sentido, no estuvo referido, como de forma errónea
+señala el Informe, a las garantías otorgadas en el marco del Contrato
+de Emisión y no tuvo efecto alguno en los derechos que ostentan los
+titulares de los Bonos Convertibles en relación a la conversión de los
+bonos en acciones de AENZA. La restricción está referida a la
+posibilidad de que AENZA otorgue garantías en el marco de las
+operaciones habituales que desarrollan las empresas de su grupo
+económico.
+Es así que, la modificación en el listado de gravámenes permitidos
+establecido en el Contrato de Emisión no determinaba per se un hecho
+de importancia. Al respecto, debemos señalar que el Oficio de Cargo
+imputa a AENZA haber incurrido en la infracción establecida en el
+numeral 2.10 del inciso 2 del Anexo I del Reglamento de Sanciones.
+Esto es, no haber comunicado como hecho de importancia, la
+
+11
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+“información sobre las emisiones de valores por oferta pública o privada
+dentro o fuera del país, incluyendo participación en programas de
+Recibo de Depósito Americano, detallando, entre otros, el aviso de
+oferta y/o las condiciones de la emisión y/o venta, así como el resultado
+de la colocación, especificando el número y monto total de valores
+colocados o vendidos”.
+Sobre este punto, consideramos que lo señalado en el Informe no
+estaría cumpliendo con lo establecido en el Reglamento de HDI, por
+las siguientes consideraciones: (i) el Informe no analiza la relevancia y
+la materialidad que pudiera tener en la decisión de inversión de un
+accionista de AENZA la modificación del listado de gravámenes
+permitidos de la empresa, requisito esencial para que se configure la
+obligación de informar un hecho de importancia; y (ii) en línea con lo
+expuesto, más que determinar la relevancia del acuerdo, el Informe se
+estaría basando en una interpretación – bajo nuestro entendimiento
+equivocada – de que en aplicación del literal 21 del Anexo 1 del RDI se
+requiere informar todas las condiciones de la oferta privada de bonos.
+Por otro lado, el Informe señala que AENZA comunicó mediante hecho
+de importancia del 13 de enero de 2021 que en Sesión de Directorio de
+esa fecha se aprobaron los términos y condiciones específicos de la
+emisión de los Bonos Convertibles a ser colocados por oferta privada
+(Expediente N° 2021001416), entre los cuales, se habría incluido
+expresamente en el numeral 17 del Anexo 01 a las garantías
+enumerando a los gravámenes permitidos. Sobre ello, debemos indicar
+que lo señalado por el Informe no es correcto ya que en el referido
+hecho de importancia (numeral 17 del Anexo 01) no se listaron los
+“gravámenes permitidos” (es decir, las garantías que AENZA podría
+otorgar en general), sino que se listaron las garantías que respaldaban
+las obligaciones garantizadas bajo los Bonos Convertibles, (…)
+(b) En segundo lugar, el Informe indica que se flexibilizaron parámetros
+para el cálculo del Ratio de Endeudamiento Consolidado al establecer
+un ratio mayor por periodo y el Ratio de Cobertura de Servicio de
+Deuda al determinar más supuestos de excepción para su aplicación.
+Tal y como hemos expresado anteriormente, las restricciones
+contractuales establecidas en el Contrato de Emisión como los ratios
+financieros son disposiciones que son relevantes únicamente frente a
+los acreedores titulares de los Bonos Convertibles, como todas las
+demás obligaciones o restricciones en los contratos de financiamiento
+o de emisión de obligaciones de un emisor. Se trata de obligaciones
+financieras que AENZA ha asumido en su calidad de emisor de los
+bonos.
+Tal como lo señalamos previamente, la modificación de los ratios
+mediante la Primera Adenda no determinaba per se un hecho de
+importancia. El Oficio de Cargo imputa a AENZA haber incurrido en la
+infracción establecida en el numeral 2.10 del inciso 2 del Anexo I del
+Reglamento de Sanciones. Esto es, no haber comunicado como hecho
+de importancia, la “información sobre las emisiones de valores por
+oferta pública o privada dentro o fuera del país, incluyendo participación
+
+12
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+en programas de Recibo de Depósito Americano, detallando, entre
+otros, el aviso de oferta y/o las condiciones de la emisión y/o venta, así
+como el resultado de la colocación, especificando el número y monto
+total de valores colocados o vendidos”. No se nos imputa haber omitido
+comunicar como hecho de importancia la realización de determinadas
+operaciones de financiamiento o préstamos.
+Tal como puede apreciarse, la Primera Adenda no debía ser
+comunicada como hecho de importancia en tanto que no tiene la
+capacidad de influir significativamente en las decisiones de inversión
+de un inversionista sensato respecto de los valores del emisor en
+cuestión o, lo que es lo mismo, que tiene capacidad de influir
+significativamente en el precio o la liquidez del valor registrado en el
+RPMV. Dichos ajustes no contravienen ni modifican los principales
+términos y condiciones de la emisión en lo que se refiere a la
+conversión de los bonos en acciones. Las modificaciones realizadas
+son ajustes que importan estrictamente a los destinatarios de la oferta
+privada y no impactan en modo alguno en el valor, la liquidez o la
+cotización de las acciones de AENZA. (…)
+3.2. Segundo Cargo:
+(…)
+Tal como indicamos en nuestro escrito de descargos del 13 de mayo de
+2024, la Segunda Adenda fue suscrita con posterioridad a la colocación
+privada de los Bonos Convertibles y en virtud del acuerdo de la Asamblea
+General de Bonistas de fecha 20 de enero de 2022 (la “Asamblea”). La
+Segunda Adenda tenía por objeto regular la posibilidad de listar los Bonos
+Convertibles para su negociación secundaria en el RPMV y en el RBVL en
+ejecución del acuerdo de la Asamblea antes indicado. No obstante, en el
+numeral 4.30 de la versión original del Contrato de Emisión ya existía la
+posibilidad de que los bonistas acuerden listar los Bonos Convertibles.
+Al respecto, el Informe indica que considerando que las “modificaciones
+incorporadas en la Segunda Adenda tuvieron como propósito principal
+ajustar lo necesario del Contrato de Emisión original para posibilitar la
+inscripción de los Bonos Convertibles del Emisor en el RPMV y el Registro
+de Valores de la Bolsa de Valores de Lima”, y que “la relevancia o
+materialidad de la información contenida en la Segunda Adenda es
+incuestionable, considerando que la inscripción de un valor en el RPMV
+genera un conjunto de derechos y obligaciones jurídicas que garantizan la
+trasparencia en el mercado y la protección de los inversionistas”.
+Asimismo, el Informe señala que “En lo que respecta a la afirmación del
+Emisor sobre que en el Contrato de Emisión original ya existía la posibilidad
+de que los bonos convertibles, esta Intendencia ha verificado no es
+correcta” y para ello, cita el numeral 4.9 del Contrato de Emisión.
+Al respecto, debemos señalar que, el Informe omite expresamente nuestro
+argumento del escrito de descargos de fecha 13 de mayo de 2024 respecto
+a que en la versión original del Contrato de Emisión ya existía la posibilidad
+de que los bonistas acuerden listar los Bonos Convertibles, según lo
+dispuesto en su numeral 4.30 de la Cláusula Cuarta.
+
+13
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+(…) las modificaciones tuvieron como finalidad aclarar un supuesto de
+hecho ya previsto en el Contrato de Emisión original, como es la inscripción
+de los Bonos Convertibles en el RPMV y el RBVL. En ese sentido las
+modificaciones incorporadas por la Segunda Adenda no constituyen
+hechos de importancia en tanto que no tienen la capacidad de influir
+significativamente en el precio o la liquidez de los valores inscritos en el
+RPMV, es decir, en las acciones de AENZA.
+Asimismo, cabe señalar que el 25 de febrero de 2022, AENZA comunicó
+como hecho de importancia que fue notificada con la Resolución de
+Intendencia General No. 016-2022-SMV mediante la cual se dispuso la
+inscripción de los Bonos Convertibles en el RPMV. (…)
+3.3. Tercer Cargo:
+(…)
+Como puede apreciarse, el impacto no es ni cercano al 3% al que se refiere
+el Informe. En ese sentido, el impacto del resultado final del proceso arbitral
+en AENZA era totalmente inmaterial. Los montos derivados del Laudo
+Arbitral Chavimochic que afectaron a AENZA no representaban impactos
+significativos en los Estados Financieros de AENZA, sino que, por el
+contrario, eran mínimos. Por tanto, la información de la conclusión del
+proceso arbitral no tenía la capacidad de afectar significativamente el
+patrimonio o los negocios y actividades de AENZA, ni mucho menos tenían
+la capacidad de influir significativamente en el precio o liquidez de los
+valores de AENZA.
+(…) En efecto el laudo arbitral determinó que el Estado incumplió con
+entregar los terrenos en los que se realizarían las obras. Finalmente, el
+resultado del proceso arbitral dio lugar a la obligación del Estado de
+desembolsar US$25´307,438.70 por las obras, bienes y gastos (monto que
+debía ajustarse considerando la ejecución de la carta fianza).
+En ese sentido, al momento de emitirse el laudo en octubre de 2022, la
+situación del proyecto ya era ampliamente conocida en el mercado. Tal es
+así que, una vez hecho público el laudo en medios de comunicación1 (el
+13 de octubre de 2022), este no tuvo impacto alguno en el precio o liquidez
+de las acciones de AENZA. Como puede apreciarse de la información
+publicada
+en
+la
+página
+web
+de
+la
+BVL
+(https://www.bvl.com.pe/emisores/detalle?companyCode=73658#historico
+-de-cotizaciones) que se expone a continuación, el precio de las acciones
+de AENZA se mantuvo estable respecto de la cotización de los días previos
+e incluso subió hacia finales del mes de octubre de 2022.
+En ese sentido, queda demostrado que, considerando aspectos
+cuantitativos y cualitativos, la información de la conclusión del proceso
+arbitral no tenía la capacidad de afectar significativamente el patrimonio o
+los negocios y actividades de AENZA, ni mucho menos tenían la capacidad
+de influir significativamente en el precio o liquidez de los valores de
+AENZA.”
+13. Que, asimismo, en los alegatos presentados por el
+Emisor sobre el Informe, el Emisor desarrolla los criterios de gradualidad de sanción, los
+cuales serán evaluados al momento de la determinación de la sanción;
+
+14
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+14. Que, atendiendo la solicitud por parte del Emisor
+para uso de la palabra con la finalidad de exponer sus argumentos, mediante Oficio N°
+4953-2024-SMV/11 del 04 de noviembre de 2024, se programó el uso de la palabra para
+el 12 de noviembre de 2024;
+15. Que, mediante escrito del 07 de noviembre de 2024,
+el Emisor apersonó a sus representantes para el uso de la palabra;
+16. Que, mediante Oficio N° 5083-2024-SMV/11 del 08
+de noviembre de 2024, se reprogramó el uso de la palabra para el 21 de noviembre de
+2024;
+17. Que, mediante Oficio N° 5257-2024-SMV/11 del 20
+de noviembre de 2024, se reprogramó el uso de la palabra para el día 26 de noviembre
+de 2024;
+18. Que, mediante escrito del 22 de noviembre de 2024,
+el Emisor solicitó la reprogramación del uso de la palabra;
+19. Que, mediante Oficio N° 5346-2024-SMV/11 del 25
+de noviembre de 2024, se reprogramó el uso de la palabra para el día 28 de noviembre
+de 2024 a las 3:00 p.m.;
+20. Que, el 28 de noviembre de 2024 en las oficinas de
+la SMV, se llevó a cabo el uso de la palabra por parte de los representantes del Emisor
+para que pudieran exponer sus argumentos respecto de los cargos imputados, conforme
+consta en el ACTA CONTANCIA SOBRE EL EJERCICIO DEL USO DE LA PALABRA
+EN PROCEDIMIENTO ADMINISTRATIVO SANCIONADOR EXPEDIENTE N°
+2024015106 que obra en el expediente PAS ante esta Superintendencia Adjunta. Los
+argumentos presentados por el Emisor reiteran los fundamentos contenidos en su
+escrito de alegatos;
+21. Que, mediante escrito del 03 de diciembre de 2024,
+el Emisor adjuntó la presentación multimedia utilizada durante el uso de la palabra del
+28 de noviembre de 2024;
+III.
+
+CUESTIONES A DETERMINAR
+22.
+
+Que, en el presente PAS corresponde determinar lo
+
+siguiente:
+(i)
+
+Si el Emisor incurrió o no en las infracciones señaladas en el Oficio de Cargos e
+Informe;
+
+(ii)
+
+Si corresponde o no imponer una sanción al Emisor;
+
+IV.
+
+ANÁLISIS
+
+4.1
+
+Normatividad aplicable
+
+23. Que, en lo que respecta a la comunicación de
+hechos de importancia, el artículo 30 del TUO de la LMV señala que: “El registro de un
+determinado valor o programa de emisión acarrea para su emisor la obligación de
+informar a la SMV y, en su caso, a la bolsa respectiva o entidad responsable de la
+conducción del mecanismo centralizado, de los hechos de importancia, incluyendo las
+negociaciones en curso, sobre sí mismo, el valor y la oferta que de éste se haga, así
+como la de divulgar tales hechos en forma veraz, suficiente y oportuna. La información
+debe ser proporcionada a dichas instituciones y divulgada tan pronto como el hecho
+
+15
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+ocurra o el emisor tome conocimiento del mismo, según sea el caso”;
+24. Que, sobre el particular, el artículo 3 del Reglamento
+de Hechos de Importancia e Información Reservada, aprobado por Resolución SMV N°
+005-2014-SMV/01 (en adelante, Reglamento de Hechos de Importancia) señala que:
+“Hecho de importancia es cualquier acto, decisión, acuerdo, hecho, negociación en
+curso o información referida al emisor, a los valores de éste, o a sus negocios que
+tengan la capacidad de influir significativamente en: 3.1. La decisión de un inversionista
+sensato para comprar, vender o conservar un valor; o, 3.2. La liquidez, el precio o la
+cotización de los valores emitidos. Asimismo, comprende la información del grupo
+económico del Emisor que éste conozca o que razonablemente debía conocerla, y que
+tenga capacidad de influir significativamente en el Emisor o en sus valores, conforme a
+lo señalado en el presente Reglamento”;
+25. Que, de conformidad con lo establecido en el artículo
+4 del Reglamento de Hechos de Importancia para evaluar la capacidad de influencia
+significativa de la información y su posible calificación como hecho de importancia, el
+Emisor debe considerar la trascendencia del acto, acuerdo, hecho, negociación en
+curso, decisión o conjunto de circunstancias en su actividad, patrimonio, resultados,
+situación financiera o posición empresarial o comercial en general; o en sus valores o
+en la oferta de éstos; así como en el precio o la negociación de sus valores;
+26. Que igual forma, el artículo 6, numeral 6.1, del
+Reglamento de Hechos de Importancia establece como parte del deber de diligencia
+que les corresponde a los emisores de valores inscritos en el RPMV: “Asegurarse de
+que la información que comunique tenga la capacidad de influir significativamente, tal
+como se define en los artículos 3 y 4, y que sea veraz, clara, suficiente y oportuna, así
+como que la misma no se difunda a un grupo específico de inversionistas u otros grupos
+con interés en ella antes que esté a disposición de todo el público, a través de los medios
+establecidos en el presente Reglamento”;
+27. Que, en los numerales 21 y 33 del Anexo 1 que
+forma parte del Reglamento de Hechos de Importancia, se precisa que constituyen
+hechos de importancia lo siguiente:
+“21. Información sobre las emisiones de valores por oferta pública o privada
+dentro o fuera del país, incluyendo participación en programas de Recibo de
+Depósito Americano, detallando, entre otros, el aviso de oferta y/ o las
+condiciones de la emisión y/o venta, así como el resultado de la colocación,
+especificando el número y monto total de valores colocados o vendidos.
+(…)
+33. Inicio y resultado final de procesos judiciales o arbitrales y procedimientos
+administrativos que puedan afectar al patrimonio o los negocios y actividades del
+Emisor.
+(…)” ,
+28. Que, el numeral 9.1 del artículo 9 del Reglamento de
+Hechos de Importancia señala: “El Emisor debe informar su hecho de importancia tan
+pronto como tal hecho ocurra o el Emisor tome conocimiento del mismo, y en ningún
+caso más allá del día en que este haya ocurrido o haya sido conocido. (…)”;
+29. Que, las siete (07) infracciones se encuentran
+tipificadas en el inciso 2.10. del numeral 2 del Anexo I del Reglamento de Sanciones,
+
+16
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+que señala que constituye infracción grave: “No comunicar hechos de importancia o no
+presentar información financiera individual o consolidada auditada, los estados
+financieros intermedios individuales o consolidados, informe de gerencia o informe
+especial de auditoría y memorias anuales”. (Subrayado agregado);
+30. Que, de acuerdo con el artículo 34 del Reglamento
+de Sanciones dichas infracciones son sancionables con multa no menor de veinticinco
+(25) UIT y hasta cincuenta (50) UIT;
+4.2
+
+Evaluación del caso
+
+31. Que, en el expediente administrativo N°
+2023049772, que contiene la documentación del presente PAS, se aprecia que
+mediante Informe N° 012-2024-SMV/11.1 del 10 de enero de 2024 (Expediente Nº
+2022039438), la Intendencia General de Supervisión de Conductas (en adelante, IGSC)
+—órgano de la SMV que tiene dentro de sus funciones y facultades, la supervisión del
+cumplimiento de las normas aplicables a los emisores con valores inscritos en el
+Registro Público del Mercado de Valores (en adelante, RPMV), evaluando los indicios
+de posibles infracciones, y remite, para su consideración, los informes de indicios de
+infracción respectivos, a la IGCC—, remitió a la IGCC, el resultado de su evaluación, y
+específicamente lo referido al presente caso;
+32. Que, se debe tener presente que los procedimientos
+y formas legales con que la IGSC conduce su actividad de fiscalización y/o de
+supervisión y al concluirla con un informe de indicios de infracción, determinan que su
+pronunciamiento u opinión sobre un tema específico de supervisión —que inclusive
+hasta puede contener una decisión, como por ejemplo, la adopción de medidas
+correctivas—, sea un opinión sobre el fondo del asunto; debiendo precisarse que dicha
+opinión y el informe de indicios de infracción de la IGSC, no es vinculante para la IGCC,
+según se establece en el segundo párrafo del artículo 9 del Reglamento de Sanciones34;
+33. Que, de este modo se tiene que en la evaluación de
+los hechos relacionados con el presente PAS han intervenido y participado previamente
+a la emisión de la presente Resolución, otros dos (2) órganos de la SMV, funcionalmente
+3 En el artículo 245 del TUO de la LPAG se señala como formas o modos en que la actividad de fiscalización
+
+podría concluirse las siguientes: 1) Constancia de conformidad de la actividad desarrollada por el
+administrado; 2) Recomendación de mejoras o correcciones de la actividad desarrollada por el
+administrado; 3) La advertencia de la existencia de incumplimientos no susceptibles de ameritar la
+determinación de responsabilidades administrativas; 4) La recomendación del inicio de un procedimiento
+con el fin de determinar las responsabilidades administrativas que correspondan; 5) La adopción de
+medidas correctivas y 6) Otras formas según lo establezcan las leyes especiales.
+4 “Artículo 9.- INDAGACIONES PRELIMINARES COMO CONSECUENCIA DE ACCIONES DE
+SUPERVISIÓN
+(…)
+Cuando dichos órganos concluyen que existen indicios suficientes de posibles infracciones
+administrativas remiten los informes correspondientes a las Intendencias Generales de Cumplimiento, las
+que determinan si corresponde iniciar o no un procedimiento administrativo sancionador. De ser el caso,
+las Intendencias Generales de Cumplimiento podrán realizar inspecciones o investigaciones adicionales
+de los indicios reportados. En el caso de las posibles infracciones en el ámbito del Reglamento de la
+Actividad de Financiamiento Participativo Financiero y sus Sociedades Administradoras, las indagaciones
+preliminares son realizadas por la Intendencia General de Investigación e Innovación, dependencia que
+de existir indicios suficientes de posibles infracciones administrativas determinará si corresponde iniciar o
+no un procedimiento administrativo sancionador.
+(…)”.
+
+17
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+independientes entre sí y de este Despacho; primero la IGSC que en su oportunidad
+reportó los indicios de infracción y luego la IGCC que, como resultado de su evaluación,
+formuló el Oficio de Cargos y el Informe; y en este punto del PAS corresponde al
+Despacho de la SASCM emitir pronunciamiento conteniendo su decisión respecto a los
+cargos mencionados, siendo preciso indicar que por la naturaleza del mismo, tal como
+se ha señalado previamente, será una decisión de primera instancia administrativa;
+34. Que, de manera previa al análisis correspondiente,
+se debe señalar que la formulación de los presentes cargos se basó en la no
+comunicación de hechos de importancia;
+35. Que, el cumplimiento de las obligaciones relativas a
+la presentación oportuna de información periódica o eventual por parte de los emisores
+de valores inscritos en el RPMV es necesario para la transparencia y funcionamiento
+adecuado del mercado de valores, y en ese sentido la transparencia de la información
+es un bien jurídico protegido, debiéndose señalar que la inobservancia de dicha
+obligación lo perjudica o afecta;
+36. Que respecto a la evaluación de los descargos y
+alegatos presentados por el Emisor se procede a señalar lo siguiente:
+Primer Cargo
+De forma previa, es necesario precisar que se imputaron cargos, en virtud del
+numeral 2.10, inciso 2 del Anexo I del Reglamento de Sanciones, sustentados en
+que el Emisor no cumplió con comunicar como hecho de importancia la adenda al
+«Contrato de Emisión de Bonos Convertibles en Acciones de Aenza S.A.A.»
+suscrita el 12 de julio de 2021 (en adelante, Primera Adenda); la misma que debió
+ser comunicada de acuerdo con los cargos imputados como hecho de importancia
+tan pronto como ocurrió o se tuvo conocimiento de la misma, es decir, el 12 de
+julio de 2021; no obstante, no ha sido presentada hasta la fecha.
+En relación con este incumplimiento, el Emisor indica que la emisión de Bonos
+Convertibles en Acciones de Aenza S.A.A. (en adelante, Bonos Convertibles) se
+realizó mediante una oferta privada, por lo que no requiere ser inscrita en el RPMV,
+y los documentos de la oferta no necesitaban hacerse públicos, tal como el
+contrato de emisión o las modificaciones efectuadas al mismo, a diferencia de lo
+que ocurre en el caso de las ofertas públicas.
+Adicionalmente, señaló que cumplió con comunicar oportunamente los hechos de
+importancia relacionados con la oferta privada que, conforme al Reglamento de
+Hechos de Importancia, debían ser comunicados como tales y que, en lo que
+respecta a la Primera Adenda, esta no contenía información que calificará como
+hecho de importancia.
+En ese sentido, se debe señalar que se ha constatado que la Primera Adenda se
+refiere a condiciones que son intrínsecas y habituales en las operaciones de
+financiamiento, las que podrían ser igualmente pactadas en el contexto de
+financiamientos bancarios. De acuerdo a ello, las condiciones establecidas en la
+Primera Adenda, aunque relevantes para la gestión interna del Emisor, no
+afectaron el monto de emisión y/o el número de Bonos Convertibles a emitir, ni
+modificó la regulación sobre el ejercicio de la opción de conversión. Las
+modificaciones introducidas, son de interés solo a los destinatarios la oferta
+privada, no incidiendo dichas modificaciones en el valor, la liquidez o la cotización
+de las acciones del Emisor.
+
+18
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Asimismo, se observa que el Emisor cumplió con su obligación de publicar de
+manera oportuna como hecho de importancia el 13 de enero de 2021, los términos
+y condiciones de la oferta privada de bonos convertibles en acciones, así como
+los términos y condiciones para el ejercicio del derecho de suscripción preferente
+en el marco de dicha emisión.
+Finalmente, cabe precisar, que sin perjuicio que en el presente extremo se ha
+determinado que la información materia del presente cargo no requería ser
+informada como hecho de importancia, todo emisor de conformidad con el numeral
+21 del Anexo 1 del Reglamento de Hechos de Importancia, se encuentra obligado
+a informar lo siguiente: “21. Información sobre las emisiones de valores por oferta
+pública o privada dentro o fuera del país, incluyendo participación en programas
+de Recibo de Depósito Americano, detallando, entre otros, el aviso de oferta y/ o
+las condiciones de la emisión y/o venta, así como el resultado de la colocación,
+especificando el número y monto total de valores colocados o vendidos. (…).
+Teniendo presente lo señalado, se procede con el archivo del Primer Cargo, de
+acuerdo con lo señalado en el literal e) del artículo 175 del Reglamento de
+Sanciones.
+Segundo Cargo
+De forma previa, se debe precisar que se imputaron cargos, en virtud al numeral
+2.10, inciso 2 del Anexo I del Reglamento de Sanciones, sustentados en que el
+Emisor no cumplió con comunicar como hecho de importancia la adenda al
+«Contrato de Emisión de Bonos Convertibles en Acciones de Aenza S.A.A.»
+suscrita el 24 de enero de 2022 (en adelante, Segunda Adenda); la que debió ser
+comunicada como hecho de importancia tan pronto como el hecho ocurrió o tomó
+conocimiento del mismo, es decir el 24 de enero de 2022; no obstante, no ha sido
+presentada hasta la fecha.
+En relación a este incumplimiento, el Emisor en sus descargos indica, que no
+existe disposición normativa alguna que califique como hecho de importancia per
+se a las adendas de contratos de emisión de valores de oferta privada, ni existe la
+obligación de remitir a la SMV copia de las adendas una vez formalizadas.
+También señala que la Segunda Adenda tampoco contenía información que
+califique como hecho de importancia, en razón a que todas las modificaciones
+realizadas al «Contrato de Emisión de Bonos Convertibles en Acciones de Aenza
+S.A.A.» en virtud de la Segunda Adenda están referidas al listado de los Bonos
+Convertibles por decisión de la Asamblea, lo que era una posibilidad que ya se
+encontraba establecida en el Contrato de Emisión original.
+Sobre el particular, se ha constatado que la Segunda Adenda no modifica ningún
+término referido a la conversión de los bonos en acciones; y, por lo tanto, no
+contendría información que califique como hecho de importancia.
+Finalmente, cabe precisar, que sin perjuicio que en el presente extremo se ha
+determinado que la información materia del presente cargo no requería ser
+informada como hecho de importancia, todo emisor de conformidad con el numeral
+5 “Artículo 17.- FASE SANCIONADORA
+
+(…)
+e) La resolución final debe pronunciarse respecto de la comisión de la infracción, la aplicación de una
+sanción o la decisión de archivar el procedimiento. (…)”
+
+19
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+21 del Anexo 1 del Reglamento de Hechos de Importancia, se encuentra obligado
+a informar lo siguiente: “21. Información sobre las emisiones de valores por oferta
+pública o privada dentro o fuera del país, incluyendo participación en programas
+de Recibo de Depósito Americano, detallando, entre otros, el aviso de oferta y/ o
+las condiciones de la emisión y/o venta, así como el resultado de la colocación,
+especificando el número y monto total de valores colocados o vendidos. (…).
+Teniendo presente lo antes señalado, se procede con el archivo del Segundo
+Cargo, de acuerdo con lo señalado en el literal e) del artículo 17 del Reglamento
+de Sanciones.
+Tercer Cargo
+De forma previa, se debe precisar que se imputaron cargos en virtud al numeral
+2.10., inciso 2 del Anexo I del Reglamento de Sanciones, sustentados en que el
+Emisor no cumplió con comunicar como hecho de importancia el resultado final
+del proceso arbitral entre el Estado peruano y la empresa Concesionaria
+Chavimochic S.A.C., cuyo laudo arbitral fue notificado el 04 de octubre de 2022,
+según consta en la Nota 15 de las Notas de los estados financieros anuales
+consolidados auditados al 31 de diciembre de 2022 del Emisor (Expediente N°
+2023026302); la cual debió ser comunicada como hecho de importancia tan pronto
+como el hecho ocurrió o tomó conocimiento del mismo, es decir el 04 de octubre
+de 2022; no obstante, no ha sido presentada hasta la fecha.
+En relación a este incumplimiento, el Emisor en sus descargos indica que el
+resultado del referido proceso arbitral no tenía la capacidad de tener un efecto
+significativo en el precio o liquidez de sus valores, debido a que los dos impactos
+que produjo fueron: i) un deterioro de su inversión por S/ 14.5 millones y ii) la
+obligación del Emisor de asumir un total de US$ 8.9 millones respecto de la
+ejecución parcial de la fianza de Fiel Cumplimiento de la Concesionaria; las que
+no representaban un monto material con respecto a su patrimonio. En esa línea,
+el Emisor presentó como parte de su argumentación cifras porcentuales con las
+que persigue mostrar dicho efecto en sus Estados Financieros Anuales Auditados
+Consolidados e Individuales de los ejercicios 2022 y 2023.
+Al respecto, si bien se observa que, en lo que respecta a las relaciones numéricas
+presentadas por el Emisor, en ningún caso se superaría el 3%, se debe señalar
+que para evaluar si un evento tiene la materialidad suficiente para constituir un
+hecho de importancia, es decir ponderar su capacidad de generar una influencia
+significativa tanto en las decisiones de un inversionista sensato como el precio o
+liquidez de los valores, se debe tener en cuenta dos tipos de elementos: aquellos
+cuantitativos, asociados al impacto económico en el patrimonio del Emisor, sus
+resultados y situación financiera; y cualitativos, que si bien no pueden ser
+cuantificados numéricamente, adquieren trascendencia en las circunstancias de
+la posición empresarial o comercial del emisor y permite el adoptar mejores
+prácticas en términos de transparencia, revelación y difusión de la información al
+mercado de valores.
+Así, en el presente caso se debe evaluar la existencia de elementos cualitativos
+que determinen si el resultado final del proceso arbitral debió ser revelado como
+hecho de importancia, se verifica lo siguiente:
+i)
+
+Este procedimiento arbitral está relacionado al Contrato de Concesión
+suscrito entre la República del Perú (concedente) y la Empresa Concesionaria
+
+20
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Chavimochic S.A. (concesionario), en virtud del cual el concesionario sería
+responsable del diseño y construcción de las Obras Nuevas de la Tercera
+Etapa, la operación y mantenimiento de dichas obras y de las Obras
+Existentes, así como de la prestación del servicio de suministro de agua a los
+distintos usuarios del proyecto (en adelante, Contrato de Concesión).
+ii)
+
+El impacto social y económico del referido proyecto para el Emisor se sustenta
+en que este último es una empresa integrante del consorcio concesionario
+responsable de la ejecución del proyecto de infraestructura de irrigación más
+grande e importante del país, con una inversión proyectada que ascendería a
+750 millones de dólares y un plazo estimado de la concesión de 25 años
+originalmente.
+
+iii) El objeto litis de este proceso arbitral se centra evaluar la caducidad del
+Contrato de Concesión de la Etapa III del proyecto Chavimochic por causas
+imputables tanto al concedente como al concesionario, a partir de lo cual,
+mediante Laudo Arbitral del 03 de octubre de 2022 se resuelve determinar la
+caducidad del referido contrato de concesión, señalando lo siguiente:
+“545. El Tribunal RESUELVE por unanimidad la Caducidad Anticipada del Contrato
+de Concesión por causales imputables a ambas Partes, habiendo el Concedente
+violado la cláusula 1.46 del Contrato de Concesión, y habiendo violado el
+Concesionario la cláusula 9 del Contrato de Concesión.
+546. El Tribunal RESUELVE por mayoría la caducidad del Contrato de Concesión
+por la violación del Concesario de la Cláusula 20.3 del Contrato de Concesión.”
+
+En otras palabras, la trascendencia cualitativa no solo radica en la pérdida de su
+calidad de concesionario de un proyecto de infraestructura de irrigación de gran
+envergadura, sino en que la caducidad del referido contrato de concesión fue por
+causas imputables a la empresa concesionaria de la que el Emisor forma parte,
+generando un impacto económico mayor a las penalidades establecidas en el
+laudo. Las pérdidas económicas serían mayores teniendo presente que el Emisor
+dejaría de percibir el flujo de ingresos proyectado por la vigencia de un contrato
+de concesión a 25 años. Este hecho, claramente debió haber sido de conocimiento
+oportuno del mercado y sus participantes, en razón del impacto cualitativo que
+representa para las actividades y posición comercial del Emisor.
+Es más, el propio Emisor reconoció la trascendencia del referido proceso arbitral,
+porque mediante hecho de importancia del 13 de marzo de 2017 (Expediente N°
+2017010061), en el que se mencionaba que se había rechazado la solicitud de
+arbitraje del Consorcio Chavimochic contra el Gobierno Regional de la Libertad,
+se había consultado a la gerencia de la concesión quienes le confirmaron lo
+expuesto en dicha noticia y que habían presentado la solicitud de arbitraje al
+UNCITRAL (United Nations Commission on International Trade Law).
+De otro lado, y de manera ilustrativa, como se aprecia en el Boletín Contable N°
+99 de la Securities Exchange Commission – SEC (SEC Staff Accounting Bulletin
+N° 99 – Materiality6) la materialidad es un concepto que debe comprender la
+evaluación de los aspectos cuantitativos y cualitativos de un evento, para
+determinar si corresponde su divulgación. Es necesario reiterar nuevamente, que
+6
+
+SEC
+Staff
+Accounting
+Bulletin:
+Nº
+99
+–
+Materiality.
+https://www.sec.gov/interps/account/sab99.htm. Nota: Traducción libre.
+
+21
+
+Disponible
+
+en
+
+web:
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+como se concluye en dicho boletín, y como se advierte de las decisiones de las
+Cortes americanas citadas, las reglas de la SEC y sus acciones de cumplimiento,
+así como de la literatura contable y de auditoría, todas sin excepción han
+considerado factores cualitativos en varios contextos, y no se han limitado
+únicamente a la apreciación de elementos cuantitativos, como los utilizados en su
+argumentación por parte del Emisor.
+De acuerdo a lo anterior, se debe tener en cuenta que de acuerdo con el numeral
+5.2. del artículo 5 del Reglamento de Hechos de Importancia en cuanto indica que
+los supuestos detallados en el Anexo I deberán ser comunicados como hechos de
+importancia cuando tengan la capacidad de influir significativamente en su
+actividad, patrimonio, resultados, situación financiera o posición empresarial o
+comercial en general o en sus valores o en la oferta de éstos, así como en el precio
+o la negociación de sus valores, salvo aquellos supuestos específicos calificados
+como hechos de importancia por la normativa de la SMV; en ese sentido, debe
+entenderse que el laudo arbitral al constituir el resultado final de un proceso
+arbitral, debió ser comunicado como hecho de importancia.
+Por tanto, se considera que los argumentos presentados por el Emisor respecto
+del presente cargo no revierten el mismo.
+De acuerdo a lo anterior, El Emisor no cumplió con establecido en el artículo 30
+del TUO de la LMV y el numeral 9.1 del artículo 9 del Reglamento de Hechos de
+Importancia en la comunicación del resultado final del proceso arbitral entre el
+Estado peruano y Empresa Concesionaria Chavimochic S.A.C, cuyo laudo arbitral
+fue notificado el 04 de octubre de 2022.
+Cargo N° 4: Resultado final de proceso arbitral de Cumbra Perú S.A.
+De forma previa, se debe precisar que se imputaron cargos al Emisor en virtud al
+numeral 2.10., inciso 2 del Anexo I del Reglamento de Sanciones, sustentados en
+que el Emisor no cumplió con comunicar como hecho de importancia el resultado
+final del proceso arbitral seguido por Cumbra Perú S.A., su subsidiaria, (Cumbra)
+y la Empresa de Generación Eléctrica Machu Picchu S.A. (EGEMSA), cuyo laudo
+arbitral fue emitido el 08 de julio de 2021, según consta en la Memoria Anual
+correspondiente al ejercicio 2022 (Expediente N° 2023022550); la cual debió ser
+comunicada como hecho de importancia tan pronto como el hecho ocurrió o tomó
+conocimiento del mismo; no obstante, no ha sido presentada hasta la fecha.
+En relación a este incumplimiento, el Emisor en sus descargos indica que la
+emisión del Laudo Arbitral EGEMSA no era información material, es decir, no
+constituía información que tuviera la capacidad de influir significativamente, debido
+a que la provisión contable de US$ 11.2 millones en comparación con el total de
+activos y pasivos consolidados del Emisor representaban impactos económicos
+mínimos en los Estados Financieros Anuales Consolidados del ejercicio 2022, que
+no superaban el 1%, y por tanto, no constituían hechos de importancia.
+Sobre el particular, se debe precisar que al igual que en el caso anterior, si bien la
+evaluación de elementos cuantitativos no evidencia un impacto numérico
+significativo, corresponde analizar si existen elementos cualitativos que sustenten
+la materialidad del proceso arbitral entre su subsidiaria y EGEMSA, para lo cual
+se debe tener en cuenta lo siguiente:
+
+22
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+i)
+
+Que, conforme al reporte de grupo económico del Emisor del 01 de febrero
+de 2021 (Expediente N° 2021003963), el Emisor tenía la propiedad del
+98.90% de su subsidiaria Cumbra (antes GyM S.A.).
+
+ii)
+
+Adicionalmente, el Emisor reconoce la relevancia del proyecto Ejecución de
+la Obra de Rehabilitación Segunda Fase de la Central Hidroeléctrica
+Machupicchu para sus negocios, al haber comunicado mediante hecho de
+importancia del 07 de abril de 2009 la adjudicación en la buena pro en la
+licitación pública convocada (Expediente N° 200911496).
+
+iii)
+
+Mediante hecho de importancia del 25 de octubre de 2022 (Expediente N°
+2022042696), el Emisor informó que: “(…) la Gerencia ha recibido un
+informe legal externo respecto a la sentencia judicial que declara infundada
+la demanda de Anulación Parcial del Laudo Arbitral interpuesta por Cumbra
+Perú S.A. (“Cumbra”) en el proceso seguido contra la Empresa de
+Generación Eléctrica Machupicchu S.A. (“EGEMSA”) en relación al proyecto
+Ejecución de la Obra de Rehabilitación Segunda Fase de la Central
+Hidroeléctrica Machupicchu de abril 2009. En virtud de lo indicado en este
+informe legal, la Gerencia ha determinado registrar una provisión de US$
+11.2 millones en los Estados Financieros de Cumbra (…)”.
+
+iv) Asimismo, el Emisor reconoce el impacto financiero en sus negocios del
+proceso arbitral y litigios vinculados, como el proceso judicial de anulación
+parcial de laudo, al señalar que con respecto el área de Ingeniería y
+Construcción, en los Estados Financieros Intermedios Consolidados
+correspondientes al tercer trimestre del 2022 (Expediente N° 2022044332)
+lo siguiente:
+“La Utilidad Bruta disminuyó en 40.4% en el 3T2022, disminuyendo el
+margen bruto del área de 4.5% en el 3T2021 a 2.3% en el 3T2022. La
+menor utilidad registrada en el 3T2022 fue producto principalmente de la
+menor productividad en el proyecto de MAPA en Chile y de la provisión por
+US$ 11.2 MM debido a que se declaró infundada la demanda de Anulación
+Parcial del Laudo Arbitral interpuesta por Cumbra contra EGEMSA en
+relación al proyecto de la Central Hidroeléctrica Machupicchu de abril
+2009.”
+A partir de todo lo anterior, se concluye que el evento descrito posee materialidad
+suficiente y tiene capacidad de ejercer influencia significativa en la decisión de un
+inversionista sensato, debido al impacto financiero y comercial del resultado del
+referido proceso arbitral en los negocios y actividades del Emisor; por lo que, el
+resultado del proceso arbitral emitido mediante laudo del 08 de julio de 2021
+constituye un hecho de importancia que debió ser de conocimiento oportuno del
+mercado en fiel cumplimiento del Principio de Transparencia.
+De acuerdo a lo anterior, el Emisor no cumplió con establecido en el artículo 30
+del TUO de la LMV y el numeral 9.1 del artículo 9 del Reglamento de Hechos de
+Importancia en la comunicación del resultado final del proceso arbitral seguido por
+Cumbra contra EGEMSA, cuyo laudo arbitral fue notificado el 08 de julio de 2021.
+Cargo N° 5: Inicio del proceso judicial de anulación parcial del laudo
+De forma previa, se debe precisar que se imputaron cargos en virtud al numeral
+2.10. inciso 2 del Anexo I del Reglamento de Sanciones, sustentados en que el
+Emisor no cumplió con comunicar como hecho de importancia el inicio del proceso
+
+23
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+judicial de anulación parcial del laudo arbitral emitido el 08 de julio de 2021 en el
+proceso arbitral seguido por Cumbra y EGEMSA, al cual se hace referencia en el
+hecho de importancia del 25 de octubre de 2022 (Expediente N° 2022042696); la
+cual debió ser comunicada como hecho de importancia tan pronto como el hecho
+ocurrió o tomó conocimiento del mismo; no obstante, no ha sido presentada hasta
+la fecha.
+En relación a este incumplimiento, el Emisor en sus descargos indica que el
+resultado final de la controversia entre Cumbra y EGEMSA no tuvo impacto
+significativo en el patrimonio o los negocios y actividades del Emisor. Así también,
+se señala que sin perjuicio de ello, precisa que cumplió con comunicar el hecho
+de importancia del 25 de octubre de 2022, a efectos de dejar constancia y
+mantener informados a los inversionistas de que se realizaría una provisión
+contable que se vería reflejada en los Estados Financieros Anuales Individuales
+de Cumbra y en los Estados Financieros Anuales Consolidados del Emisor, ambos
+del ejercicio 2022.
+Sobre el particular, en línea con lo analizado en el Cargo N° 4, según el cual se
+ha determinado que existen elementos cualitativos que sustentan que el evento
+relacionado al resultado final del proceso arbitral entre Cumbra y EGEMSA
+constituye hecho de importancia; se concluye que, también posee materialidad
+suficiente para calificar como hecho de importancia el posterior inicio de un
+proceso de judicial de anulación parcial del referido laudo arbitral emitido el 08 de
+julio de 2021 en el proceso arbitral seguido por Cumbra y EGEMSA, debido al
+impacto financiero y comercial en los negocios y actividades del Emisor.
+Este argumento se fundamenta con lo que el propio Emisor reconoce en sus
+Estados Financieros Intermedios Consolidados correspondientes al tercer
+trimestre del 2022 (Expediente N° 2022044332), según el cual describe el impacto
+del resultado del proceso judicial en primera instancia en los resultados
+económicos del área de Ingeniería y Construcción de la siguiente manera:
+“La Utilidad Bruta disminuyó en 40.4% en el 3T2022, disminuyendo el margen
+bruto del área de 4.5% en el 3T2021 a 2.3% en el 3T2022. La menor utilidad
+registrada en el 3T2022 fue producto principalmente de la menor productividad
+en el proyecto de MAPA en Chile y de la provisión por US$ 11.2 MM debido a
+que se declaró infundada la demanda de Anulación Parcial del Laudo Arbitral
+interpuesta por Cumbra contra EGEMSA en relación al proyecto de la Central
+Hidroeléctrica Machupicchu de abril 2009.”
+Es decir, de forma expresa se identifica y reconoce el impacto de un eventual
+resultado negativo del proceso judicial de anulación parcial de laudo iniciado por
+Cumbra en las utilidades del área Ingeniería y Construcción de AENZA; por lo que,
+se concluye que el proceso judicial de anulación parcial del laudo arbitral emitido
+el 08 de julio de 2021 descrito posee materialidad suficiente y tiene capacidad de
+ejercer influencia significativa en la decisión de un inversionista sensato, debido al
+impacto financiero y comercial del resultado del referido proceso arbitral en los
+negocios y actividades del Emisor y, por ende, constituye un hecho de importancia
+que debió ser de conocimiento oportuno del mercado en fiel cumplimiento del
+Principio de Transparencia.
+En ese sentido, se considera que los argumentos presentados por el Emisor
+respecto del presente cargo no revierten el mismo.
+
+24
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+De acuerdo a lo anterior, El Emisor no cumplió con lo establecido en el artículo 30
+del TUO de la LMV y el numeral 9.1 del artículo 9 del Reglamento de Hechos de
+Importancia en la comunicación del hecho de importancia sobre el inicio del
+proceso judicial de anulación parcial del laudo arbitral emitido el 08 de julio de
+2021 en el proceso arbitral seguido por Cumbra Perú S.A. y la Empresa de
+Generación Eléctrica Machu Picchu S.A.
+Cargo N° 6: Inicio proceso contencioso administrativo (Expediente Judicial
+N° 02231-2021-0-1801-SP-CA-01)
+De forma previa, se debe precisar que se imputaron cargos en virtud al numeral
+2.10., inciso 2 del Anexo I del Reglamento de Sanciones, sustentados en que el
+Emisor no cumplió con comunicar como hecho de importancia el inicio de un
+proceso contencioso administrativo, al haber ingresado el 30 de setiembre de
+2021 la demanda ante la Sala Especializada en lo Contencioso Administrativo
+Transitoria contra la Superintendencia del Mercado de Valores tramitada en el
+Expediente Judicial N° 02231-2021-0-1801-SP-CA-01 (en adelante, Primera
+Demanda); la cual debió ser comunicada como hecho de importancia tan pronto
+como el hecho ocurrió o tomó conocimiento del mismo, es decir el 30 de setiembre
+de 2021; no obstante, no ha sido presentada hasta la fecha.
+En relación a este incumplimiento, el Emisor en sus descargos indica que la
+demanda no califica como hecho de importancia y por tanto no ha cometido
+infracción alguna por no haber comunicado dicha información. Asimismo, refiere
+que:
+“La Primera Demanda tiene como pretensión declarar la nulidad de la
+Resolución de Superintendente N° 064-2021-SMV/02 de fecha 30 de junio de
+2021 que confirmó la Resolución de Superintendencia Adjunta SMV N° 2092018-SMV/11 de fecha 30 de noviembre de 2018, mediante la cual, la SMV
+concluyó que AENZA había incurrido en la infracción de presentar información
+inexacta en sus Estados Financieros Trimestrales Consolidados al 31 de
+diciembre de 2016 y la sancionó con una multa de 300 UIT (en total, S/
+1’215,000.00). En ese sentido, el monto correspondiente a este proceso
+ascendería a S/ 1’215,000.00, el cual corresponde al monto de la multa
+impugnada. Al respecto, dicho monto es manifiestamente inmaterial
+considerando el patrimonio de AENZA. El proceso iniciado en virtud de la
+Primera Demanda no tiene la capacidad afectar al patrimonio o los negocios
+y actividades del Emisor. En ese sentido, el inicio del presente proceso judicial
+no constituye hecho de importancia”.
+Respecto a estos argumentos, una vez más se debe precisar que para la
+evaluación de la influencia significativa de un hecho, de conformidad con los
+artículos 3 y 4 del Reglamento de Hechos de Importancia, se deben considerar
+elementos cuantitativos como la trascendencia del hecho en el patrimonio,
+resultados, situación financiera del emisor, así como elementos cualitativos como
+la trascendencia de las circunstancias en la posición empresarial o comercial del
+emisor.
+En el presente caso, como el propio Emisor reconoce, el referido proceso
+contencioso administrativo buscaba que se declare nulidad de la Resolución de
+Superintendente N° 064-2021-SMV/02 del 30 de junio de 2021 que confirmó la
+Resolución de Superintendencia Adjunta SMV N° 209-2018-SMV/11 del 30 de
+noviembre de 2018, y esta última se resolvió lo siguiente:
+
+25
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+“Artículo 1.- Declarar que Graña y Montero S.A.A. ha incurrido en
+infracciones de naturaleza muy grave tipificada en el inciso 1.4, numeral
+1 del Anexo I del Reglamento de Sanciones, aprobado por Resolución
+CONASEV N° 055-2001-EF/94.10, al haber contravenido el artículo 10 de la
+Ley del Mercado de Valores, aprobada mediante Decreto Legislativo N° 861,
+por haber presentado información inexacta en los estados financieros
+intermedios consolidados al 31 de diciembre de 2016 remitidos el 26 de
+enero y el 30 de octubre del 2017”.
+Como se aprecia, el referido proceso contencioso administrativo tenía como fin
+último declarar la nulidad de un acto administrativo que determinó que el Emisor
+incurrió infracción muy grave y en una conducta infractora con un severo impacto
+para la transparencia e integridad del mercado, como es la presentación de
+información inexacta.
+Por lo que, aun cuando el monto de la multa impuesta pueda ser cuantitativamente
+inmaterial para el patrimonio o activos del Emisor, son los factores descritos
+anteriormente los que fundamentan el elemento cualitativo que convierte el inicio
+del procedimiento contencioso administrativo de esta Primera Demanda en hecho
+de importancia, por plena capacidad de influir significativamente en las decisiones
+de inversión de un inversionista sensato o en el precio, liquidez o cotización del
+valor, a través del impacto reputacional y en la imagen comercial del Emisor que
+este genera.
+En ese sentido, se considera que los argumentos presentados por el Emisor
+respecto del presente cargo no revierten el mismo.
+De acuerdo a lo anterior, el Emisor no cumplió con establecido en el artículo 30
+del TUO de la LMV y el numeral 9.1 del artículo 9 del Reglamento de Hechos de
+Importancia en la comunicación del inicio de un proceso contencioso
+administrativo, al haber ingresado el 30 de setiembre de 2021 la demanda ante la
+Sala Especializada en lo Contencioso Administrativo Transitoria contra la
+Superintendencia del Mercado de Valores tramitada en el Expediente Judicial N°
+02231-2021-0-1801-SP-CA-01.
+Cargo N° 7: Inicio proceso contencioso administrativo (Expediente Judicial
+N° 02359-2021-0-1801-SP-CA-01)
+De forma previa, se debe precisar que se imputaron cargos en virtud al numeral
+2.10., inciso 2 del Anexo I del Reglamento de Sanciones, sustentados en que el
+Emisor no cumplió con comunicar como hecho de importancia el inicio de un
+proceso contencioso administrativo, al haber ingresado el 15 de octubre de 2021
+la demanda ante la Sala Especializada en lo Contencioso Administrativo
+Transitoria contra la SMV (Expediente Judicial N° 02570-2021-0-1801-SP-CA-01);
+la cual debió ser comunicada como hecho de importancia tan pronto como el
+hecho ocurrió o tomó conocimiento del mismo, es decir el 15 de octubre de 2021;
+no obstante, no ha sido presentada hasta la fecha.
+Al respecto, si bien existe un error material al consignar los primeros dígitos del
+número de Expediente Judicial N° 02570-2021-0-1801-SP-CA-01, debiendo decir:
+Expediente Judicial N° 02359-2021-0-1801-SP-CA-01, conforme se verifica del
+Reporte Judicial del Expediente N° 2359-2021 (ver ÍTEM 11) adjunto como Anexo
+del expediente digital del presente procedimiento administrativo sancionador y, tal
+como el propio Emisor ha identificado al señalar en sus descargos lo siguiente:
+
+26
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+“(…) No obstante, entendemos que el Oficio de Cargos se refiere a la demanda
+contencioso administrativa iniciada por AENZA mediante la presentación de la
+demanda correspondiente el 15 de octubre de 2021.
+La Segunda Demanda tiene como pretensión declarar la nulidad de la Resolución
+de Superintendencia Adjunta SMV N° 038-2021-SMV/11 del 29 de abril de 2021
+mediante la cual la SMV declaró que el Emisor había incurrido en una infracción
+muy grave al haber presentado información inexacta en los estados financieros
+intermedios consolidados al 31 de diciembre de 2016, y la multó con 200 UIT (S/
+810,000.00), mediante Resolución de Superintendente Nº 068-2021-SMV/02 , se
+declaró improcedente el recurso de apelación presentado por el Emisor contra la
+Resolución de Superintendencia Adjunta SMV N° 038-2021-SMV/11, agotándose
+así la vía administrativa”.
+
+Fuente: ÍTEM 11 del expediente digital del presente PAS.
+
+En relación a este incumplimiento, el Emisor en sus descargos indica que la
+demanda no califica como hecho de importancia y por tanto no ha cometido
+infracción alguna por no haber comunicado dicha información. Asimismo, refiere
+que el monto correspondiente a este proceso ascendería a S/ 810,000.00, el cual
+corresponde al monto de la multa impugnada. Al respecto, dicho monto es
+manifiestamente inmaterial considerando el patrimonio del Emisor; por lo que, el
+
+27
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+proceso iniciado en virtud de la Segunda Demanda no tiene la capacidad afectar
+al patrimonio o los negocios y actividades del Emisor.
+Asimismo, el Emisor señaló que luego de que el recurso de apelación fuera
+declarado improcedente, solicitó el fraccionamiento del pago de sanción y con
+fechas 21 de julio de 2021 y 26 de agosto de 2021 pagó la multa impuesta; por lo
+que, según afirma, bajo ninguna circunstancia el inicio del proceso contencioso
+administrativo tendría un impacto distinto o mayor al generado con la imposición
+de multa.
+En el presente caso, como el propio Emisor reconoce, el referido proceso
+contencioso administrativo buscaba que se declare nulidad de la Resolución de
+Superintendente N° 068-2021-SMV/02 que confirmó la Resolución de
+Superintendencia Adjunta SMV a SMV N° 038-2021-SMV/11 del 29 de abril de
+2021, y esta última se resolvió lo siguiente:
+“Artículo 1.- Declarar que AENZA S.A.A. (antes, Graña y Montero S.A.A.) ha
+incurrido en una (01) infracción de naturaleza muy grave tipificada en el inciso
+1.4, numeral 1 del Anexo I del Reglamento de Sanciones, aprobado por
+Resolución CONASEV N° 055-2001-EF/94.10, vigente al momento de
+ocurridos los hechos, al haber presentado información inexacta en los
+estados financieros intermedios consolidados al 31 de diciembre de 2016
+remitidos el 15 de noviembre de 2017.”
+Como se puede observar, al igual que en el caso anterior, este proceso
+contencioso administrativo tiene como fin último declarar la nulidad de un acto
+administrativo que determinó que el Emisor incurrió en una infracción muy grave
+al presentar información inexacta en sus estados financieros intermedios
+consolidados al 31 de diciembre de 2016.
+Por lo que, aun cuando el monto de la multa impuesta pueda ser cuantitativamente
+inmaterial para el patrimonio o activos del Emisor, el elemento cualitativo convierte
+el inicio del procedimiento contencioso administrativo de esta Segunda Demanda
+en hecho de importancia, por el impacto reputacional y en la imagen comercial del
+Emisor que este genera.
+Finalmente, en lo que respecta al argumento del Emisor sobre que realizó el pago
+de la multa impuesta con la referida Resolución y, que por ende, no habría mayor
+impacto al ya generado con la multa, se debe tener en cuenta lo descrito en el
+párrafo anterior, debido a que el inicio del proceso contencioso administrativa
+ejercería una influencia significativa asociada al elementos cualitativo del hecho
+de importancia, porque incide en la determinación o no de responsabilidad
+administrativa del Emisor por la comisión de una infracción muy grave como es la
+presentación de información inexacta en sus estados financieros, sin importar el
+impacto económico que la multa impuesta o pagada pueda generar.
+En ese sentido, se considera que los argumentos presentados por el Emisor
+respecto del presente cargo no revierten el mismo.
+De acuerdo a lo anterior, el Emisor no cumplió con establecido en el artículo 30
+del TUO de la LMV y el numeral 9.1 del artículo 9 del Reglamento de Hechos de
+Importancia en la comunicación del inicio de un proceso contencioso
+administrativo, al haber ingresado el 15 de octubre de 2021 la demanda ante la
+Sala Especializada en lo Contencioso Administrativo Transitoria contra la
+
+28
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Superintendencia del Mercado de Valores tramitada en el Expediente Judicial N°
+02359-2021-0-1801-SP-CA-01.
+Reconocimiento de las infracciones contenidas en los Cargos Cuarto,
+Quinto, Sexto y Sétimo Cargo
+Al respecto, como ha sido mencionado, mediante el escrito de alegatos
+presentado, el Emisor reconoció responsabilidad sobre las infracciones detalladas
+en los Cargos Cuarto, Quinto, Sexto y Sétimo de forma expresa y por escrito, lo
+cual constituye un atenuante de responsabilidad por infracciones, conforme a lo
+establecido en el Reglamento de Sanciones y en el TUO de la LPAG.
+En ese sentido, de acuerdo al numeral 3 del literal a) del artículo 26 del
+Reglamento de Sanciones7 concordante con el literal a) del numeral 2 del artículo
+257 del TUO de la LPAG8, se aplicará el descuento del 30% a la multa a aplicar,
+lo cual será evaluado al momento de la determinación de la sanción.
+37. Que, conforme a todo lo expresado, habiéndose
+comprobado que el Emisor ha incurrido en cinco (05) conductas constitutivas de
+infracción, al no haber presentado los hechos de importancia contenidos en los Cargos
+Tercero, Cuarto, Quinto, Sexto y Sétimo; se procederá a determinar la sanción que sería
+aplicable, para cuyo efecto se tendrá en consideración el principio de razonabilidad y los
+criterios de sanción, contenidos en el artículo 344 de la TUO de la LMV, en el artículo
+25 del Reglamento de Sanciones y lo dispuesto por el numeral 3 del artículo 248 del
+TUO de la LPAG, los cuales serán desarrollados en el siguiente apartado;
+V.
+
+DETERMINACIÓN DE LA SANCIÓN
+
+38. Que, los incumplimientos referidos a la no
+presentación de hechos de importancia se encuentra tipificados en el inciso 2.10 del
+numeral 2 del Anexo I del Reglamento de Sanciones, que señala que constituye
+infracción grave: “No comunicar hechos de importancia o no presentar información
+financiera individual o consolidada auditada, los estados financieros intermedios
+individuales o consolidados, informe de gerencia o informe especial de auditoría y
+memorias anuales”;
+
+7
+
+“Artículo 26.- Atenuantes de responsabilidad por infracciones
+Constituyen condiciones atenuantes de la responsabilidad por infracciones las siguientes:
+a) Reconocimiento de responsabilidad del infractor de forma expresa y por escrito, una vez iniciado el
+procedimiento administrativo sancionador.
+Cuando la sanción aplicable sea una multa, ésta se reduce, teniendo en cuenta lo siguiente:
+(…)
+3. Si el reconocimiento se presenta de manera posterior al vencimiento del plazo otorgado para formular
+alegaciones al informe de instrucción y hasta antes de la emisión de la resolución de sanción, el monto de
+reducción será de diez por ciento (10%).
+(…)”
+8
+
+“Artículo 257.- Eximentes y atenuantes de responsabilidad por infracciones
+(…)
+2.- Constituyen condiciones atenuantes de la responsabilidad por infracciones las siguientes:
+a) Si iniciado un procedimiento administrativo sancionador el infractor reconoce su responsabilidad de forma
+expresa y por escrito.
+En los casos en que la sanción aplicable sea una multa esta se reduce hasta un monto no menor de la
+mitad de su importe.
+(…)
+
+29
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+39. Que, en relación a las sanciones, el artículo 34 del
+Reglamento de Sanciones, dicha infracción es sancionable con multa no menor de
+veinticinco (25) UIT y hasta cincuenta (50) UIT, o suspensión de la negociación de
+valores hasta por un (1) año;
+40. Que, habiéndose determinado la comisión de las
+infracciones imputadas; corresponde determinar la sanción considerando lo dispuesto
+en el artículo 25 del Reglamento de Sanciones, en concordancia con lo dispuesto por el
+numeral 3) del artículo 248 del TUO de la LPAG y el artículo 344 del TUO LMV. En tal
+sentido, se procede a analizar: (i) los antecedentes de sanción del Emisor; (ii) la
+reincidencia, por la comisión de la misma infracción dentro del plazo de un (1) año desde
+que quedó firme la resolución que sancionó la primera infracción; (iii) las circunstancias
+de la comisión de la infracción; (iv) el perjuicio económico causado y su repercusión en
+el mercado; (v) el beneficio ilícito resultante de la comisión de la infracción; (vi) la
+probabilidad de detección de la infracción; (vii) la gravedad del daño al interés público
+y/o bien jurídico protegido; y, (viii) la existencia o no de intencionalidad en la conducta
+del infractor (en adelante, Criterios de Sanción);
+CRITERIOS DE SANCIÓN
+41. Que, con relación a la gravedad del daño al
+interés público y/o bien jurídico protegido, se debe indicar que la presentación
+oportuna de la información eventual por parte de los emisores de valores inscritos en el
+RPMV constituye una obligación fundamental en la transparencia del mercado de
+valores, de manera que los participantes del mercado puedan realizar sus decisiones
+de inversión adecuadamente informados. En consecuencia, se evidencia una gravedad
+del daño al interés público ante el incumplimiento de la obligación de informar al
+mercado dentro de los plazos límites por parte de los emisores, por cuanto afecta en
+gran medida la transparencia del mercado, la cual es considerada un bien jurídico
+protegido;
+42. Que, respecto a los antecedentes de sanción, se
+establece que son antecedentes del infractor las sanciones que le han sido impuestas
+por la SMV y que obtuvieron firmeza dentro de los cuatro (4) años anteriores al momento
+de la comisión de la infracción por sancionar. En aplicación de dicho criterio, se ha
+verificado que el Emisor cuenta con antecedentes de sanción conforme se detalla en el
+Informe;
+43. Que, con relación a la reincidencia por la
+comisión de la misma infracción, el literal b) del artículo 25 del Reglamento de
+Sanciones establece que se tiene en cuenta aquella sanción firme impuesta por la SMV
+dentro del plazo de un (01) año anterior a la comisión de la infracción por sancionar. En
+aplicación de dicho criterio, se ha verificado que el Emisor no cuenta con reincidencia;
+44. Que, en relación a las circunstancias de la
+infracción, se ha verificado en la información difundida en la Página Institucional de la
+SMV, que el Emisor no ha comunicado como hechos de importancia, lo siguiente: el
+resultado final del proceso arbitral entre el Estado peruano y Empresa Concesionaria
+Chavimochic S.A.C, cuyo laudo arbitral fue notificado el 04 de octubre de 2022 (Cargo
+N° 3), el resultado final del proceso arbitral seguido por Cumbra Perú S.A. y la Empresa
+de Generación Eléctrica Machu Picchu S.A., cuyo laudo arbitral fue emitido el 08 de julio
+de 2021 (Cargo N° 4), el inicio del proceso judicial de anulación parcial del laudo arbitral
+emitido el 08 de julio de 2021 en el proceso arbitral seguido por Cumbra Perú S.A. y la
+Empresa de Generación Eléctrica Machu Picchu S.A. (Cargo N° 5), el inicio de un
+
+30
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+proceso contencioso administrativo, al haber ingresado el 30 de setiembre de 2021 la
+demanda ante la Sala Especializada en lo Contencioso Administrativo Transitoria contra
+la SMV, tramitado en el Expediente Judicial N° 02231-2021-0-1801-SP-CA-01 (Cargo
+N° 6) y el inicio de un proceso contencioso administrativo, al haber ingresado el 15 de
+octubre de 2021 la demanda ante la Sala Especializada en lo Contencioso
+Administrativo Transitoria contra la SMV, tramitad en el Expediente Judicial N° 023592021-0-1801-SP-CA-01 (Cargo N° 7).
+45. Que, respecto al perjuicio económico causado y
+su repercusión en el mercado, se debe señalar que sí existe un perjuicio que incide
+en el mercado; debido a que, el no difundir información relevante como los hechos de
+importancia o no hacerlo de manera oportuna, produce una afectación a la transparencia
+del mercado de valores, la cual es considerada un bien jurídico protegido.;
+46. Que, en cuanto al beneficio ilícito resultante de la
+comisión de la infracción, se puede afirmar que no se cuenta con elementos
+suficientes para indicar que el Emisor obtuvo un beneficio ilegal como consecuencia de
+la comisión de las infracciones bajo evaluación;
+47. Que, por otro lado, respecto a la probabilidad de
+detección de la infracción, se debe señalar que la falta de presentación oportuna de
+la información periódica o eventual se verifica mediante los sistemas internos de control,
+por lo que se considera que para este tipo de incumplimiento, la probabilidad de
+detección es alta;
+48. Que, respecto a la existencia o no de
+intencionalidad en la conducta del infractor, se debe tener en cuenta que no se
+cuentan con elementos suficientes para indicar que el Emisor actuó con dolo en la
+comisión de las infracciones, por lo que este criterio no se habría configurado. Sin
+embargo, es preciso indicar que a pesar de que no haya indicios para señalar que el
+Emisor actuó con intencionalidad, sí se puede afirmar que la conducta del Emisor fue
+negligente, al no haber actuado con la diligencia exigible ante obligaciones ya conocidas
+por el Emisor;
+49. Que, en consecuencia, si bien el Emisor cuenta con
+antecedentes de sanción, se debe tener en cuenta que no tiene la calidad de reincidente
+y que tampoco se observa que haya incurrido en los agravantes referidos a la
+acreditación de un perjuicio cuantificable, una grave repercusión en el mercado, la
+obtención de un beneficio ilegal o dolo en la comisión de la infracción;
+50. Que, por lo expuesto, atendiendo al análisis llevado
+a cabo a los Criterios de Sanción y la evaluación de los descargos y alegatos
+presentados por el Emisor en la presente Resolución, este Despacho dispone que se
+imponga al Emisor una sanción de multa de 125 UIT equivalente a S/ 555,000.00
+(Quinientos Cincuenta y Cinco Mil y 00/100 Soles) 910, por el Tercer Cargo, Cuarto Cargo,
+Quinto Cargo, Sexto Cargo y Sétimo Cargo , conforme al siguiente detalle:
+(i)
+
+Tercer Cargo
+Imponer al Emisor una multa de 25 UIT equivalente a S/ 115, 000.00 (Ciento
+Quince Mil y 00/100 Soles) por no comunicar como hecho de importancia el
+resultado final del proceso arbitral entre el Estado peruano y Empresa
+
+9
+10
+
+El Decreto Supremo N° 392-2020-EF fijó la UIT para el ejercicio 2021 en S/ 4,400.00.
+El Decreto Supremo N° 398-2021-EF fijó la UIT para el ejercicio 2022 en S/ 4,600.00.
+
+31
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Concesionaria Chavimochic S.A.C, cuyo laudo arbitral fue notificado el 04 de
+octubre de 2022.
+(ii)
+
+Cuarto Cargo
+Imponer al Emisor una multa de 25 UIT equivalente a S/ 110, 000.00 (Ciento
+Diez Mil y 00/100 Soles) por no comunicar como hecho de importancia el
+resultado final del proceso arbitral seguido por Cumbra Perú S.A. y la Empresa
+de Generación Eléctrica Machu Picchu S.A., cuyo laudo arbitral fue emitido el
+08 de julio de 2021.
+
+(iii)
+
+Quinto Cargo
+Imponer al Emisor una multa de 25 UIT equivalente a S/ 110, 000.00 (Ciento
+Diez Mil y 00/100 Soles), por no comunicar como hecho de importancia el inicio
+del proceso judicial de anulación parcial del laudo arbitral emitido el 08 de julio
+de 2021 en el proceso arbitral seguido por Cumbra Perú S.A. y la Empresa de
+Generación Eléctrica Machu Picchu S.A.
+
+(iv)
+
+Sexto Cargo
+Imponer al Emisor una de multa de 25 UIT equivalente a S/ 110, 000.00 (Ciento
+Diez Mil y 00/100 Soles) por no comunicar como hecho de importancia el inicio
+de un proceso contencioso administrativo, al haber ingresado el 30 de setiembre
+de 2021 la demanda ante la Sala Especializada en lo Contencioso
+Administrativo Transitoria contra la SMV, tramitado en el Expediente Judicial N°
+02231-2021-0-1801-SP-CA-01.
+
+(v)
+
+Sétimo Cargo
+Imponer al Emisor una multa de 25 UIT equivalente a S/ 110, 000.00 (Ciento
+Diez Mil y 00/100 Soles) por no comunicar como hecho de importancia el inicio
+de un proceso contencioso administrativo, al haber ingresado el 15 de octubre
+de 2021 la demanda ante la Sala Especializada en lo Contencioso
+Administrativo Transitoria contra la SMV, tramitado en el Expediente Judicial N°
+02359-2021-0-1801-SP-CA-01.
+
+RECONOCIMIENTO DE RESPONSABILIDAD POR INFRACCIÓN
+51. Que, de acuerdo al artículo 26 del Reglamento de
+Sanciones, concordante con el numeral 2 del artículo 257 del TUO de la LPAG,
+constituye atenuante de responsabilidad el reconocimiento de responsabilidad del
+infractor de manera expresa y por escrito;
+52. Que, conforme ha sido señalado, mediante escrito
+presentado el 11 de octubre de 2024, el Emisor, durante el plazo otorgado para formular
+alegatos al Informe, reconoció responsabilidad de manera expresa y por escrito por las
+infracciones detalladas en los Cargos Cuarto, Quinto, Sexto y Sétimo;
+53. Que, en atención a ello, corresponde aplicar una
+reducción de la multa en 30%, conforme establece el numeral 2 del artículo 26 del
+Reglamento de Sanciones: “2. Si el reconocimiento se presenta de manera posterior al
+vencimiento del plazo otorgado para la presentación de descargos y antes del
+vencimiento del plazo otorgado para formular alegaciones al informe de instrucción, el
+monto de reducción será de treinta por ciento (30%).”;
+54.
+
+Que, en consecuencia, realizando el descuento por
+
+32
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+el reconocimiento de responsabilidad por el Cuarto Cargo, Quinto Cargo, Sexto Cargo
+y Sétimo Cargo corresponde imponer al Emisor las siguientes sanciones:
+(i)
+
+Cuarto Cargo
+Imponer al Emisor una multa de 17.5 UIT equivalente a S/ 77, 000.00 (Setenta
+y Siete Mil y 00/100 Soles) por no comunicar como hecho de importancia el
+resultado final del proceso arbitral seguido por Cumbra Perú S.A. y la Empresa
+de Generación Eléctrica Machu Picchu S.A., cuyo laudo arbitral fue emitido el
+08 de julio de 2021.
+
+(ii)
+
+Quinto Cargo
+Imponer al Emisor una multa de 17.5 UIT equivalente a S/ 77,000.00 Setenta y
+Siete Mil y 00/100 Soles) por no comunicar como hecho de importancia el inicio
+del proceso judicial de anulación parcial del laudo arbitral emitido el 08 de julio
+de 2021 en el proceso arbitral seguido por Cumbra Perú S.A. y la Empresa de
+Generación Eléctrica Machu Picchu S.A.
+
+(iii)
+
+Sexto Cargo
+Imponer al Emisor una de multa de 17.5 UIT equivalente a S/ 77, 000.00
+(Setenta y Siete Mil y 00/100 Soles) por no comunicar como hecho de
+importancia el inicio de un proceso contencioso administrativo, al haber
+ingresado el 30 de setiembre de 2021 la demanda ante la Sala Especializada
+en lo Contencioso Administrativo Transitoria contra la SMV, tramitado en el
+Expediente Judicial N° 02231-2021-0-1801-SP-CA-01.
+
+(iv)
+
+Sétimo Cargo
+Imponer al Emisor una multa de 17.5 UIT equivalente a S/ 77, 000.00 (Setenta
+y Siete Mil y 00/100 Soles) por no comunicar como hecho de importancia el
+inicio de un proceso contencioso administrativo, al haber ingresado el 15 de
+octubre de 2021 la demanda ante la Sala Especializada en lo Contencioso
+Administrativo Transitoria contra la SMV, tramitado en el Expediente Judicial N°
+02359-2021-0-1801-SP-CA-01.
+
+55. Que, en consecuencia corresponde imponer al
+Emisor por la comisión del Tercer Cargo, Cuarto Cargo, Quinto Cargo, Sexto Cargo y
+Sétimo Cargo como sanción una multa total de 95 UIT equivalente a S/ 423,000.00
+(Cuatrocientos Veintitrés Mil y 00/100 Soles);
+56. Que, finalmente en mérito a lo expuesto en la
+presente Resolución, corresponde exhortar al Emisor y a sus órganos de gobierno, para
+que ejecuten, y de ser el caso, demuestren o evidencien todo aquello que sea necesario,
+con el fin de que las prácticas de buen gobierno corporativo, sobre todo las relacionadas
+con el cumplimiento normativo y con la transparencia de la información que se difunde;
+se implementen a cabalidad, con rigor, y funcionen de tal manera, que eviten que el
+Emisor incurra en incumplimientos normativos y se vea perjudicada su reputación, la
+confianza en este, y la generación de valor para sus inversionistas, sobre todo para los
+minoritarios, y en cuanto a sus distintos grupos de interés;
+Estando a lo dispuesto en los numerales 13 y 36 del
+artículo 43 del Reglamento de Organización y Funciones de la SMV, aprobado por
+Decreto Supremo N° 216-2011-EF;
+
+33
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+RESUELVE:
+Artículo 1º.- Disponer el archivo del Primer Cargo
+imputado a Aenza S.A.A. por no haber comunicado como hecho de importancia la
+adenda al «Contrato de Emisión de Bonos Convertibles en Acciones de Aenza S.A.A.»
+suscrita el 12 de julio de 2021 (Primera Adenda), de acuerdo a lo establecido en el literal
+e) del artículo 17 del Reglamento de Sanciones aprobado por Resolución SMV N° 0352018-SMV/01.
+Artículo 2º.- Disponer el archivo del Segundo Cargo
+imputado a Aenza S.A.A. por no haber comunicado como hecho de importancia la
+adenda al «Contrato de Emisión de Bonos Convertibles en Acciones de Aenza S.A.A.»
+suscrita el 24 de enero de 2022 (Segunda Adenda), de acuerdo a lo establecido en el
+literal e) del artículo 17 del Reglamento de Sanciones aprobado por Resolución SMV N°
+035-2018-SMV/01.
+Artículo 3º.- Declarar que Aenza S.A.A. ha incurrido en
+cinco (05) infracciones de naturaleza grave tipificadas en el inciso 2.10 del numeral 2
+del Anexo I del Reglamento de Sanciones, por no haber presentado los siguientes
+hechos de importancia: (i) el resultado final del proceso arbitral entre el Estado peruano
+y Empresa Concesionaria Chavimochic S.A.C., cuyo laudo arbitral fue notificado el 04
+de octubre de 2022 (Tercer Cargo), (ii) el resultado final del proceso arbitral seguido
+por Cumbra Perú S.A. y la Empresa de Generación Eléctrica Machu Picchu S.A., cuyo
+laudo arbitral fue emitido el 08 de julio de 2021 (Cuarto Cargo), (iii) el inicio del proceso
+judicial de anulación parcial del laudo arbitral emitido el 08 de julio de 2021 en el proceso
+arbitral seguido por Cumbra Perú S.A. y la Empresa de Generación Eléctrica Machu
+Picchu S.A. (Quinto Cargo); (iv) el inicio de un proceso contencioso administrativo, al
+haber ingresado el 30 de setiembre de 2021 la demanda ante la Sala Especializada en
+lo Contencioso Administrativo Transitoria contra la SMV, tramitado en el Expediente
+Judicial N° 02231-2021-0-1801-SP-CA-01 (Sexto Cargo) y (v) el inicio de un proceso
+contencioso administrativo, al haber ingresado el 15 de octubre de 2021 la demanda
+ante la Sala Especializada en lo Contencioso Administrativo Transitoria contra la SMV,
+tramitad en el Expediente Judicial N° 02359-2021-0-1801-SP-CA-01 (Sétimo Cargo).
+Artículo 4º.- Sancionar a Aenza S.A.A. con una multa
+total de 95 UIT1112 equivalente a S/ 423,000.00 (Cuatrocientos Veintitrés Mil y 00/100
+Soles), por lo dispuesto en el artículo 3° de la presente Resolución.
+Artículo 5º.- La presente Resolución no agota la vía
+administrativa, pudiendo ésta ser impugnada ante esta Superintendencia Adjunta de
+Supervisión de Conductas de Mercados mediante la interposición del recurso de
+reconsideración o apelación, recurso administrativo reconocido en el artículo 218 del
+Texto Único Ordenado de la Ley N° 27444, Ley del Procedimiento Administrativo
+General, aprobado por Decreto Supremo N° 004-2019-JUS, dentro del plazo de quince
+(15) días hábiles contados a partir del día siguiente de su notificación, por tratarse de un
+procedimiento de doble instancia administrativa. En caso la presente Resolución no sea
+impugnada, podrá acogerse al régimen de reducción de la sanción correspondiente.
+Artículo 6º.- En caso que la presente Resolución no sea
+objeto de impugnación, deberá ser publicada en la “Página Institucional de la SMV en
+la Plataforma Digital Única del Estado Peruano para Orientación al Ciudadano
+11
+12
+
+El Decreto Supremo N° 392-2020-EF fijó la UIT para el ejercicio 2021 en S/ 4,400.00.
+El Decreto Supremo N° 398-2021-EF fijó la UIT para el ejercicio 2022 en S/ 4,600.00.
+
+34
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+(www.gob.pe/smv)”, en observancia de lo dispuesto por el numeral 1 del artículo 7 de la
+“Política sobre difusión de proyectos normativos, normas legales de carácter general,
+agenda temprana y otros actos administrativos de la SMV”, aprobada por Resolución
+SMV N° 014-2014-SMV/01, y por lo dispuesto en el último párrafo del artículo 14 del
+Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01.
+Artículo 7º.- Transcribir la presente Resolución a Aenza
+S.A.A.
+Regístrese, comuníquese y publíquese.
+
+Carlos Rivero Zevallos
+Superintendente Adjunto
+Superintendencia Adjunta de Supervisión de Conductas de Mercados
+
+35
+
+

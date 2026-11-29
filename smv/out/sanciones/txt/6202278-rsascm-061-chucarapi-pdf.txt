@@ -1,0 +1,892 @@
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Resolución de Superintendencia Adjunta SMV
+Nº 061-2024-SMV/11
+Lima, 25 de setiembre de 2024
+
+Sumilla:
+
+Sancionar a CENTRAL AZUCARERA
+CHUCARAPI-PAMPA BLANCA S.A. con una
+(1) amonestación por haber incurrido en
+una (1) infracción de naturaleza leve,
+tipificada en el inciso 3.1 numeral 3 del
+Anexo I del Reglamento de Sanciones
+
+Administrado : CENTRAL AZUCARERA CHUCARAPI-PAMPA BLANCA S.A.
+Asunto
+
+: Procedimiento Administrativo Sancionador de Única Instancia
+Administrativa
+
+Tipo Principal : Inciso 3.1 del numeral 3 del Anexo I del Reglamento de Sanciones
+INFRACCIÓN LEVE
+Expediente N° :
+
+2024005008
+El Superintendente Adjunto
+
+de Supervisión de
+
+Conductas de Mercados
+VISTOS:
+El expediente administrativo N° 2024005008, conteniendo
+el procedimiento administrativo sancionador iniciado por la Intendencia General de
+Cumplimiento de Conductas de la Superintendencia del Mercado de Valores – SMV (en
+adelante, la IGCC), en contra de CENTRAL AZUCARERA CHUCARAPI-PAMPA
+BLANCA S.A. (en adelante, el Emisor); así como el Informe N° 712-2024-SMV/11.2 (en
+adelante, el Informe), emitido por la IGCC;
+CONSIDERANDO:
+I.
+
+FUNCIÓN Y COMPETENCIA DE LA SASCM
+
+1.
+Que, la IGCC —órgano instructor de los
+procedimientos administrativos sancionadores (en adelante, el PAS) a que se refiere el
+presente caso—, ha puesto en conocimiento de la Superintendencia Adjunta de
+Supervisión de Conductas de Mercados de la SMV (en adelante, SASCM), el PAS del
+expediente administrativo N° 2024005008 con el fin de que emita decisión como órgano
+sancionador de única instancia administrativa en dicho PAS. De este modo, la SASCM
+asume competencia en observancia en observancia del ejercicio de la función de
+
+1
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+supervisión y de la facultad sancionadora de la Superintendencia del Mercado de
+Valores - SMV establecidas mediante el Texto Único Concordado de su Ley Orgánica,
+Decreto Ley N° 26126 (en adelante, Ley Orgánica de la SMV), y en el Texto Único
+Ordenado de la Ley del Mercado de Valores, Decreto Legislativo N° 861, aprobado por
+Decreto Supremo N° 020-2023-EF (en adelante, TUO de la LMV); así como por lo
+previsto en el Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018SMV/01 (en adelante, Reglamento de Sanciones) y en los artículos 42 y 43 del
+Reglamento de Organización y Funciones de la SMV, aprobado por Decreto Supremo
+Nº 216-2011-EF (en adelante, ROF de la SMV), en el sentido de que es función
+específica de la SASCM, imponer sanciones en única instancia administrativa por
+la comisión de infracciones cuyo control de cumplimiento según sus
+competencias, corresponda a dicha Superintendencia Adjunta. Asimismo, la
+SASCM cuenta con las facultades para dictar medidas correctivas tendientes a revertir
+la situación alterada por la comisión de la infracción;
+II.
+
+HECHOS, CARGO, DESCARGOS Y ALEGATOS
+
+2.1
+
+Hecho
+
+2.
+Que, se evaluó si el Emisor cumplió con presentar
+oportunamente su información financiera;
+2.2
+
+Cargo
+
+3.
+Que, como resultado de dicha evaluación, mediante
+Oficio de Cargo N° 1243-2024-SMV/11.2 del 16 de abril de 2024 (en adelante, el Oficio
+de Cargo), se formuló un cargo contra el Emisor por haber presentado de manera
+incompleta los estados financieros intermedios consolidados al 30 de setiembre de 2023
+aprobados en sesión de directorio del 31 de octubre de 2023, que fueron completados
+por regularización del 18 de noviembre de 2023. (Expediente Nº 2023045954);
+4.
+Que, se imputó la comisión de la infracción tipificada
+en el inciso 3.1 del numeral 3 del Anexo I del Reglamento de Sanciones;
+2.3
+
+Descargos y alegatos
+
+5.
+Que, mediante escrito presentado el 30 de abril de
+2024, el Emisor presentó sus descargos, lo siguiente:
+“1. Estados financieros intermedios consolidados (…), sólo incluyendo el “Estado
+de Cambios en el Patrimonio Neto”, AL RESPECTO DEBO SEÑALAR QUE,
+dicha afirmación es inexacta ya que dicha información es validada por el
+MVNET, al momento de la carga y envío de la información, por lo cual ante
+cualquier error o, ausencia de algún dato, este es detectado por el propio
+sistema, no permitiendo el envío de la información; por lo que es imposible que
+se haya enviado la información incompleta correspondiente de los estados
+financieros correspondiente al III trimestre (…).
+2. Notas a los Estados Financieros, ya que solo incluía la carátula, AL RESPECTO
+DEBO SEÑALAR QUE, efectivamente por error involuntario se envió un archivo
+dañado el día 31 de octubre de 2023, por lo que con fecha 18 de noviembre y a
+solicitud de la INTENDENCIA GENERAL DE SUPERVISIÓN DE CONDUCTAS
+se procedió a regularizar la información correspondiente a la Notas de los
+estados financieros.
+
+2
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+3. Archivo estructurado XBRL se envió incompleto, AL RESPECTO DEBO
+SEÑALAR QUE, dicha afirmación es inexacta ya que dicha información es
+validada por el MVNET, al momento de la carga y del envío de la información
+debido a que, ante cualquier error o falta de algún dato, este es automáticamente
+detectado, no permitiendo el envío de la información.”
+6.
+Que, el Texto Único Ordenado de la Ley del
+Procedimiento Administrativo General, aprobado por Decreto Supremo N° 004-2019JUS (en adelante, TUO de la LPAG) contiene normas comunes para las actuaciones de
+la función administrativa del Estado y regula todos los procedimientos administrativos
+desarrollados en las entidades, incluyendo los procedimientos especiales. Asimismo, el
+numeral 3) del artículo 248 del TUO de la LPAG, señala los criterios referentes a la
+graduación de la sanción: (a) El beneficio ilícito resultante por la comisión de la
+infracción, (b) La probabilidad de detección de la infracción, (c) La gravedad del daño al
+interés público y/o bien jurídico protegido, (d) EI perjuicio económico causado, (e) La
+reincidencia, por la comisión de la misma infracción dentro del plazo de un (1) año desde
+que quedó firme la resolución que sancionó la primera infracción, (f) Las circunstancias
+de la comisión de la infracción; y, (g) La existencia o no de intencionalidad en la conducta
+del infractor;
+7.
+Que, el cargo formulado, los descargos presentados,
+y los criterios referentes a la graduación de la sanción han sido materia de evaluación
+en el Informe, el cual ha sido puesto en conocimiento de la SASCM;
+8.
+Que, en observancia de lo dispuesto por el numeral
+5 del artículo 255 del TUO de la LPAG, mediante Oficio N° 2987-2024-SMV/11 del 11
+de julio de 2024, se remitió al Emisor el Informe, para que éste pueda remitir sus
+alegatos en el plazo de cinco (5) días hábiles de notificado, los que a la fecha no han
+sido presentados;
+III.
+
+CUESTIONES A DETERMINAR
+9.
+
+Que, en el presente PAS corresponde determinar lo
+
+siguiente:
+(i)
+
+Si el Emisor incurrió o no en la infracción señalada en el Oficio de Cargo e Informe.
+
+(ii) Si corresponde o no imponer una sanción al Emisor.
+IV.
+
+ANÁLISIS
+
+4.1
+
+Normatividad aplicable
+
+10. Que, el artículo 31 del TUO de la LMV señala: “Lo
+dispuesto en el artículo anterior no releva al emisor de la entrega oportuna a la SMV y,
+en su caso, a la bolsa respectiva o entidad responsable de la conducción del mecanismo
+centralizado, de la información que una u otra le requieran y, necesariamente, la que se
+indica seguidamente:
+a) Sus estados e indicadores financieros, con la información mínima que de modo
+general señale la SMV, con una periodicidad no mayor al trimestre;
+11. Que, el artículo 3 de las Normas sobre Preparación
+y Presentación de Estados Financieros y Memoria Anual por parte de las Entidades
+Supervisadas por la Superintendencia del Mercado de Valores, aprobadas por
+Resolución SMV N° 016-2015-SMV/01 (en adelante, Normas sobre Preparación y
+
+3
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Presentación de EEFF), vigentes al momento de los hechos, establecen que la
+información financiera deberá ser remitida de forma obligatoria a través del Sistema del
+Mercado de Valores (MVNet) o por trámite documentario de la SMV, de configurarse los
+supuestos expresamente señalados en la Resolución SMV N° 010-2013-SMV/01 que
+aprueba el Reglamento del Sistema MVNet y SMV Virtual1 y que debe cumplir de
+manera conjunta con las siguientes condiciones2: (i) Presentarse de manera completa;
+(ii) Enviarse dentro de los plazos establecidos; (iii) Observar las especificaciones
+técnicas aprobadas por la SMV; y, (iv) Haber sido aprobada por el órgano societario
+respectivo, dejando constancia de ello en el escrito que se acompañe a la información;
+12. Que, el artículo 13 del Reglamento de Información
+Financiera, aprobado por Resolución CONASEV Nº 103-99-EF/94.10 (en adelante,
+Reglamento de Información Financiera) señala que los estados financieros
+consolidados son los estados financieros básicos que presentan la situación financiera,
+los resultados de las operaciones, los cambios en el patrimonio neto y los flujos de
+efectivo, de una matriz y sus subsidiarias, como si fuesen los de una sola empresa.
+Adicionalmente, las Especificaciones Técnicas para el envío de información financiera,
+aplicable a las empresas emisoras de valores inscritos, en el ítem 2.4 del numeral 2,
+precisa el contenido de los estados financieros consolidados según lo siguiente:
+“2.4 Estados Financieros Consolidados Trimestral
+Contenido:
+
+• Información General
+• Estado de Situación Financiera
+• Estado de Resultados
+• Estado de Resultados Integrales
+• Estado de Flujos de Efectivo Método Directo
+• Estado de Flujos de Efectivo Método Indirecto
+• Estado de Cambios en el Patrimonio (…)”
+13. Que, el 10 de diciembre de 2023, se publicaron las
+Normas sobre Preparación, Presentación y Difusión de Estados Financieros y Memoria
+Anual e Informe de Gerencia aplicables a las entidades supervisadas por la SMV,
+aprobadas por la Resolución de Superintendencia N° 013-2023-SMV/01 y vigentes a
+partir del 11 de diciembre de 2023 (en adelante, Nuevas Normas sobre Preparación,
+Presentación y Difusión de EEFF);
+14. Que, al respecto, es preciso indicar que el artículo 31
+del Reglamento de Información Financiera define a las notas a los estados financieros
+1
+
+A partir del 24 de marzo de 2024, entró en vigor el Reglamento del Sistema MVNet y SMV Virtual tras
+su aprobación mediante Resolución SMV Nº 004-2024-SMV/01 del 20 de marzo de 2024.
+
+2
+
+Es importante destacar que los requisitos para la presentación de información a la SMV se encuentran
+establecidos en los mismos términos por el artículo 5 de las Normas sobre Preparación, Presentación y
+Difusión de Estados Financieros y Memoria Anual e Informe de Gerencia aplicables a las entidades
+supervisadas por la SMV, aprobadas mediante Resolución SMV Nº 013-2023-SMV/01 del 06 de
+diciembre de 2023.
+
+4
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+como aclaraciones o explicaciones de hechos o situaciones, cuantificables o no, que
+forman parte integrante de todos y cada uno de los estados financieros, y deben leerse
+de manera conjunta con estos para una correcta interpretación;
+15. Que, el incumplimiento en la presentación oportuna
+de información financiera se encuentra tipificado en el inciso 3.1 del numeral 3 del Anexo
+I del Reglamento de Sanciones, que señala que constituye infracción leve: “Presentar
+fuera del plazo establecido, o hacerlo de manera incompleta, o, sin observar las
+especificaciones técnicas aprobadas por la SMV o sin comunicar la aprobación por parte
+del órgano societario correspondiente, a la SMV, a la Bolsa, a la entidad encargada del
+mecanismo centralizado de negociación o a cualquier otra entidad o sujeto del mercado
+de valores, la información financiera individual o consolidada auditada, los estados
+financieros intermedios individuales o consolidados, informe de gerencia, informe
+especial de auditoría, hechos de importancia y, memorias anuales.” (Resaltado
+agregado);
+16. Que, de acuerdo con el artículo 35 del Reglamento
+de Sanciones, dichas infracciones son sancionables con amonestación o multa no
+menor de una (1) UIT y hasta veinticinco (25) UIT;
+4.2
+
+Evaluación del caso
+
+17. Que, el expediente Nº 2024005008 que contiene la
+documentación del presente PAS, se aprecia que mediante Memorándum N° 296-2024SMV/11.1 del 19 de enero de 2024 (Expediente Nº 2024002344), la IGSC —órgano de
+la Superintendencia del Mercado de Valores – SMV que tiene dentro de sus funciones
+y facultades, la supervisión del cumplimiento de las normas aplicables a los emisores
+con valores inscritos en el RPMV—, remitió a la IGCC, el resultado de su evaluación, y
+específicamente lo referido al presente caso;
+18. Que, se debe tener presente que los procedimientos
+y formas legales con que la IGSC conduce su actividad de fiscalización y/o de
+supervisión y al concluirla con un informe de indicios de infracción, determinan que su
+pronunciamiento u opinión sobre un tema específico de supervisión —que inclusive
+puede contener una decisión, como por ejemplo, la adopción de medidas correctivas—
+, sea un opinión sobre el fondo del asunto; debiendo precisarse que dicha opinión y el
+informe de indicios de infracción de la IGSC no es vinculante para la IGCC, según se
+establece en el segundo párrafo del artículo 9 del Reglamento de Sanciones3 4;
+3
+
+En el artículo 245 del TUO de la LPAG se señala como formas o modos en que la actividad de fiscalización
+podría concluirse las siguientes: 1) Constancia de conformidad de la actividad desarrollada por el
+administrado; 2) Recomendación de mejoras o correcciones de la actividad desarrollada por el
+administrado; 3) La advertencia de la existencia de incumplimientos no susceptibles de ameritar la
+determinación de responsabilidades administrativas; 4) La recomendación del inicio de un procedimiento
+con el fin de determinar las responsabilidades administrativas que correspondan; 5) La adopción de
+medidas correctivas y 6) Otras formas según lo establezcan las leyes especiales.
+4
+Artículo 9.- INDAGACIONES PRELIMINARES COMO CONSECUENCIA DE ACCIONES DE
+SUPERVISIÓN
+(…)
+Cuando dichos órganos concluyen que existen indicios suficientes de posibles infracciones
+administrativas remiten los informes correspondientes a las Intendencias Generales de Cumplimiento, las
+que determinan si corresponde iniciar o no un procedimiento administrativo sancionador. De ser el caso,
+las Intendencias Generales de Cumplimiento podrán realizar inspecciones o investigaciones adicionales
+de los indicios reportados. En el caso de las posibles infracciones en el ámbito del Reglamento de la
+
+5
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+19. Que, de este modo se tiene que en la evaluación de
+los hechos relacionados con el presente PAS han intervenido y participado previamente
+a la emisión de la presente resolución, otros dos (2) órganos de la Superintendencia del
+Mercado de Valores – SMV, funcionalmente independientes entre sí y de este
+Despacho; primero la IGSC que en su oportunidad reportó los indicios de infracción
+mediante el memorándum antes señalado y luego la IGCC que, como resultado de su
+evaluación, formuló el Oficio de Cargo y el Informe; y en este punto del PAS corresponde
+al Despacho de la SASCM, emitir pronunciamiento conteniendo su decisión respecto al
+cargo mencionado, siendo preciso indicar que por la naturaleza del mismo, será una
+decisión de única instancia administrativa;
+20. Que, de manera previa al análisis correspondiente,
+se debe señalar que la formulación del cargo se basó en que el Emisor no comunicó la
+información financiera detallada en el Oficio de Cargo, dentro del plazo establecido por
+la normativa;
+21. Que, el cumplimiento de la obligación relativa a la
+presentación oportuna de información periódica y eventual por parte de los emisores de
+valores inscritos en el RPMV es necesario para la transparencia y funcionamiento
+adecuado del mercado de valores, y en ese sentido la transparencia de la información
+es un bien jurídico protegido, debiéndose señalar que la inobservancia de dicha
+obligación lo perjudica o afecta;
+22. Que, con relación a los descargos presentados por
+el Emisor corresponde señalar lo siguiente:
+(i)
+
+En el escrito de descargos, el Emisor argumenta lo siguiente: sobre los estados
+financieros intermedios consolidados, sostiene que cualquier posible error en la
+información es detectada por el MVNet durante el proceso de carga y envío de
+datos, y por consiguiente, sería el mismo sistema que no permitiría la carga de
+información incompleta, por lo que no cabe la posibilidad que hayan presentado
+el archivo incompleto; sobre las notas a los Estados Financieros, admite un error
+involuntario al enviar un archivo dañado el 31 de octubre de 2023, pero asegura
+haber subsanado la situación a requerimiento de la IGSC; y, sobre el archivo
+estructurado XBRL, reitera que cualquier error en la información sería detectado
+por el MVNet y no permitiría el envío del archivo incompleto.
+
+(ii)
+
+Como parte de las labores de instrucción, y según consta en el Informe, la IGCC
+revisó el Log del MVNet del Emisor del día 31 de octubre de 2023, fecha en la que
+se aprobaron los estados financieros intermedios consolidados al 30 de setiembre
+de 2023 y se envió por primera vez la información. De esta revisión, se observó
+que el Emisor ingresó al MVNet en dicha fecha y cargó la información
+correspondiente a la aprobación de los estados financieros mencionados, así
+como que se registró el envío de manera correcta, lo que sugiere que el MVNet
+no detectó ningún error en la presentación de esta información.
+
+(iii)
+
+En aplicación de los principios del procedimiento administrativo: presunción de
+
+Actividad de Financiamiento Participativo Financiero y sus Sociedades Administradoras, las indagaciones
+preliminares son realizadas por la Intendencia General de Investigación e Innovación, dependencia que
+de existir indicios suficientes de posibles infracciones administrativas determinará si corresponde iniciar o
+no un procedimiento administrativo sancionador.
+(…).
+
+6
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+veracidad5 y buena fe procedimental6, así como de lo dispuesto en el artículo 517
+del TUO de la LPAG, se considera veraz lo afirmado por el Emisor en cuanto a la
+presentación completa del archivo conteniendo los estados financieros
+intermedios consolidados y del archivo estructurado XBRL.
+(iv)
+
+No obstante, es importante señalar que en el escrito de descargos, el Emisor
+reconoce haber enviado un archivo dañado que contenía únicamente la carátula
+de las notas a los Estados Financieros, situación que fue corregida posteriormente
+el 18 de noviembre de 2023.
+
+23. Que, de esta manera, al haberse acreditado la
+conducta constitutiva de la infracción antes señalada y determinada la responsabilidad
+administrativa del Emisor, corresponde efectuar el cálculo de la sanción en atención a
+lo dispuesto por el principio de razonabilidad ;
+V.
+
+DETERMINACIÓN DE LA SANCIÓN
+
+24. Que, el incumplimiento respecto a la presentación
+completa de información financiera se encuentra tipificado en el inciso 3.1 del numeral
+3 del Anexo I del Reglamento de Sanciones, que señala que constituye infracción leve:
+“Presentar fuera del plazo establecido, o hacerlo de manera incompleta, o, sin observar
+las especificaciones técnicas aprobadas por la SMV o sin comunicar la aprobación por
+parte del órgano societario correspondiente, a la SMV, a la Bolsa, a la entidad encargada
+del mecanismo centralizado de negociación o a cualquier otra entidad o sujeto del
+5
+
+Artículo IV. Principios del procedimiento administrativo
+El procedimiento administrativo se sustenta fundamentalmente en los siguientes principios, sin
+perjuicio de la vigencia de otros principios generales del Derecho Administrativo:
+(…)
+1.7. Principio de presunción de veracidad.- En la tramitación del procedimiento
+administrativo, se presume que los documentos y declaraciones formulados por los
+administrados en la forma prescrita por esta Ley, responden a la verdad de los hechos que
+ellos afirman. Esta presunción admite prueba en contrario. (…)
+
+6
+
+Artículo IV. Principios del procedimiento administrativo
+(…)
+1.8. Principio de buena fe procedimental.- La autoridad administrativa, los administrados,
+sus representantes o abogados y, en general, todos los partícipes del procedimiento, realizan
+sus respectivos actos procedimentales guiados por el respeto mutuo, la colaboración y la buena
+fe. La autoridad administrativa no puede actuar contra sus propios actos, salvo los supuestos
+de revisión de oficio contemplados en la presente Ley. Ninguna regulación del procedimiento
+administrativo puede interpretarse de modo tal que ampare alguna conducta contra la buena fe
+procedimental.
+(…)
+
+7
+
+Artículo 51.- Presunción de veracidad
+51.1 Todas las declaraciones juradas, los documentos sucedáneos presentados y la
+información incluida en los escritos y formularios que presenten los administrados para la
+realización de procedimientos administrativos, se presumen verificados por quien hace uso de
+ellos, respecto a su propia situación, así como de contenido veraz para fines administrativos,
+salvo prueba en contrario. En caso de documentos emitidos por autoridades gubernamentales
+o por terceros, el administrado puede acreditar su debida diligencia en realizar previamente a
+su presentación las verificaciones correspondientes y razonables.
+(…)
+
+7
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+mercado de valores, la información financiera individual o consolidada auditada, los
+estados financieros intermedios individuales o consolidados, informe de gerencia,
+informe especial de auditoría, hechos de importancia y, memorias anuales.” (Subrayado
+agregado);
+25. Que, de acuerdo con el artículo 35 del Reglamento
+de Sanciones, dicha infracción es sancionable con amonestación o multa no menor de
+una (1) UIT y hasta veinticinco (25) UIT.
+CRITERIOS ESPECIALES DE SANCIÓN
+26. Que, a efectos de analizar la sanción
+correspondiente para esta clase de incumplimientos, se deben tener en cuenta los
+Criterios aplicables al procedimiento administrativo sancionador por
+incumplimiento de las normas que regulan la remisión de información periódica o
+eventual, aprobados por Resolución SMV Nº 006-2012-SMV/01, vigentes al momento
+de la comisión de la infracción (Criterios Especiales de Sanción);
+27. Que, sin embargo, se debe indicar que mediante el
+artículo 1 de la Resolución SMV N° 007-2023-SMV/01 del 04 de setiembre de 2023, se
+aprobó el Régimen de Gradualidad de Sanciones por presentación extemporánea
+de información financiera, memoria anual y hechos de importancia (Nuevo
+Régimen de Gradualidad de Sanciones), cuyo artículo 4 dispuso su vigencia a partir del
+01 de enero de 2024 y cuyo artículo 2 derogó los Criterios Especiales de Sanciones;
+28. Que, en atención a lo anterior, corresponde analizar
+si en el presente PAS se deberán aplicar las disposiciones del Nuevo Régimen de
+Gradualidad de Sanciones en virtud al Principio de Retroactividad Favorable,
+establecido en el numeral 5 del artículo 230 del TUO de la LPAG, que señala: “(…) son
+aplicables las disposiciones sancionadoras vigentes en el momento de incurrir el
+administrado en la conducta a sancionar, salvo que las posteriores le sean más
+favorables”;
+29. Que, en ese sentido, para efectos de la sanción, las
+normas antes mencionadas se encuentran concordantes con lo dispuesto por el numeral
+3) del artículo 2488 del TUO de la LPAG y el artículo 3449 del TUO de la LMV, que
+desarrollan los criterios de graduación de sanción: (i) los antecedentes de sanción del
+emisor, (ii) la reincidencia, (iii) las circunstancias de la comisión de la infracción, (iv) el
+perjuicio económico causado y su repercusión en el mercado, (v) el beneficio ilícito
+resultante de la comisión de la infracción, (vi) la probabilidad de detección de la
+8
+
+TUO de la LPAG
+Artículo 248.- Principios de la potestad sancionadora administrativa (…)
+3. Razonabilidad. - Las autoridades deben prever que la comisión de la conducta sancionable no resulte
+más ventajosa para el infractor que cumplir las normas infringidas o asumir la sanción. Sin embargo, las
+sanciones a ser aplicadas deben ser proporcionales al incumplimiento calificado como infracción,
+observando los siguientes criterios que se señalan a efectos de su graduación (…).
+
+9
+
+TUO de la LMV
+Artículo 344.- Criterios a Considerar. - Las sanciones administrativas que se impongan deberán tomar
+en cuenta los antecedentes del infractor, las circunstancias de la comisión de la infracción, el perjuicio
+causado y su repercusión en el mercado, clasificándose de acuerdo a los mencionados criterios en muy
+graves, graves o leves.
+
+8
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+infracción, (vii) la gravedad del daño al interés público y/o bien jurídico protegido y (viii)
+la existencia o no de intencionalidad en la conducta del infractor.
+30. Que, con relación a la gravedad del daño al interés
+público y/o bien jurídico protegido, se debe indicar que la presentación de
+información financiera oportuna tiene por finalidad permitir que los inversionistas
+adopten decisiones de inversión adecuadamente informados. De esta manera se
+protege a los inversionistas y se reduce la asimetría en el acceso a la información, por
+lo tanto, el bien jurídico protegido es la transparencia del mercado de valores, que al ser
+transgredida afecta al interés público. En tal sentido, la infracción incurrida por el Emisor
+afecta la transparencia del mercado de valores;
+31. Que, respecto a los antecedentes de sanción, el
+artículo 25 del Reglamento de Sanciones establece que son antecedentes del infractor,
+las sanciones que le son impuestas por la SMV y que quedaron firmes dentro de los
+cuatro (4) años anteriores al momento de la comisión de la infracción por sancionar.
+Asimismo, no se consideran antecedentes, la comisión de la misma infracción en el año
+previo a la infracción por sancionar, toda vez que esta comisión sería calificada como
+reincidencia. En aplicación de dicho criterio, se ha verificado que el Emisor cuenta con
+antecedentes de sanción, según se detallan en el Informe;
+32. Que, sobre la reincidencia del infractor, el literal b)
+del artículo 25 del Reglamento de Sanciones establece que se tiene en cuenta aquella
+sanción firme impuesta por la SMV dentro del plazo de un (1) año anterior a la comisión
+de la infracción por sancionar. Al respecto, se ha verificado que no existe reincidencia
+por parte del Emisor;
+33. Que, con relación a las circunstancias de la
+comisión de la infracción, se ha verificado que el Emisor presentó de manera
+incompleta los estados financieros intermedios consolidados al 30 de setiembre de 2023
+aprobados en sesión de directorio del 31 de octubre de 2023; debido a que, el 31 de
+octubre de 2023, enviaron un archivo incompleto de las Notas a los Estados Financieros
+que solo incluía la carátula, que fue completado mediante regularización del 18 de
+noviembre de 2023;
+34. Que, respecto al perjuicio económico y su
+repercusión en el mercado, se considera que si bien por su naturaleza, ambos criterios
+no pueden ser medidos fiablemente; se puede reconocer que el incumplimiento
+cometido por el Emisor tiene una repercusión negativa en el mercado, toda vez que no
+se ha difundido oportunamente la información financiera analizada. Sin embargo, se
+debe mencionar, que a la fecha, no ha existido reclamo o denuncia de algún accionista
+y/o inversionista contra el Emisor, por lo que se puede afirmar que no se ha evidenciado
+que los incumplimientos hayan producido un perjuicio cuantificable, entendiéndose
+como un daño económico ocasionado a uno o varios inversionistas;
+35. Que, con relación al beneficio ilícito resultante por
+la comisión de la infracción, se puede afirmar que no se cuenta con elementos
+suficientes para indicar que el Emisor obtuvo un beneficio ilegal como consecuencia de
+la comisión de la infracción bajo evaluación en el presente PAS ;
+36. Que, respecto a la probabilidad de detección de la
+infracción cometida, se debe señalar que la probabilidad es alta, debido a que esta
+clase de incumplimientos son corroborados por la propia SMV mediante acciones
+
+9
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+periódicas de control;
+37. Que, con relación a la existencia o no de
+intencionalidad en la conducta del infractor , se considera que el accionar del Emisor
+no fue intencional, sin embargo, sí se evidencia una falta en el deber de diligencia, pues
+conoce los plazos de la comunicación oportuna de hechos de importancia en su
+condición de emisor con valores inscritos en el RPMV;
+38. Que, en adición a lo anterior, corresponde indicar
+que en el presente PAS se ha verificado que no se han presentado supuestos eximentes
+ni atenuantes de responsabilidad establecidos en el artículo 257 del TUO de la LPAG10,
+concordantes con los artículo 2611 y 2712 del Reglamento de Sanciones;
+Evaluación del Principio de Retroactividad Favorable
+39. Que, frente a esta situación y en aplicación del
+principio de retroactividad benigna, señalada en el numeral 5 del artículo 230 del TUO
+
+10
+
+“Artículo 257°.- Eximentes y atenuantes de responsabilidad por infracciones
+1.- Constituyen condiciones eximentes de la responsabilidad por infracciones las siguientes:
+a) El caso fortuito o la fuerza mayor debidamente comprobada.
+b) Obrar en cumplimiento de un deber legal o el ejercicio legítimo del derecho de defensa.
+c) La incapacidad mental debidamente comprobada por la autoridad competente, siempre que esta
+afecte la aptitud para entender la infracción.
+d) La orden obligatoria de autoridad competente, expedida en ejercicio de sus funciones.
+e) El error inducido por la Administración o por disposición administrativa confusa o ilegal.
+f) La subsanación voluntaria por parte del posible sancionado del acto u omisión imputado como
+constitutivo de infracción administrativa, con anterioridad a la notificación de la imputación de cargos a
+que se refiere el inciso 3) del artículo 235.
+2.- Constituyen condición es atenuantes de la responsabilidad por infracciones las siguientes:
+a) Si iniciado un procedimiento administrativo sancionador el infractor reconoce su responsabilidad de
+forma expresa y por escrito.
+En los casos en que la sanción aplicable sea una multa esta se reduce hasta un monto no menor de la
+mitad de su importe.
+b) Otros que se establezcan por norma especial.”
+
+11
+
+“Artículo 26.- ATENUANTES DE RESPONSABILIDAD POR INFRACCIONES
+Constituyen condiciones atenuantes de la responsabilidad por infracciones las siguientes:
+a) Reconocimiento de responsabilidad del infractor de forma expresa y por escrito, una vez iniciado el
+procedimiento administrativo sancionador.
+Cuando la sanción aplicable sea una multa, ésta se reduce, teniendo en cuenta lo siguiente:
+(…)
+3. Si el reconocimiento se presenta de manera posterior al vencimiento del plazo otorgado para formular
+alegaciones al informe de instrucción y hasta antes de la emisión de la resolución de sanción, el monto
+de reducción será de diez por ciento (10%)”.
+“Artículo 27.- EXIMENTES DE RESPONSABILIDAD POR INFRACCIONES
+Constituyen condiciones eximentes de la responsabilidad por infracciones las siguientes:
+a) El caso fortuito, la fuerza mayor u otra situación excepcional que, a criterio de la SMV, fuese
+equiparable al caso fortuito o fuerza mayor debidamente comprobada.
+b) Obrar en cumplimiento de un deber legal o el ejercicio legítimo de un derecho de defensa.
+c) La incapacidad mental debidamente comprobada por la autoridad competente, siempre que esta
+afecte la aptitud para entender la infracción.
+d) La orden obligatoria de autoridad competente, expedida en ejercicio de sus funciones.
+e) El error inducido por la Administración o por disposición administrativa confusa o ilegal.
+f) La subsanación voluntaria por parte del posible sancionado del acto u omisión imputado como
+constitutivo de infracción administrativa, con anterioridad a la notificación de la imputación de cargos
+a que se refiere el inciso 3) del artículo 253 de la LPAG y siempre que no se hubiese cursado
+comunicación exigiendo el cumplimiento de la obligación”.
+
+12
+
+10
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+de la LPAG13, por la cual es posible aplicar normas sancionadoras posteriores a la
+comisión del ilícito siempre que beneficien al administrado, se procederá a graduar la
+sanción que corresponda, teniendo en cuenta los Criterios Especiales de Sanción y
+también el Nuevo Régimen de Gradualidad de Sanciones;
+Sobre la aplicación de sanción de Amonestación
+40. Que, teniendo en cuenta los criterios detallados en
+este apartado, procedemos a evaluar las consideraciones para la aplicación de la
+sanción de amonestación teniendo en cuenta los apartados (i) y (ii)14 del numeral 4.2 de
+los Criterios Especiales de Sanción y el numeral 6.115 del artículo 6 del Nuevo Régimen
+de Gradualidad de Sanciones;
+41. Que, del contraste de ambas normas, podemos
+señalar que para el caso concreto siendo que no hay presencia de agravantes, los
+requisitos establecidos por los Criterios Especiales de Sanción son menores a los
+requisitos que señala el Nuevo Régimen de Gradualidad de Sanciones. Sin embargo,
+se deja indicado que el requisito adicional señalado en el Nuevo Régimen de
+Gradualidad de Sanciones, que el sujeto infractor no sea reincidente, el Emisor también
+lo cumple en este caso;
+42. Que, de acuerdo con lo anterior, el Nuevo Régimen
+de Gradualidad de Sanciones no es más beneficio para el Emisor en el caso concreto,
+con lo cual se procederá a aplicar las normas vigentes a la fecha de la comisión de los
+hechos, es decir, los Criterios Especiales de Sanción;
+43.
+
+Que, en tal sentido, el inciso ii) del numeral 4.2 de los
+
+13
+
+Artículo 230.- Principios de la potestad sancionadora administrativa
+La potestad sancionadora de todas las entidades está regida adicionalmente por los siguientes principios
+especiales:
+(…)
+5. Irretroactividad.- Son aplicables las disposiciones sancionadoras vigentes en el momento de incurrir el
+administrado en la conducta a sancionar, salvo que las posteriores le sean más favorables.
+(…)
+14
+4.2. PAUTAS PARA LA APLICACIÓN DE LOS CRITERIOS
+(i) La aplicación de las siguientes pautas asumen la inexistencia de los agravantes desarrolladas en el punto
+V del presente acápite.
+(ii) Se podrá aplicar la sanción de amonestación cuando concurrentemente se cumpla con lo siguiente: (i)
+la afectación a la transparencia en el mercado sea mínima; ii) la infracción cometida no haya ocasionado
+un perjuicio concreto a los inversionistas o asociados; (iii) el sujeto infractor no cuente con antecedentes o
+teniéndolos se trate de infracciones tipificadas como faltas leves impuestas en los cuatro (4) años anteriores
+a la comisión de la infracción que se evalúa; (iv) el sujeto infractor no haya obtenido un beneficio por su
+conducta ilegal; y (v) no se haya acreditado que el infractor actuó con dolo en la comisión de la infracción.
+15
+Artículo 6.- PAUTAS PARA LA APLICACIÓN DEL REGIMEN DE GRADUALIDAD
+6.1 CONSIDERACIONES PARA LA APLICACIÓN DE LA SANCIÓN DE AMONESTACIÓN
+Se podrá aplicar la sanción de amonestación cuando concurrentemente se cumplan los siguientes
+supuestos:
+a. Cuando la afectación a la transparencia en el mercado sea mínima. Este enunciado está vinculado al
+criterio de la gravedad del daño al interés público y/o bien jurídico protegido;
+b. La infracción cometida no haya ocasionado un perjuicio concreto a los inversionistas o asociados;
+c. El sujeto infractor no cuente con antecedentes o teniéndolos se traten de sanciones correspondientes a
+infracciones leves impuestas por la SMV que hubieran adquirido firmeza en los cuatro (4) años anteriores
+a la comisión de la infracción que se evalúa;
+d. El sujeto infractor no sea reincidente;
+e. El infractor no haya obtenido beneficios por su infracción administrativa; y,
+f. No se haya acreditado que el infractor actuó con intencionalidad en la comisión de la infracción.
+
+11
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Criterios Especiales de Sanción señala que se podrá aplicar la sanción de amonestación
+cuando concurrentemente se cumpla con lo siguiente: (i) La afectación a la
+transparencia en el mercado sea mínima; (ii) La infracción cometida no haya ocasionado
+un perjuicio concreto a los inversionistas o asociados; (iii) El sujeto infractor no cuente
+con antecedentes o teniéndolos se trate de infracciones tipificadas como faltas leves
+impuestas en los cuatro (4) años anteriores a la comisión de la infracción que se evalúa;
+(iv) El sujeto infractor no haya obtenido un beneficio por su conducta ilegal; y, (v) No se
+haya acreditado que el infractor actuó con dolo en la comisión de la infracción;
+44. Que, como se detalló en la evaluación de los
+Criterios Especiales de Sanción, esta Superintendencia Adjunta puede señalar que: (i)
+En el presente caso, la afectación a la transparencia en el mercado fue mínima; (ii) La
+infracción cometida no ha ocasionado un perjuicio concreto a los inversionistas o
+asociados, toda vez que no se ha registrado algún tipo de denuncia ni recepción de
+indicio al respecto; (iii) Si bien el Emisor cuenta con antecedentes de infracción, estos
+antecedentes se trata de infracciones tipificadas como faltas leves; (iv) El sujeto infractor
+no ha obtenido un beneficio por su conducta ilegal; y, (v) No se ha acreditado que el
+infractor actuó con dolo en la comisión de la infracción;
+45. Que, por lo tanto, habiéndose cumplido de manera
+concurrente con lo señalado en el acápite (ii) del numeral 4.2 de los Criterios Especiales
+de Sanción, vigentes a la fecha de la comisión de la infracción, y de la evaluación
+efectuada por esta Superintendencia Adjunta corresponde imponer al Emisor como
+sanción una (1) amonestación por el incumplimiento en la presentación extemporánea
+de los estados financieros intermedios consolidados al 30 de setiembre de 2023; y
+Estando a lo dispuesto en los numerales 14 y 36 del
+artículo 43 del Reglamento de Organización y Funciones de la Superintendencia del
+Mercado de Valores – SMV, aprobado por Decreto Supremo N° 216-2011-EF;
+RESUELVE:
+Artículo 1º.- Declarar que CENTRAL AZUCARERA
+CHUCARAPI-PAMPA BLANCA S.A. ha incurrido en una (1) infracción de naturaleza
+leve, tipificada en el inciso 3.1 del numeral 3 del Anexo I del Reglamento de Sanciones,
+aprobado por Resolución SMV N° 035-2018-SMV/01, al haber presentado
+extemporáneamente los estados financieros intermedios consolidados al 30 de
+setiembre de 2023.
+Artículo 2º.- Sancionar a CENTRAL AZUCARERA
+CHUCARAPI-PAMPA BLANCA S.A. con una (1) amonestación, por lo dispuesto en el
+artículo 1° de la presente Resolución.
+Artículo 3º.- La presente Resolución no agota la vía
+administrativa, pudiendo ésta ser impugnada ante esta Superintendencia Adjunta de
+Supervisión de Conductas de Mercados mediante la interposición del recurso de
+reconsideración, recurso administrativo reconocido en el artículo 218 del Texto Único
+Ordenado de la Ley del Procedimiento Administrativo General – Ley N° 27444, aprobado
+por Decreto Supremo N° 004-2019-JUS, dentro del plazo de quince (15) días hábiles,
+contado a partir del día siguiente de su notificación.
+Artículo 4º.- En caso que la presente Resolución no
+sea objeto de impugnación, deberá ser publicada en la “Página Institucional de la SMV
+
+12
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+en la Plataforma Digital Única del Estado Peruano para Orientación al Ciudadano
+(www.gob.pe/smv)”, en observancia de lo dispuesto por el numeral 1 del artículo 7 de la
+“Política sobre difusión de proyectos normativos, normas legales de carácter general,
+agenda temprana y otros actos administrativos de la SMV”, aprobada por Resolución
+SMV N° 014-2014-SMV/01, y por lo dispuesto en el último párrafo del artículo 14 del
+Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01.
+Artículo 5º.- Transcribir la presente Resolución a
+CENTRAL AZUCARERA CHUCARAPI-PAMPA BLANCA S.A.
+Regístrese, comuníquese y publíquese,
+
+Carlos Rivero Zevallos
+Superintendente Adjunto
+Superintendencia Adjunta de Supervisión de Conductas de Mercados
+
+13
+
+

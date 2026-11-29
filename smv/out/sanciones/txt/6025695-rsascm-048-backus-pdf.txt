@@ -1,0 +1,2200 @@
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Resolución de Superintendencia Adjunta SMV
+Nº 048-2024-SMV/11
+Lima, 07 de agosto de 2024
+
+Sumilla:
+
+Sancionar a Unión de Cervecerías
+Peruanas Backus y Johnston S.A.A. con
+una multa total de 105 UIT por haber
+incurrido en catorce (14) infracciones
+leves tipificadas en el inciso 3.1 del
+numeral 3 del Anexo I y quince (15)
+infracciones grave tipificada en el inciso
+2.10 del numeral 2 del Anexo I del
+Reglamento de Sanciones.
+
+UNIÓN DE CERVECERÍAS PERUANAS BACKUS Y
+JOHNSTON S.A.A.
+
+Administrado
+
+:
+
+Asunto
+
+:
+
+Procedimiento Administrativo Sancionador de única y
+doble instancia administrativa
+
+Tipo Principal
+
+:
+
+Inciso 2.10 numeral 2, e inciso 3.1 del numeral 3 del
+Anexo I del Reglamento de Sanciones
+INFRACCIONES LEVES Y GRAVES
+
+Expediente N°
+
+:
+
+2023044167
+El Superintendente Adjunto de Supervisión de
+
+Conductas de Mercados
+VISTOS:
+El expediente administrativo N° 2023044167,
+conteniendo el procedimiento administrativo sancionador iniciado por la Intendencia
+General de Cumplimiento de Conductas de la Superintendencia del Mercado de
+Valores – SMV (en adelante, la IGCC), en contra de Unión de Cervecerías Peruanas
+Backus y Johnston S.A.A. (en adelante, el Emisor); así como el Informe N° 551-2024SMV/11.2 (en adelante, el Informe) y el Informe N° 1006-2024-SMV/11.2 (Informe
+Complementario), emitidos por la IGCC;
+CONSIDERANDO:
+
+I.
+
+FUNCIÓN Y COMPETENCIA DE LA SASCM
+
+1. Que, la IGCC —órgano instructor de los
+procedimientos administrativos sancionadores (en adelante, el PAS) a que se refiere
+
+1
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+el presente caso—, ha puesto en conocimiento de la Superintendencia Adjunta de
+Supervisión de Conductas de Mercados de la SMV (en adelante, SASCM), el PAS
+del expediente administrativo N° 2023044167, con el fin de que emita decisión como
+órgano sancionador de primera o de única instancia administrativa, según
+corresponda al tipo de las infracciones evaluadas en dicho PAS. De este modo, la
+SASCM asume competencia en observancia del ejercicio de la función de supervisión
+y de la facultad sancionadora de la Superintendencia del Mercado de Valores – SMV
+establecidas mediante el Texto Único Concordado de su Ley Orgánica, Decreto Ley
+Nº 26126 (en adelante, LOSMV), y el Texto Único Ordenado de la Ley del Mercado
+de Valores, Decreto Legislativo N° 861, aprobado por Decreto Supremo N° 020-2023EF-11 (en adelante, TUO LMV); así como por lo previsto en el Reglamento de
+Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01 (en adelante,
+Reglamento de Sanciones); y, en los artículos 42 y 43 del Reglamento de
+Organización y Funciones de la Superintendencia del Mercado de Valores – SMV,
+aprobado por Decreto Supremo Nº 216-2011-EF (en adelante, ROF-SMV), en el
+sentido de que es función específica de la SASCM, imponer sanciones en
+primera o en única instancia administrativa, según corresponda al tipo de las
+infracciones evaluadas cuyo control de cumplimiento corresponda a la referida
+Superintendencia Adjunta. Asimismo; la SASCM cuenta con las facultades para
+dictar medidas correctivas tendientes a revertir la situación alterada por la comisión
+de la infracción;
+2. Que, respecto a los cargos referidos a presentación
+extemporánea e incompleta de hechos de importancia, así como presentación
+extemporánea de los estados financieros, les corresponde una única instancia
+administrativa de conformidad con el segundo párrafo del artículo 14 del Reglamento
+de Sanciones y el numeral 14 del artículo 43 del ROF-SMV, los cuales establecen
+que, entre otras, es función específica del Superintendente Adjunto de la SASCM,
+imponer sanciones en única instancia administrativa por la comisión de infracciones
+sobre oportunidad en la presentación de información periódica y eventual, cuyo
+control de cumplimiento corresponda a la SASCM, resolviendo el Superintendente
+Adjunto de la SASCM los recursos de reconsideración que se formulen contra los
+pronunciamientos que emite en única instancia administrativa;
+3. Que, respecto a los cargos referidos a la omisión
+de presentación de un hecho de importancia, le corresponde dos (2) instancias
+administrativas de conformidad con el primer párrafo del artículo 14 del Reglamento
+de Sanciones y el numeral 13 del artículo 43 del ROF-SMV, los cuales establecen
+que, entre otras, es función específica del Superintendente Adjunto de la SASCM,
+imponer sanciones en primera instancia administrativa por la comisión de
+infracciones cuyo control de cumplimiento corresponda a la SASCM.
+Complementario a ello, de conformidad con el artículo 15 del Reglamento de
+Sanciones y el numeral 26 del artículo 12 del ROF-SMV, el Superintendente del
+Mercado de Valores resuelve las apelaciones contra las resoluciones emitidas en
+primera instancia por el Superintendente Adjunto de la SASCM, con excepción de los
+procedimientos de instancia única;
+
+1
+
+Mediante Decreto Supremo N° 020-2023-EF, publicado el 10 de febrero de 2023 en el Diario Oficial El
+Peruano se aprobó el Texto Único Ordenado de la Ley del Mercado de Valores, Decreto Legislativo N°
+861.
+
+2
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+II.
+
+HECHOS, CARGOS Y DESCARGOS DEL EMISOR
+
+2.1
+
+Hechos
+
+4. Que, se evaluó si el Emisor cumplió o no con
+divulgar al mercado de valores los hechos de importancia y presentó de manera
+oportuna información financiera y Memoria Anual;
+2.2
+
+Cargos
+
+5. Que, como resultado de dicha evaluación,
+mediante Oficio Nº 5055-2023-SMV/11.2 del 14 de noviembre de 2023 (en adelante,
+Oficio de Cargos), se formularon al Emisor los siguientes cargos:
+HECHOS DE IMPORTANCIA
+Omisión en la comunicación de hechos de importancia
+-
+
+Cargo 1: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 30 de setiembre de
+2021, que debió ser presentado a más tardar el 15 de octubre de 2021; no
+obstante, hasta la fecha de emisión del Oficio de Cargos y de notificado el
+Informe no fue remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 30 de junio de 2021, presentado el 02 de
+agosto de 2021, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 30/06/2021 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2021029837)
+
+-
+
+Cargo 2: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de octubre de
+2021, que debió ser presentado a más tardar el 15 de noviembre de 2021; no
+obstante, hasta la fecha de emisión del Oficio de Cargos y de notificado el
+Informe no fue remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 30 de setiembre de 2021, presentado el
+02 de noviembre de 2021, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 30/09/2021 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2021041393).
+
+-
+
+Cargo 3: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 30 de noviembre de
+2021, que debió ser presentado a más tardar el 15 de diciembre de 2021; no
+obstante, hasta la fecha de emisión del Oficio de Cargos y de notificado el
+Informe no fue remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 30 de setiembre de 2021, presentado el
+02 de noviembre de 2021, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 30/09/2021 SI debe presentar
+
+3
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2021041393).
+-
+
+Cargo 4: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de diciembre de
+2021, que debió ser presentado a más tardar el 14 de enero de 2022; no
+obstante, hasta la fecha de emisión del Oficio de Cargos y de notificado el
+Informe no fue remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 30 de setiembre de 2021, presentado el
+02 de noviembre de 2021, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 30/09/2021 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2021041393).
+
+-
+
+Cargo 5: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de enero de 2022,
+que debió ser presentado a más tardar el 14 de febrero de 2022; no obstante,
+hasta la fecha de emisión del Oficio de Cargos y de notificado el Informe no fue
+remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 30 de setiembre de 2021, presentado el
+02 de noviembre de 2021, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 30/09/2021 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2021041393).
+
+-
+
+Cargo 6: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 28 de febrero de
+2022, que debió ser presentado a más tardar el 14 de marzo de 2022; no
+obstante, hasta la fecha de emisión del Oficio de Cargos y de notificado el
+Informe no fue remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 31 de diciembre de 2021, presentado el
+15 de febrero de 2022, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 31/12/2021 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2022006581).
+
+-
+
+Cargo 7: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de marzo de 2022,
+que debió ser presentado a más tardar el 18 de abril de 2022; no obstante, hasta
+la fecha de emisión del Oficio de Cargos y de notificado el Informe no fue
+remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 31 de diciembre de 2021, presentado el
+15 de febrero de 2022, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 31/12/2021 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2022006581).
+
+4
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+-
+
+Cargo 8: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 30 de abril de 2022,
+que debió ser presentado a más tardar el 16 de mayo de 2022, no obstante,
+hasta la fecha de emisión del Oficio de Cargos y de notificado el Informe no fue
+remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 31 de marzo de 2022, comunicado el 03
+de mayo de 2022, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 31/03/2022 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2022019515).
+
+-
+
+Cargo 9: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de julio de 2022,
+que debió ser presentado a más tardar el 12 de agosto de 2022; no obstante,
+hasta la fecha de emisión del Oficio de Cargos y de notificado el Informe no fue
+remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 30 de junio de 2022, comunicado el 01 de
+agosto de 2022, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 30/06/2022 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2022032098).
+
+-
+
+Cargo 10: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de octubre de
+2022, que debió ser presentado a más tardar el 15 de noviembre de 2022; no
+obstante, hasta la fecha de emisión del Oficio de Cargos y de notificado el
+Informe no fue remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 30 de setiembre de 2022, comunicado el
+02 de noviembre de 2022, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 30/09/2022 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2022044324).
+
+-
+
+Cargo 11: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 30 de abril de 2023,
+que debió ser presentado a más tardar el 15 de mayo de 2023; no obstante,
+hasta la fecha de emisión del Oficio de Cargos y de notificado el Informe no fue
+remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 31 de marzo de 2023, comunicado el 02
+de mayo de 2023, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 31/03/2023 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2023020320).
+
+-
+
+Cargo 12: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de mayo de 2023,
+que debió ser presentado a más tardar el 14 de junio de 2023; no obstante, hasta
+
+5
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+la fecha de emisión del Oficio de Cargos y de notificado el Informe no fue
+remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 31 de marzo de 2023, comunicado el 02
+de mayo de 2023, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 31/03/2023 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2023020320).
+-
+
+Cargo 13: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 30 de junio de 2023,
+que debió ser presentado a más tardar el 14 de julio de 2023; no obstante, hasta
+la fecha de emisión del Oficio de Cargos y de notificado el Informe no fue
+remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 31 de marzo de 2023, comunicado el 02
+de mayo de 2023, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 31/03/2023 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados.” (Expediente
+N° 2023020320).
+
+-
+
+Cargo 14: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de julio de 2023,
+que debió ser presentado a más tardar el 14 de agosto de 2023; no obstante,
+hasta la fecha de emisión del Oficio de Cargos y de notificado el Informe no fue
+remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 30 de junio de 2023, comunicado el 01 de
+agosto de 2023, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 30/06/2023 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados” (Expediente
+N° 2023033559).
+
+-
+
+Cargo 15: La no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de agosto de 2023,
+que debió ser presentado a más tardar el 14 de setiembre de 2023; no obstante,
+hasta la fecha de emisión del Oficio de Cargos y de notificado el Informe no fue
+remitido.
+Cabe indicar que en el hecho de importancia sobre la aprobación de los estados
+financieros intermedios individuales al 30 de junio de 2023, comunicado el 01 de
+agosto de 2023, el Emisor declaró “Que, UNION DE CERVECERIAS
+PERUANAS BACKUS Y JOHNSTON S.A.A. al 30/06/2023 SI debe presentar
+reporte de posición mensual en instrumentos financieros derivados” (Expediente
+N° 2023033559).
+
+Comunicación extemporánea e incompleta de hechos de importancia
+-
+
+Cargo 16: La comunicación incompleta como hecho de importancia sobre la
+designación de la sociedad de auditoría, siendo que en el hecho de importancia
+del 30 de marzo de 2022 indicó que la Junta de Accionistas Obligatoria Anual
+aprobó, entre otros, la designación de Auditores Externos para el ejercicio 2022,
+
+6
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+sin embargo no indicó la Sociedad Auditora que realizaría los trabajos de
+auditoría, lo cual fue recién comunicado al día siguiente, mediante regularización
+con otro hecho de importancia del 31 de marzo de 2022 indicando que designó
+como sociedad de auditoría a Gaveglio, Aparicio y Asociados Sociedad Civil de
+Responsabilidad Limitada; por lo que dicha información debió ser comunicada el
+30 de marzo de 2022, no obstante fue comunicado el 31 de marzo de 2022
+(Expediente N° 2022013459).
+-
+
+Cargo 17: La comunicación extemporánea como hecho de importancia del
+reporte de la posición en instrumentos financieros derivados al 31 de mayo de
+2022, que debió ser presentado a más tardar el 14 de junio de 2022; no obstante,
+fue remitido el 16 de junio de 2022 (Expediente N° 2022025412).
+
+-
+
+Cargo 18: La comunicación extemporánea como hecho de importancia del
+reporte de la posición en instrumentos financieros derivados al 30 de junio de
+2022, que debió ser presentado a más tardar el 14 de julio de 2022, no obstante,
+fue remitido el 12 de agosto de 2022 (Expediente N° 2022033763).
+
+-
+
+Cargo 19: La comunicación extemporánea como hecho de importancia del
+reporte de la posición en instrumentos financieros derivados al 31 de agosto de
+2022, que debió ser presentado a más tardar el 14 de setiembre de 2022; no
+obstante, fue remitido el 17 de diciembre de 2022 (Expediente N° 2022050189).
+
+-
+
+Cargo 20: La comunicación extemporánea como hecho de importancia del
+reporte de la posición en instrumentos financieros derivados al 30 de setiembre
+de 2022, que debió ser presentado a más tardar el 14 de octubre de 2022; no
+obstante, fue remitido el 17 de diciembre de 2022 (Expediente N° 2022050189).
+
+-
+
+Cargo 21: La comunicación extemporánea como hecho de importancia del
+reporte de la posición en instrumentos financieros derivados al 31 de diciembre
+de 2022, que debió ser presentado a más tardar el 16 de enero de 2023; no
+obstante, fue remitido el 19 de abril de 2023 (Expediente N° 2023017608).
+
+-
+
+Cargo 22: La comunicación extemporánea como hecho de importancia del
+reporte de la posición en instrumentos financieros derivados al 31 de enero de
+2023, que debió ser presentado a más tardar el 14 de febrero de 2023; no
+obstante, fue remitido el 19 de abril de 2023 (Expediente N° 2023017608).
+
+-
+
+Cargo 23: La comunicación extemporánea como hecho de importancia del
+reporte de la posición en instrumentos financieros derivados al 28 de febrero de
+2023, que debió ser presentado a más tardar el 15 de marzo de 2023; no
+obstante, fue remitido el 19 de abril de 2023 (Expediente N° 2023017608).
+
+-
+
+Cargo 24: La comunicación incompleta como hecho de importancia sobre la
+designación de la sociedad de auditoría, siendo que en el hecho de importancia
+del 31 de marzo de 2023 indicó que la Junta de Accionistas Obligatoria Anual
+aprobó, entre otros, la designación de Auditores Externos para el ejercicio 2023,
+sin embargo no indicó la Sociedad Auditora que realizaría los trabajos de
+auditoría, lo cual fue recién comunicado vía regularización con otro hecho de
+importancia del 05 de abril de 2023 indicando que designó como sociedad de
+auditoría a Gaveglio, Aparicio y Asociados Sociedad Civil de Responsabilidad
+Limitada; por lo que dicha información debió ser comunicada el 31 de marzo de
+2023, no obstante fue comunicado el 05 de abril de 2023 (Expediente N°
+2023014932).
+
+7
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+-
+
+Cargo 25: La comunicación extemporánea como hecho de importancia del
+reporte de la posición en instrumentos financieros derivados al 31 de marzo de
+2023, que debió ser presentado a más tardar el 18 de abril de 2023; no obstante,
+fue remitido el 19 de abril de 2023 (Expediente N° 2023017608).
+
+-
+
+Cargo 26: La comunicación extemporánea como hecho de importancia de la
+aprobación de los Estados Financieros Intermedios Consolidados al 31 de marzo
+de 2023 por parte de la Gerencia General ocurrido el 15 de mayo de 2023, que
+debió ser comunicada el día de aprobado por la Gerencia General; no obstante,
+fue remitido el 16 de mayo de 2023 (Expediente Nº 2023022591).
+
+-
+
+Cargo 27: La comunicación extemporánea como hecho de importancia de la
+aprobación de los Estados Financieros Anuales Auditados Consolidados al 31
+de diciembre de 2022 por parte de la Gerencia General ocurrido el 02 de mayo
+de 2023, que debió ser comunicada el día de aprobado por la Gerencia General;
+no obstante, fue remitido el 09 de junio de 2023 (Expediente Nº 2023025983).
+
+INFORMACIÓN FINANCIERA
+-
+
+Cargo 28: Presentación extemporánea de los Estados Financieros Intermedios
+Consolidados al 31 de marzo de 2023, que debió ser presentada el día de
+aprobado por la Gerencia General (15 de mayo de 2023); no obstante, fue
+presentado el 16 de mayo de 2023 (Expediente Nº 2023022592).
+
+-
+
+Cargo 29: Presentación extemporánea de los Estados Financieros Anuales
+Auditados Consolidados al 31 de diciembre de 2022, que debieron ser
+presentados el día de aprobado por la Gerencia General (02 de mayo de 2023);
+no obstante, fueron presentados el 09 de junio de 2023 (Expediente Nº
+2023025984).
+
+2.3
+
+Descargos y alegatos
+
+6. Que, el Emisor no ha presentado sus descargos
+pese haber sido válidamente notificado con el Oficio de Cargos, vía el Sistema
+MVNet, el 14 de noviembre de 2023, de conformidad con el artículo 262 del
+Reglamento del Sistema MVNet y SMV Virtual, aprobado por Resolución de
+Superintendente Nº 092-2020-SMV/02, vigente al momento de la notificación (en
+adelante, Reglamento del MVNet)3;
+7. Que, mediante Decreto Supremo N° 004-2019JUS, se aprobó el Texto Único Ordenado de la Ley N° 27444, Ley del Procedimiento
+Administrativo General (en adelante, TUO de la LPAG), que contiene normas
+
+2
+
+Artículo 26°.- Momento y eficacia de las Notificaciones
+Las notificaciones a las entidades obligadas surten los efectos legales cuando aquellas se depositan
+en el domicilio electrónico de la entidad obligada. El plazo para el ejercicio de las acciones por parte
+del administrado se computa a partir del día hábil siguiente de efectuado el depósito en el domicilio
+electrónico. El medio para acreditar la recepción de la información por parte de las entidades obligadas
+estará dado por los registros respectivos contenidos en la bitácora del MVNET, que estarán
+disponibles para las entidades obligadas cuando éstas lo requieran." (Subrayado agregado).
+
+3
+
+Cabe precisar que a partir del 20 de marzo de 2024 se encuentra vigente el nuevo
+Reglamento del Sistema MVNet y SMV Virtual, aprobado mediante Resolución SMV N° 0042024-SMV/01, excepto para los artículos de notificaciones electrónicas, los cuales entraron
+en vigencia el 30 de abril del 2024.
+
+8
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+comunes para las actuaciones de la función administrativa del Estado y regula todos
+los procedimientos administrativos desarrollados en las entidades, incluyendo los
+procedimientos especiales. Asimismo, el numeral 3) del artículo 248 del TUO de la
+LPAG, señala los criterios referentes a la graduación de la sanción: (a) El beneficio
+ilícito resultante por la comisión de la infracción, (b) La probabilidad de detección de
+la infracción, (c) La gravedad del daño al interés público y/o bien jurídico protegido,
+(d) EI perjuicio económico causado, (e) La reincidencia, por la comisión de la misma
+infracción dentro del plazo de un (1) año desde que quedó firme la resolución que
+sancionó la primera infracción, (f) Las circunstancias de la comisión de la infracción
+y, (g) La existencia o no de intencionalidad en la conducta del infractor;
+8. Que, los cargos formulados y los criterios
+referentes a la graduación de la sanción han sido materia de evaluación en el Informe,
+el cual ha sido sometido a conocimiento de la SASCM;
+9. Que, en observancia de lo dispuesto por el numeral
+5 del artículo 255 del TUO de la LPAG, mediante Oficio N° 2190-2024-SMV/11 del
+20 de mayo de 2024 (en adelante, el Oficio N° 2190), se remitió al Emisor el Informe
+para que este formule sus alegaciones dentro del plazo de cinco (05) días hábiles;
+los cuales han sido presentados y serán evaluados en la presente Resolución;
+10. Que, el 10 de junio de 2024 el Emisor presentó sus
+alegatos los cuales se detallan a continuación resumidamente:
+(i)
+
+El Emisor señala que al amparo de lo dispuesto en el literal a) del artículo 26 del
+Reglamento de Sanciones, reconoce expresamente y de manera incondicional
+la responsabilidad administrativa que le atribuye el Informe por las infracciones
+imputadas en el Oficio de Cargos y por lo tanto solicita que en aplicación del
+atenuante de responsabilidad previsto para la reducción de la sanción que
+corresponda. Refiere también que dicha reducción deberá ser de treinta por
+ciento (30%) en caso la sanción sea una multa.
+
+(ii) Finalmente, el Emisor se refiere a los criterios de sanción contenidos en el
+Reglamento de Sanciones, solicitando que se tenga en cuenta para efectos de
+la graduación de la sanción correspondiente.
+11. Que, mediante Memorándum N° 3065-2024SMV/11 del 25 de julio de 2024, la SASCM remitió a la IGCC el presente PAS, a fin
+que en ejercicio de sus funciones, emita un Informe Complementario que tome en
+consideración, el reconocimiento de las infracciones efectuadas por el Emisor, así
+como la presentación de la información como hecho de importancia, que en su
+momento fue materia de este PAS;
+12. Que, la IGCC el 02 de agosto de 2024 presentó el
+Informe Complementario a esta Superintendencia Adjunta por el cual se evaluó el
+reconocimiento de las infracciones efectuadas por el Emisor y la presentación de la
+información como hecho de importancia por parte del Emisor;
+
+III.
+
+CUESTIONES A DETERMINAR
+13. Que, en el presente PAS corresponde determinar
+
+lo siguiente:
+
+9
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+(i)
+
+Si el Emisor incurrió o no en las infracciones señaladas en el Oficio de Cargos
+e Informe;
+
+(ii)
+
+Si corresponde o no imponer una sanción al Emisor;
+
+IV. ANÁLISIS
+4.1
+
+Normatividad aplicable
+
+HECHOS DE IMPORTANCIA
+14. Que, el artículo el artículo 30 del TUO de la LMV
+señala: “El registro de un determinado valor o programa de emisión acarrea para su
+emisor la obligación de informar a la SMV y, en su caso, a la bolsa respectiva o
+entidad responsable de la conducción del mecanismo centralizado, de los hechos de
+importancia, incluyendo las negociaciones en curso, sobre sí mismo, el valor y la
+oferta que de éste se haga, así como la de divulgar tales hechos en forma veraz,
+suficiente y oportuna. La información debe ser proporcionada a dichas instituciones
+y divulgada tan pronto como el hecho ocurra o el emisor tome conocimiento del
+mismo, según sea el caso”. (Subrayado agregado);
+15. Que, el numeral 9.1 del artículo 9 del Reglamento
+de Hechos de Importancia e Información Reservada, aprobado por Resolución SMV
+N° 005-2014-SMV/01 (en adelante, Reglamento de Hechos de Importancia), señala:
+“El Emisor debe informar su hecho de importancia tan pronto como tal hecho ocurra
+o el Emisor tome conocimiento del mismo, y en ningún caso más allá del día en que
+este haya ocurrido o haya sido conocido (…)”. (Subrayado agregado);
+16. Que, el numeral 5.1 del artículo 5 del Reglamento
+de Hechos de Importancia señala que: “En el Anexo que forma parte del presente
+Reglamento, se incluye una lista enunciativa de hechos, actos, acuerdos y
+decisiones, que tiene como finalidad facilitar al Emisor la identificación, calificación y
+clasificación de la información que podría calificar como un hecho de importancia”;
+17. Que, sobre el particular el numeral 10, 11 y 18.1 del
+Anexo 1 del Reglamento de Hechos de Importancia, señala que constituye hecho de
+importancia:
+“10. Aprobación y presentación de información financiera, memoria anual, así como
+sus respectivas modificaciones o subsanaciones. Deberá adjuntarse la respectiva
+información financiera y memoria anual, según sea el caso.
+11. Designación y resolución de contrato con su sociedad de auditoría
+18.1 Posición mensual en instrumentos financieros derivados. De conformidad con
+lo señalado en el Anexo 2.” (Subrayado agregado);
+18. Que, el numeral 4 del Anexo 2 del Reglamento de
+Hechos de Importancia dispone lo siguiente: “El Emisor obligado debe remitir, dentro
+de los diez (10) días hábiles posteriores al cierre de cada mes, un hecho de
+importancia con el siguiente detalle de sus instrumentos derivados actualizado a la
+fecha del reporte:
+1. Instrumento Derivado.
+2. Finalidad.
+
+10
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+3. Monto Nocional.
+4. Activo/ Pasivo o Variable que cobertura el derivado.
+5. Moneda.
+6. Valor razonable del instrumento derivado al cierre del mes de reporte.
+7. Importe de ganancia/pérdida total acumulada en el año por instrumentos
+financieros derivados.
+8. Otra información relevante o explicativa a criterio del Emisor.
+(…)”. (Subrayado agregado)
+INFORMACIÓN FINANCIERA
+19. Que, los artículos 10 y 13 del TUO de la LMV,
+establecen que toda información que por disposición de dicha ley deba ser
+presentada a la SMV deberá ser oportuna suficiente y veraz, asimismo, que el emisor
+de valores inscritos en el Registro Público del Mercado de Valores - RPMV está
+obligado a presentar la información que dicha ley y otras disposiciones de carácter
+general establezcan, respectivamente;
+20. Que, sobre el particular el artículo 31 del TUO de la
+LMV que señala: “Lo dispuesto en el artículo anterior no releva al emisor de la entrega
+oportuna a la SMV y, en su caso, a la bolsa respectiva o entidad responsable de la
+conducción del mecanismo centralizado, de la información que una u otra le requieran
+y, necesariamente, la que se indica seguidamente:
+a) Sus estados e indicadores financieros, con la información mínima que de modo
+general señale a la SMV, con una periodicidad no mayor al trimestre; y,
+b) Su memoria anual, con la información mínima que de modo general establezca
+la SMV (…)”. (Subrayado agregado);
+21. Que, con relación al plazo para la aprobación y la
+presentación de estados financieros intermedios consolidados del primer trimestre,
+los artículos 4 y 5 de las Normas sobre Preparación y Presentación de Estados
+Financieros y Memoria Anual por parte de las Entidades Supervisadas por la
+Superintendencia del Mercado de Valores, aprobadas por Resolución SMV N° 0162015-SMV/01 (en adelante, Normas sobre Preparación y Presentación de EEFF),
+vigentes al momento de ocurrido los hechos, establecen que los emisores con valores
+inscritos en el RPMV están obligados a preparar, conjuntamente con el Informe de
+Gerencia, estados financieros intermedios individuales e intermedios consolidados,
+debiendo presentar dicha información financiera en el día de haber sido aprobada
+por el órgano correspondiente, y en ningún caso más allá del día en que esto haya
+incurrido, siendo el plazo límite para su aprobación y respectiva presentación el 15
+de mayo de cada año. (Subrayado agregado);
+22. Que, Con relación al plazo para la aprobación y
+presentación de estados financieros auditados anuales consolidados, los artículos 7
+y 8 de las Normas sobre Preparación y Presentación de EEFF, vigentes al momento
+de ocurrido los hechos, establecen que la matriz de las sociedades emisoras con
+valores inscritos en el RPMV, de las personas jurídicas inscritas en el RPMV, y de
+las empresas administradoras de fondos colectivos están obligadas a presentar sus
+estados financieros anuales auditados consolidados cuando dicha matriz o sus
+
+11
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+valores se encuentren inscritos en el RPMV, el día de haber sido aprobados por el
+órgano social correspondiente, siendo el plazo límite para la aprobación y respectiva
+presentación el 30 de abril de cada año. (Subrayado agregado);
+23. Que, se debe señalar que, el 10 de diciembre de
+2023, se publicaron en el Diario Oficial el Peruano las Normas sobre Preparación,
+Presentación y Difusión de Estados Financieros y Memoria Anual e Informe de
+Gerencia aplicables a las entidades supervisadas por la SMV, aprobadas por la
+Resolución de Superintendencia N° 013-2023-SMV/01, que se encuentran vigentes
+a partir del 11 de diciembre de 2023 (en adelante, nuevas Normas sobre Preparación,
+Presentación y Difusión de EEFF);
+24. Que; de acuerdo con los artículos 164 y 175 de las
+nuevas Normas sobre Preparación, Presentación y Difusión de EEFF, se mantienen
+las obligaciones y los plazos respecto a la presentación de los Estados Financieros
+Auditados Anuales Consolidados y Estados Financieros Intermedios Consolidados,
+obligaciones que se evalúan en el presente PAS;
+4.2
+
+Evaluación del caso
+
+25. Que, en el expediente administrativo N°
+2023044167, que contiene la documentación del presente PAS, se aprecia que
+mediante Memorándum N° 2081-2022-SMV/11.1 del 26 de mayo de 2022
+(Expediente Nº 2022020882), Memorándum N° 3276-2022-SMV/11.1 del 21 de julio
+de 2022 (Expediente Nº 2022029798), Memorándum N° 4010-2022-SMV/11.1 del 09
+de setiembre de 2022 (Expediente Nº 2022036663), Memorándum N° 324-2023SMV/11.1 del 17 de enero de 2023 (Expediente Nº 2023002598), Memorándum
+N° 1949-2023-SMV/11.1 del 23 de mayo de 2023 (Expediente Nº 2023021375),
+Memorándum N° 3078-2023-SMV/11.1 del 24 de julio de 2023 (Expediente Nº
+2023031767) y Memorándum N° 4462-2023-SMV/11.1 del 19 de octubre de 2023
+(Expediente Nº 2023043867), la Intendencia General de Supervisión de Conductas
+(en adelante, IGSC) —órgano de la Superintendencia del Mercado de Valores – SMV
+que tiene dentro de sus funciones y facultades, la supervisión del cumplimiento de
+las normas aplicables a las empresas emisoras con valores inscritos en el RPMV,
+evaluando los indicios de posibles infracciones, y remite, para su consideración, los
+informes de indicios de infracción respectivos, a la IGCC—, remitió a la IGCC, el
+4
+
+Artículo 16.- Estados financieros consolidados
+16.1 Los sujetos obligados, cuando sean controladores de sociedades o entidades distintas (subsidiarias), según
+NIIF, deben presentar sus estados financieros consolidados sin perjuicio de la obligación de presentar sus estados
+financieros separados.
+16.2 Los estados financieros anuales consolidados auditados tienen como fecha de cierre el 31 de diciembre.
+16.3 Los estados financieros intermedios consolidados deben estar referidos a las siguientes fechas de cierre: Al 31
+de marzo, 30 de junio, 30 de septiembre y 31 de diciembre de cada año.
+16.4 Las disposiciones de los artículos 11 y 12 de las Normas resultan aplicables también a los estados financieros
+consolidados, en lo relativo a la sociedad de auditoría y a la emisión del informe de auditoría correspondiente.
+5
+Artículo 17.- Aprobación y plazo de presentación
+17.1 Los estados financieros anuales o intermedios consolidados deben ser aprobados por el órgano competente.
+17.2 En el caso de emisores, los estados financieros anuales o intermedios consolidados deben ser presentados y
+difundidos ante la SMV en la fecha de su aprobación.
+17.3 El 30 de abril es la fecha de vencimiento del plazo para la presentación de los estados financieros anuales
+consolidados auditados. Tratándose de empresas administradoras de fondos colectivos, la fecha de vencimiento del
+plazo es el 15 de mayo y en el caso de los Agentes de Intermediación, el 31 de marzo de cada año.
+17.4 El 15 de mayo, 15 de agosto, 15 de noviembre y el 1 de marzo del año siguiente son las fechas de vencimiento
+de los plazos establecidos para la presentación de los estados financieros intermedios consolidados del primer,
+segundo, tercer y cuarto trimestre, respectivamente. Los estados financieros deben estar firmados digitalmente por
+contador público habilitado para ejercer la profesión y por el representante legal del sujeto obligado.
+
+12
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+resultado de su evaluación, y específicamente lo referido al presente caso;
+26. Que, se debe tener presente que los
+procedimientos y formas legales con que la IGSC conduce su actividad de
+fiscalización y/o de supervisión y al concluirla con un informe de indicios de infracción,
+determinan que su pronunciamiento u opinión sobre un tema específico de
+supervisión —que inclusive hasta puede contener una decisión, como por ejemplo,
+la adopción de medidas correctivas—, sea un opinión sobre el fondo del asunto;
+debiendo precisarse que dicha opinión y el informe de indicios de infracción de la
+IGSC no es vinculante para la IGCC, según se establece en el segundo párrafo del
+artículo 9 del Reglamento de Sanciones6 7;
+27. Que, de este modo se tiene que en la evaluación
+de los hechos relacionados con el presente PAS han intervenido y participado
+previamente a la emisión de la presente resolución, otros dos (2) órganos de la SMV,
+funcionalmente independientes entre sí y de este Despacho; primero la IGSC que en
+su oportunidad reportó los indicios de infracción y luego la IGCC que, como resultado
+de su evaluación, formuló el Oficio de Cargos y el Informe; y en este punto del PAS
+corresponde al Despacho de la SASCM, emitir pronunciamiento conteniendo su
+decisión respecto a los cargos mencionados, siendo preciso indicar que por la
+naturaleza del mismo, tal como se ha señalado previamente, será una decisión de
+única instancia administrativa para los cargos sobre comunicación extemporánea e
+incompleta de hechos de importancia, así como presentación extemporánea de los
+estados financieros y memoria anual y de primera instancia respecto a la omisión de
+presentación de hechos de importancia;
+28. Que, el cumplimiento de la obligación relativa a la
+presentación oportuna de información periódica o eventual por parte de los emisores
+de valores inscritos en el RPMV es necesario para la transparencia y funcionamiento
+adecuado del mercado de valores, y en ese sentido la transparencia de la información
+es un bien jurídico protegido, debiéndose señalar que la inobservancia de dicha
+obligación lo perjudica o afecta;
+6
+
+En el artículo 245 del TUO de la LPAG se señala como formas o modos en que la actividad de
+fiscalización podría concluirse las siguientes: 1) Constancia de conformidad de la actividad
+desarrollada por el administrado; 2) Recomendación de mejoras o correcciones de la actividad
+desarrollada por el administrado; 3) La advertencia de la existencia de incumplimientos no
+susceptibles de ameritar la determinación de responsabilidades administrativas; 4) La
+recomendación del inicio de un procedimiento con el fin de determinar las responsabilidades
+administrativas que correspondan; 5) La adopción de medidas correctivas y 6) Otras formas según
+lo establezcan las leyes especiales.
+7
+«Artículo 9.- Indagaciones preliminares como consecuencia de acciones de supervisión
+(…)
+Cuando dichos órganos concluyen que existen indicios suficientes de posibles infracciones
+administrativas remiten los informes correspondientes a las Intendencias Generales de
+Cumplimiento, las que determinan si corresponde iniciar o no un procedimiento administrativo
+sancionador. De ser el caso, las Intendencias Generales de Cumplimiento podrán realizar
+inspecciones o investigaciones adicionales de los indicios reportados. En el caso de las posibles
+infracciones en el ámbito del Reglamento de la Actividad de Financiamiento Participativo Financiero
+y sus Sociedades Administradoras, las indagaciones preliminares son realizadas por la Intendencia
+General de Investigación e Innovación, dependencia que de existir indicios suficientes de posibles
+infracciones administrativas determinará si corresponde iniciar o no un procedimiento administrativo
+sancionador.
+(…)».
+
+13
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+29. Que, de la revisión de la información registrada en
+Sistema Integrado de Registro y Supervisión (SIRyS) de la SMV, el Emisor inscribió
+sus valores en el mercado principal mediante Resolución de Gerencia General
+Nº 009-97-EF/94.11 del 28 de abril de 1997. Asimismo, de la información obtenida
+de la Memoria Anual del ejercicio 2023 (Expediente Nº 2024013819), se indica que
+su Capital Social al 31 de diciembre de 2023 ascendía a S/ 780’722,020.00
+representado por 78’072,202 acciones nominativas de S/10.00 cada una,
+íntegramente suscritas y pagadas, distribuidas de la siguiente manera:
+Cuadro N° 1: Capital social y distribución del accionariado del Emisor
+
+Fuente: Memoria Anual 2023 del Emisor
+30. Que, en ese sentido, con relación a los
+incumplimientos detallados en el Oficio de Cargos, se procede realizar la siguiente
+evaluación:
+Respecto a los Cargos N° 1 al 15: Omisión en la comunicación como hechos de
+importancia de los reportes de posición mensual en instrumentos financieros
+derivados del Emisor
+De la revisión de la información difundida como hechos de importancia en la Página
+Institucional de la SMV en la Plataforma Digital Única del Estado Peruano para
+Orientación al Ciudadano (en adelante, Página Institucional de la SMV), se observa
+que el Emisor no cumplió con comunicar como hecho de importancia dentro de los
+diez (10) días hábiles posteriores al cierre de cada mes el reporte de la posición
+mensual de sus instrumentos financieros derivados al: i) 30 de setiembre de 2021; ii)
+31 de octubre de 2021; iii) 30 de noviembre de 2021; iv) 31 de diciembre de 2021; v)
+31 de enero de 2022; vi) 28 de febrero de 2022; vii) 31 de marzo de 2022; viii) 30 de
+abril de 2022; ix) 31 de julio de 2022; x) 31 de octubre de 2022; xi) 30 de abril de
+2023; xii) 31 de mayo de 2023; xiii) 30 de junio de 2023; xiv) 31 de julio de 2023; y,
+xv) 31 de agosto de 2023; pese de haber declarado, al momento de la presentación
+de sus estados financieros intermedios individuales, que le correspondía presentar
+dichos reportes de posición mensual de sus instrumentos financieros derivados.
+En consecuencia, se ha acreditado la conducta constitutiva de las quince (15)
+infracciones contenidas en los Cargos N° 1 al 15 y se determina la responsabilidad
+administrativa del Emisor, en razón de lo cual, corresponde analizar la propuesta de
+sanción en atención a lo dispuesto por el principio de razonabilidad y a los criterios
+de sanción, la cual será evaluada en el acápite de determinación de la sanción de la
+presente Resolución.
+Respecto a los Cargos N° 16 y 24: Comunicación extemporánea e incompleta
+de hechos de importancia sobre la designación de SOA
+Sobre el particular, de la revisión de la información difundida como hechos de
+
+14
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+importancia en la Página Institucional de la SMV se ha verificado que el Emisor no
+cumplió con presentar la precitada información dentro de los plazos establecidos,
+realizándola de forma extemporánea de la siguiente manera:
+i)
+
+ii)
+
+La designación de Gaveglio, Aparicio y Asociados Sociedad Civil de
+Responsabilidad Limitada como la Sociedad Auditora para el ejercicio 2022,
+designada el 30 de marzo de 2022; sin embargo fue presentada el 31 de marzo
+de 2022 (con un (01) día calendario de retraso);
+La designación de Gaveglio, Aparicio y Asociados Sociedad Civil de
+Responsabilidad Limitada como la Sociedad Auditora para el ejercicio 2023,
+siendo que debieron ser comunicadas el mismo día de la designación; sin
+embargo, designada el 31 de marzo de 2023; sin embargo fue presentada el 05
+de abril de 2023 (con cinco (05) días calendario de retraso).
+
+En consecuencia, se ha acreditado la conducta constitutiva de las dos (02)
+infracciones contenidas en los Cargos N° 16 y 24 y se determina la responsabilidad
+administrativa del Emisor, en razón de lo cual, corresponde analizar la propuesta de
+sanción en atención a lo dispuesto por el principio de razonabilidad y a los criterios
+de sanción, la cual será evaluada en el acápite de determinación de la sanción.
+Respecto a los Cargos 17 al 23 y 25: Comunicación extemporánea de hechos
+de importancia sobre instrumentos financieros derivados
+Como ya se ha mencionado previamente, el plazo para la comunicación de los
+reportes de posición mensual en instrumentos financieros derivados debía ser dentro
+de los diez (10) días hábiles posteriores al cierre de cada mes; sin embargo, de la
+revisión de la información difundida como hechos de importancia en la Página
+Institucional de la SMV, se observa que el Emisor no cumplió con presentar la
+precitada información dentro de los plazos establecidos, realizándola de forma
+extemporánea de la siguiente manera:
+i)
+
+El reporte de la posición mensual de sus instrumentos financieros derivados al
+cierre del 31 de mayo de 2022, presentado el 16 de junio de 2022 (con dos (02)
+días calendario de retraso);
+ii) El reporte de la posición mensual de sus instrumentos financieros derivados al
+cierre del 30 de junio de 2022, presentado el 12 de agosto de 2022 (con
+veintinueve (29) días calendario de retraso);
+iii) El reporte de la posición mensual de sus instrumentos financieros derivados al
+cierre del 31 de agosto de 2022, presentado el 17 de diciembre de 2022 (con
+noventa y cuatro (94) días calendario de retraso);
+iv) El reporte de la posición mensual de sus instrumentos financieros derivados al
+cierre del 30 de setiembre de 2022, presentado el 17 de diciembre de 2022 (con
+sesenta y cuatro (64) días calendario de retraso);
+v) El reporte de la posición mensual de sus instrumentos financieros derivados al
+cierre del 31 de diciembre de 2022, presentado el 19 de abril de 2023 (con
+noventa y tres (93) día calendario de retraso);
+vi) El reporte de la posición mensual de sus instrumentos financieros derivados al
+cierre del 31 de enero de 2023, presentado el 19 de abril de 2023 (con sesenta
+y cuatro (64) días calendario de retraso);
+vii) El reporte de la posición mensual de sus instrumentos financieros derivados al
+cierre del 28 de febrero de 2023, presentado el 19 de abril de 2023 (con treinta
+
+15
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+y cinco (35) días calendario de retraso);
+viii) El reporte de la posición mensual de sus instrumentos financieros derivados al
+cierre del 31 de marzo de 2023, presentado el 19 de abril de 2023 (con un (01)
+día calendario de retraso).
+En consecuencia, se ha acreditado la conducta constitutiva de las ocho (08)
+infracciones contenidas en los Cargos N° 17, 18, 19, 20, 21, 22, 23 y 25, y se
+determina la responsabilidad administrativa del Emisor, en razón de lo cual,
+corresponde analizar la propuesta de sanción en atención a lo dispuesto por el
+principio de razonabilidad y a los criterios de sanción, la cual será evaluada en el
+acápite de determinación de la sanción.
+Respecto a los Cargos N° 26 y 27: Comunicación extemporánea e incompleta
+de hechos de importancia sobre la aprobación de estados financieros
+De la revisión de la información difundida como hechos de importancia en la Página
+Institucional de la SMV, se observa que el Emisor no cumplió con comunicar la
+precitada información dentro de los plazos establecidos, realizándola de forma
+extemporánea de la siguiente manera:
+i)
+
+ii)
+
+Los Estados Financieros Intermedios Consolidados al 31 de marzo de 2023
+aprobados por parte de la Gerencia General el 15 de mayo de 2023, sin embargo
+fueron comunicados el 16 de mayo de 2023 (con un (01) día calendario de
+retraso);
+Los Estados Financieros Anuales Auditados Consolidados al 31 de diciembre de
+2022; aprobados por parte de la Gerencia General el 02 de mayo de 2023; sin
+embargo fueron comunicados el 09 de junio de 2023 (con treinta y ocho (38) días
+calendario de retraso).
+
+En consecuencia, se ha acreditado la conducta constitutiva de las dos (02)
+infracciones contenidas en los Cargos N° 26 y 27, y se determina la responsabilidad
+administrativa del Emisor, en razón de lo cual, corresponde analizar la propuesta de
+sanción en atención a lo dispuesto por el principio de razonabilidad y a los criterios
+de sanción, la cual será evaluada en el acápite de determinación de la sanción.
+Respecto a los Cargos N° 28 y 29: Presentación extemporánea de información
+financiera
+De la revisión de la información difundida como hechos de importancia en la Página
+Institucional de la SMV, se observa que el Emisor mediante hechos de importancia
+registrados en los expedientes N° 2023022591 y 2023025983 presentados el 16 de
+mayo de 2023 y 09 de junio de 2023, respectivamente, comunicó los acuerdos de la
+Junta Obligatoria Anual de Accionistas del Emisor; entre los referidos acuerdos, se
+verifica que como parte de la agenda se trató la aprobación de los Estados
+Financieros Intermedios Consolidados al 31 de marzo de 2023 y los Estados
+Financieros Anuales Auditados Consolidados al 31 de diciembre de 2022.
+No obstante, el Emisor no cumplió con presentar la precitada información en el mismo
+día de su aprobación, es decir, dentro de los plazos establecidos en las Normas sobre
+Preparación y Presentación de Estados Financieros, realizándola de forma
+extemporánea de la siguiente manera:
+i)
+
+Presentación de los Estados Financieros Intermedios Consolidados al 31 de
+marzo de 2023 registrado con el Expediente N° 2023022592, el 16 de mayo de
+
+16
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+2023 (con un (01) día calendario de retraso);
+Presentación de los Estados Financieros Anuales Auditados Consolidados al 31
+de diciembre de 2022 registrado con el Expediente N° 2023025984, el 09 de
+junio de 2023 (con treinta y ocho (38) días calendario de retraso).
+
+ii)
+
+En consecuencia, se ha acreditado la conducta constitutiva de las dos (02)
+infracciones contenidas en los Cargos N° 28 y 29, y se determina la responsabilidad
+administrativa del Emisor, en razón de lo cual, corresponde analizar la propuesta de
+sanción en atención a lo dispuesto por el principio de razonabilidad y a los criterios
+de sanción, la cual será evaluada en el acápite de determinación de la sanción de la
+presente Resolución.
+31. Que respecto de sus alegatos corresponde señalar
+lo siguiente:
+Sobre el reconocimiento de responsabilidad
+(i)
+
+Como ya se ha detallado en la presente Resolución mediante escrito de alegatos
+del 10 de junio de 2024, el Emisor reconoció su responsabilidad de forma
+expresa e incondicional por la comisión de las infracciones imputadas; y en
+consecuencia, solicitó que se aplique la reducción de la sanción que
+corresponda.
+En ese sentido, se debe indicar que la declaración voluntaria del reconocimiento
+de la infracción por parte del Emisor, se reputa como una condición atenuante
+de responsabilidad, por lo que cuando la sanción aplicable sea una multa, esta
+se reduce en treinta por ciento (30%) si el reconocimiento se presenta dentro del
+plazo otorgado para presentar alegaciones, de acuerdo con el numeral 2 del
+literal a) del artículo 26 del Reglamento de Sanciones8.
+
+Criterios de sanción
+(ii) Respecto de los argumentos correspondientes a los criterios de sanción que el
+Emisor presentó en sus alegatos, estos serán evaluados en la parte
+correspondiente de la determinación de la sanción en la presente Resolución.
+4.3
+
+Hecho de importancia del 15 de julio de 2024
+
+32. Que, de la revisión del Expediente N° 2024030473,
+se advierte que el Emisor comunicó mediante hecho de importancia del 15 de julio
+de 2024 una serie de reportes de la posición mensual en instrumentos financieros
+derivados, de acuerdo al siguiente detalle:
+
+8
+
+“Artículo 26.- Atenuantes de responsabilidad por infracciones
+Constituyen condiciones atenuantes de la responsabilidad por infracciones las siguientes:
+a) Reconocimiento de responsabilidad del infractor de forma expresa y por escrito, una vez iniciado el
+procedimiento administrativo sancionador.
+Cuando la sanción aplicable sea una multa, ésta se reduce, teniendo en cuenta lo siguiente:
+2. Si el reconocimiento se presenta de manera posterior al vencimiento del plazo otorgado para la
+presentación de descargos y antes del vencimiento del plazo otorgado para formular alegaciones al informe
+de instrucción, el monto de reducción será de treinta por ciento (30%).
+(…)”
+
+17
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Fuente: Hecho de importancia del 15 de julio
+
+33. Que, se verifica que el Emisor habría cumplido con
+presentar, entre otros, los reportes de la posición mensual en instrumentos
+financieros derivados correspondientes al 30 de setiembre de 2021, 31 de octubre
+de 2021, 30 de noviembre de 2021, 31 de diciembre de 2021, 31 de enero de 2022,
+28 de febrero de 2022, 31 de marzo de 2022, 30 de abril de 2022, 31 de julio de 2022,
+31 de octubre de 2022, 30 de abril de 2023, 31 de mayo de 2023, 30 de junio de
+2023, 31 de julio de 2023 y 31 de agosto de 2023, imputados como información omisa
+en el presente PAS;
+34. Que, corresponde indicar que el Emisor ha
+realizado una acción correctiva ante la comisión de las quince (15) infracciones
+graves, por no comunicar como hechos de importancia los reportes de posición
+mensual en instrumentos financieros; por lo que considerando la evaluación
+efectuada en el Informe Complementario resulta aplicable, lo dispuesto en el segundo
+párrafo del artículo 25 del Reglamento de Sanciones, que faculta a la administración,
+por excepción, imponer una sanción correspondiente a una clasificación inferior a la
+prevista, cuando de la evaluación de los criterios de sanción, se advierta que no
+existe proporcionalidad entre la sanción a imponer y los hechos imputados;
+35. Que, conforme a todo lo expresado, habiéndose
+comprobado que el Emisor ha incurrido en veintinueve (29) conductas constitutivas
+de infracción, referidas a la omisión en la comunicación de hechos de importancia, la
+comunicación extemporánea e incompleta de hechos de importancia y la
+presentación extemporánea de información financiera y considerando que el Emisor
+ha reconocido la comisión de las infracciones contenidas en el Oficio de Cargos y
+que se ha verificado que el Emisor ha presentado los reportes de posición mensual
+en instrumentos financieros derivados imputados como información omisa durante el
+presente PAS; se procederá a determinar la sanción que sería aplicable, lo cual será
+desarrollado en el siguiente apartado;
+
+V.
+
+DETERMINACIÓN DE LA SANCIÓN
+
+36. Que, con relación a la omisión en la comunicación
+de hechos de importancia, Cargos N° 1 al 15, se ha determinado la existencia de
+responsabilidad administrativa por parte del Emisor, por la comisión de quince (15)
+infracciones tipificadas en el inciso 2.10 del numeral 2 del Anexo I del Reglamento
+de Sanciones, el cual señala que constituye infracción grave: “No comunicar
+hechos de importancia o no presentar información financiera individual o
+consolidada auditada, los estados financieros intermedios individuales o
+consolidados, informe de gerencia o informe especial de auditoría y memorias
+anuales.” (Resaltado agregado);
+37. Que, de acuerdo con el artículo 34 del Reglamento
+de Sanciones, dichas infracciones son sancionables con multa no menor de
+
+18
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+veinticinco (25) UIT y hasta cincuenta (50) UIT, o suspensión de la negociación de
+valores hasta por un (1) año;
+38. Que, con relación a la comunicación extemporánea
+e incompleta de hechos de importancia y la presentación extemporánea de
+información financiera, Cargos N° 16 al 29, se ha determinado la existencia de
+responsabilidad administrativa por parte del Emisor, por la comisión de catorce (14)
+infracciones tipificadas en el inciso 3.1 del numeral 3 del Anexo I del Reglamento de
+Sanciones, el cual señala que constituye infracción leve: “Presentar fuera del plazo
+establecido, o hacerlo de manera incompleta, o, sin observar las especificaciones
+técnicas aprobadas por la SMV o sin comunicar la aprobación por parte del órgano
+societario correspondiente, a la SMV, a la Bolsa, a la entidad encargada del
+mecanismo centralizado de negociación o a cualquier otra entidad o sujeto del
+mercado de valores, la información financiera individual o consolidada auditada,
+los estados financieros intermedios individuales o consolidados, informe de
+gerencia, informe especial de auditoría, hechos de importancia y, memorias
+anuales.” (Resaltado agregado);
+39. Que, de acuerdo con lo establecido en el artículo
+35 del Reglamento de Sanciones, corresponde que estas infracciones leves sean
+sancionadas con una amonestación o multa no menor de una (1) UIT y hasta el límite
+de veinticinco (25) UIT.
+5.1
+
+Criterios de Sanción
+
+40. Que, a efectos de analizar la propuesta de sanción
+aplicable, habiéndose determinado la comisión de las infracciones materia del
+presente PAS, corresponde determinar la sanción a imponerse al Emisor
+considerando los criterios de sanción establecidos en el artículo 25 del Reglamento
+de Sanciones, concordante con el numeral 3) del artículo 248 del Texto Único
+Ordenado de la Ley N° 27444, Ley del Procedimiento Administrativo General,
+aprobado por Decreto Supremo N° 004-2019-JUS (TUO de la LPAG), el artículo 344
+del TUO de la LMV y los Criterios aplicables al procedimiento administrativo
+sancionador por incumplimiento de las normas que regulan la remisión de
+información periódica o eventual, aprobados mediante Resolución SMV N° 006-2012SMV/01 y sus modificatorias (en adelante, Criterios Especiales de Sanción), los
+cuales son concordantes entre sí (en adelante, Criterios de Sanción);
+41. Que, se debe indicar que mediante el artículo 1 de
+la Resolución N° 007-2023-SMV/01 del 04 de setiembre de 2023, se aprobó el
+Régimen de Gradualidad de Sanciones por presentación extemporánea de
+información financiera, memoria anual y hechos de importancia (en adelante,
+Nuevo Régimen de Gradualidad de Sanciones), cuyo artículo 4 dispuso su vigencia
+a partir del 01 de enero de 2024; y en el artículo 2 de la referida Resolución se deroga
+los Criterios Especiales de Sanción;
+42. Que, en atención a lo anterior y considerando que
+la normativa ha sido modificada durante la tramitación del presente PAS,
+corresponde analizar si en el presente caso se deberán aplicar las disposiciones del
+Nuevo Régimen de Gradualidad de Sanciones en virtud al Principio de Retroactividad
+Favorable, establecido en el numeral 5 del artículo 248 del TUO de la LPAG, que
+señala que: “(…) son aplicables las disposiciones sancionadoras vigentes en el
+momento de incurrir el administrado en la conducta a sancionar, salvo que las
+
+19
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+posteriores le sean más favorables”;
+43. Que, de acuerdo a lo mencionado previamente,
+respecto a los Criterios de Sanción, se procede a analizar: (i) los antecedentes de
+sanción del emisor, (ii) la reincidencia, (iii) las circunstancias de la comisión de la
+infracción, (iv) el perjuicio económico causado y su repercusión en el mercado, (v) el
+beneficio ilícito resultante de la comisión de la infracción, (vi) la probabilidad de
+detección de la infracción, (vii) la gravedad del daño al interés público y/o bien jurídico
+protegido y (viii) la existencia o no de intencionalidad en la conducta del infractor;
+44. Que, con la relación a la gravedad del daño al
+interés público y/o bien jurídico protegido, se debe indicar que la presentación
+oportuna de la información periódica o eventual por parte de los emisores de valores
+inscritos en el RPMV, constituye una obligación fundamental en la transparencia del
+mercado de valores, de manera que los participantes del mercado puedan realizar
+sus decisiones de inversión adecuadamente informados. La presentación de
+información oportuna, clara y suficiente tiene por finalidad permitir que los
+inversionistas adopten decisiones de inversión adecuadamente informados. De esta
+manera se protege a los inversionistas y se reduce la asimetría en el acceso a la
+información, por lo tanto, el bien jurídico protegido es la transparencia del mercado
+de valores, que al ser transgredida afecta al interés público. En consecuencia, con
+las infracciones incurridas por el Emisor se afecta la transparencia del mercado, en
+el sentido que toda información remitida, dentro de los términos del artículo 10 del
+TUO de la LMV, debe tener tres cualidades: veraz, suficiente y oportuna; lo cual ha
+sido inobservado por parte del Emisor;
+45. Que, respecto a los antecedentes de sanción, el
+literal a) del artículo 25 del Reglamento de Sanciones establece que son las
+sanciones firmes impuestas por la Superintendencia del Mercado de Valores – SMV
+dentro del plazo de cuatro (4) años anteriores a la comisión de la infracción por
+sancionar; sin perjuicio de ello, se hace la precisión que no se considera como
+antecedente, la comisión de la misma infracción en el año previo a la infracción por
+sancionar. Sobre el particular, de la verificación realizada en el Sistema de Sanciones
+de la SMV, se ha determinado que el Emisor cuenta con siete (07) antecedentes de
+sanción de acuerdo a la evaluación contenida en el Informe, según el siguiente
+detalle:
+N°
+
+Resolución
+
+01
+
+Resolución de
+Superintendencia
+Adjunta SMV Nº 1222018-SMV/11
+
+02
+
+Resolución de
+Superintendencia
+Adjunta SMV Nº 0412021-SMV/11
+
+03
+
+Resolución de
+Superintendencia
+Adjunta SMV Nº 0652021-SMV/11
+
+Fecha de
+firmeza
+
+Sanción
+
+Amonestación, por haber incurrido
+en infracciones de naturaleza leve
+24/08/2018 tipificadas en el Anexo I, numeral 3,
+inciso 3.1 del Reglamento de
+Sanciones.
+Dos (02) amonestaciones y una
+(01) multa de 4.5 UIT, por haber
+incurrido en infracciones de
+26/05/2021
+naturaleza leve tipificadas en el
+Anexo I, numeral 3, inciso 3.1 del
+Reglamento de Sanciones.
+Una (01) amonestación, por haber
+incurrido en infracciones de
+26/07/2021 naturaleza leve tipificada en el
+Anexo I, numeral 3, inciso 3.1 del
+Reglamento de Sanciones.
+
+20
+
+Antecedentes
+
+Cargos 1 al 9 y
+del 16 al 18
+
+Cargos 1 al 15 y
+del 17 al 29
+
+Cargos 1 al 15 y
+del 19 al 29
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+Fecha de
+firmeza
+
+N°
+
+Resolución
+
+04
+
+Resolución de
+Superintendencia
+Adjunta SMV Nº 0702021-SMV/11
+
+13/08/2021
+
+05
+
+Resolución de
+Superintendencia
+Adjunta SMV Nº 0592022-SMV/11
+
+12/07/2022
+
+06
+
+Resolución de
+Superintendencia
+Adjunta SMV Nº 0792022-SMV/11
+
+21/10/2022
+
+07
+
+Resolución de
+Superintendencia
+Adjunta SMV Nº 0372023-SMV/11
+
+27/04/2023
+
+Sanción
+
+Antecedentes
+
+Una (01) multa de 8 UIT, por haber
+incurrido en infracciones de
+naturaleza grave tipificadas en el Cargos 1 al 29
+inciso 1.1, literal A) del Anexo XIV
+del Reglamento de Sanciones.
+Una (01) multa de 7 UIT, por haber
+incurrido en infracciones de
+Cargos del 13 al
+naturaleza grave tipificadas en el
+15 y del 18 al 29
+inciso 2.10, numeral 2 del Anexo I
+del Reglamento de Sanciones.
+Una (01) multa de 20 UIT, por haber
+incurrido en infracciones de
+Cargos 10 al 15 y
+naturaleza muy grave tipificada en
+del 21 al 29
+el inciso 1.1 del literal A) del Anexo
+XIV del Reglamento de Sanciones.
+Una (01) multa de 9 UIT, por haber
+incurrido en infracciones de
+Cargos 11 al 15 y
+naturaleza muy grave tipificada en
+del 26 al 29
+el inciso 2.1 del literal A) del Anexo
+XIV del Reglamento de Sanciones.
+
+46. Que, respecto a la reincidencia por la comisión
+de la misma infracción, resulta oportuno señalar que los Criterios Especiales de
+Sanción, vigentes al momento de la comisión de estos hechos, no incluía como
+criterio a tener en cuenta para la aplicación de la sanción a la reincidencia, este
+criterio recién se incorporó en el Nuevo Régimen de Gradualidad de Sanciones;
+vigente al momento de elaborar el presente informe de instrucción, el cual establece
+en el numeral 5.2 que “Se considera que existe reincidencia, si durante el año anterior
+a la comisión de la infracción por sancionar, se ha sido sancionado por una infracción
+de la misma naturaleza a la que se pretende sancionar, siempre que dicha sanción
+haya adquirido firmeza durante dicho plazo”, asimismo, el Nuevo Régimen de
+Gradualidad de Sanciones señala que para efectos de determinar la reincidencia
+como agravante se ha establecido un quantum de hasta 10% que se adicionaría a la
+propuesta de la multa, si se verifica que el infractor es reincidente. Conforme a lo
+anterior, se ha verificado que el Emisor cuenta con dos (2) resoluciones de sanción
+que configurarían reincidencia para las infracciones por presentación extemporánea
+de hechos de importancia, de acuerdo a la evaluación contenida en el Informe, según
+el siguiente detalle:
+N°
+
+01
+
+Resolución
+
+Resolución de
+Superintendencia
+Adjunta SMV Nº 0412021-SMV/11
+
+Fecha de
+firmeza
+
+Sanción
+
+Dos (02) amonestaciones y una
+(01) multa de 4.5 UIT, por haber
+incurrido en infracciones de
+naturaleza leve tipificadas en el
+Anexo I, numeral 3, inciso 3.1 del
+26/05/2021
+Reglamento de Sanciones, al
+presentar
+extemporáneamente
+hecho de importancia, estados
+financieros auditados individuales y
+consolidados y memoria anual.
+
+21
+
+Reincidencia
+
+Cargo 16
+
+SMV
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+N°
+
+Resolución
+
+02
+
+Resolución de
+Superintendencia
+Adjunta SMV Nº 0652021-SMV/11
+
+03
+
+Resolución de
+Superintendencia
+Adjunta SMV Nº 0592022-SMV/11
+
+Fecha de
+firmeza
+
+Sanción
+
+Una (01) amonestación, por haber
+incurrido en infracciones de
+naturaleza leve tipificada en el
+26/07/2021 Anexo I, numeral 3, inciso 3.1 del
+Reglamento de Sanciones, al
+presentar extemporáneamente un
+hecho de importancia.
+Una (01) multa de 7 UIT, por haber
+incurrido en infracciones de
+naturaleza grave tipificadas en el
+12/07/2022 inciso 2.10, numeral 2 del Anexo I
+del Reglamento de Sanciones, al
+omitir
+presentar
+hechos
+de
+importancia.
+
+Reincidencia
+
+Cargos 16 al 18
+
+Cargos 09 al 12
+
+47. Que, en cuanto a las circunstancias de la
+comisión de la infracción, se debe señalar que, de la verificación de la información
+difundida por los emisores en la Página Institucional de la SMV, se advierte lo
+siguiente:
+-
+
+Respecto a las infracciones por omisión en la comunicación de hechos de
+importancia, a la fecha de emisión de la presente Resolución, el Emisor el 15 de
+julio de 2024 mediante Expediente N° 2024030473 presentó como hecho de
+importancia los quince (15) reportes de posición mensual en instrumentos
+financieros derivados, materia del Oficio de Cargos.
+
+-
+
+Respecto a las infracciones por comunicación extemporánea e incompleta de
+hechos de importancia y la presentación extemporánea de información
+financiera, se advierte que el Emisor comunicó de manera extemporánea la
+información conforme a lo siguiente:
+ La comunicación sobre la designación de Gaveglio, Aparicio y Asociados
+Sociedad Civil de Responsabilidad Limitada como la Sociedad Auditora,
+efectuada el 30 de marzo de 2022; fue comunicada el 31 de marzo de 2022 (con
+un (01) día calendario de retraso).
+ La comunicación sobre la designación de Gaveglio, Aparicio y Asociados
+Sociedad Civil de Responsabilidad Limitada como la Sociedad Auditora,
+efectuada el 31 de marzo de 2023; fue comunicada el 05 de abril de 2023 (con
+cinco (05) días calendario de retraso).
+ La comunicación del reporte de la posición en instrumentos financieros derivados
+al 31 de mayo de 2022, que debió ser comunicado a más tardar el 14 de junio
+de 2022; fue comunicado el 16 de junio de 2022 (con dos (02) días calendario
+de retraso).
+ La comunicación del reporte de la posición en instrumentos financieros derivados
+al 30 de junio de 2022, que debió ser comunicado a más tardar el 14 de julio de
+2022; fue comunicado el 12 de agosto de 2022 (con veintinueve (29) días
+calendario de retraso).
+ La comunicación del reporte de la posición en instrumentos financieros derivados
+al 31 de agosto de 2022, que debió ser comunicado a más tardar el 14 de
+
+22
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+setiembre de 2022; fue comunicado el 17 de diciembre de 2022 (con noventa y
+cuatro (94) días calendario de retraso).
+ La comunicación del reporte de la posición en instrumentos financieros derivados
+al 30 de setiembre de 2022, que debió ser comunicado a más tardar el 14 de
+octubre de 2022; fue comunicado el 17 de diciembre de 2022 (con sesenta y
+cuatro (64) días calendario de retraso).
+ La comunicación del reporte de la posición en instrumentos financieros derivados
+al 31 de diciembre de 2022, que debió ser comunicado a más tardar el 16 de
+enero de 2023; fue comunicado el 19 de abril de 2023 (con noventa y tres (93)
+día calendario de retraso).
+ La comunicación del reporte de la posición en instrumentos financieros derivados
+al 31 de enero de 2023, que debió ser comunicado a más tardar el 14 de febrero
+de 2023; fue comunicado el 19 de abril de 2023 (con sesenta y cuatro (64) días
+calendario de retraso).
+ La comunicación del reporte de la posición en instrumentos financieros derivados
+al 28 de febrero de 2023, que debió ser comunicado a más tardar el 15 de marzo
+de 2023; fue comunicado el 19 de abril de 2023 (con treinta y cinco (35) días
+calendario de retraso).
+ La comunicación del reporte de la posición en instrumentos financieros derivados
+al 31 de marzo de 2023, que debió ser comunicado a más tardar el 18 de abril
+de 2023; fue comunicado el 19 de abril de 2023 (con un (01) día calendario de
+retraso).
+ La comunicación de la aprobación de los Estados Financieros Intermedios
+Consolidados al 31 de marzo de 2023 por parte de la Gerencia General,
+efectuada el 15 de mayo de 2023; fue comunicada el 16 de mayo de 2023 (con
+un (01) día calendario de retraso.
+ La comunicación de la aprobación de los Estados Financieros Anuales Auditados
+Consolidados al 31 de diciembre de 2022 por parte de la Gerencia General,
+efectuada el 02 de mayo de 2023; fue comunicada el 09 de junio de 2023 (con
+treinta y ocho (38) días calendario de retraso);
+ Los Estados Financieros Intermedios Consolidados al 31 de marzo de 2023
+aprobados el 15 de mayo de 2023; fueron presentados el 16 de mayo de 2023
+(con un (01) día calendario de retraso).
+ Los Estados Financieros Anuales Auditados Consolidados al 31 de diciembre de
+2022 aprobados el 02 de mayo de 2023; fueron presentados el 09 de junio de
+2023 (con treinta y ocho (38) días calendario de retraso)
+48. Que, con relación al perjuicio económico
+causado y su repercusión en el mercado, este criterio evalúa perjuicio
+cuantificable o no producido por la infracción administrativa, el cual incluye la
+evaluación de los perjuicios económicos ocasionados. En ese sentido, no se ha
+evidenciado que el incumplimiento haya producido un perjuicio cuantificable,
+entendiéndose como un daño económico ocasionado a uno o varios inversionistas;
+
+23
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+49. Que, respecto al beneficio ilícito resultante por
+la comisión de la infracción, se debe señalar no se cuenta con elementos
+suficientes para indicar que el Emisor a consecuencia de las infracciones cometidas
+haya obtenido o generado un beneficio ilícito;
+50. Que, con relación la probabilidad de detección
+de la infracción, se debe señalar que la falta de presentación oportuna de la
+información periódica o eventual; se verifica mediante los sistemas internos de
+control, por lo que se considera que para este tipo de incumplimiento, la probabilidad
+de detección es alta, así como también respecto a la omisión en la comunicación de
+los hecho de importancia que se detectó como parte de las labores de la IGSC;
+51. Que, respecto a la existencia o no de
+intencionalidad en la conducta del infractor, se debe señalar que no se cuentan
+con elementos suficientes para indicar que el Emisor actuó con dolo en la comisión
+de las infracciones, por lo que no se configura el presente criterio. Sin embargo es
+necesario indicar, pese a que no hay indicios de la actuación del Emisor respecto a
+su intencionalidad, si se afirma que la conducta del Emisor fue negligente, no actuó
+con la diligencia exigible ante obligaciones previamente conocidas;
+52. Que, en consecuencia, respecto a los Cargos N° 1
+al 15 por las infracciones referidas a la omisión en la comunicación de hechos de
+importancia, las cuales tienen la naturaleza de infracciones graves a efectos de
+determinar la sanción se tendrá en consideración la evaluación efectuada en el
+Informe y el Informe Complementario. Al respecto de, se debe tener en cuenta que
+el artículo 34 del Reglamento de Sanciones establece para las infracciones graves
+una multa no menor de veinticinco (25) UIT y hasta cincuenta (50) UIT, o la
+suspensión de la negociación de valores hasta por un (1) año;
+53. Que teniendo en cuenta la acción correctiva
+realizada por el Emisor, al presentar los quince (15) reportes de posición mensual en
+instrumentos financieros derivados imputados como información omisa, se considera
+que, dada la nueva situación surgida, a la fecha no existiría proporcionalidad entre la
+sanción de multa propuesta inicialmente en el Informe de 375 UIT equivalente a
+S/ 1’753,750.00 (Un Millón Setecientos Cincuenta y Tres Mil Setecientos Cincuenta
+y 00/100 Soles) y los hechos imputados;
+54. Que, de acuerdo con lo indicado, esta
+Superintendencia Adjunta considera que, por excepción, resulta razonable aplicarle
+al Emisor una sanción correspondiente a una clasificación inferior a la prevista, es
+decir, imponerle una sanción correspondiente a las infracciones leves, cuya multa es
+no menor a una (1) UIT y hasta veinticinco (25) UIT;
+55. Que, en atención a lo anterior, de los Criterios de
+Sanción previamente evaluados y del principio de razonabilidad, al no existir
+proporcionalidad entre la sanción a imponer al Emisor conforme a los nuevos hechos,
+corresponde imponer como sanción una multa de 10 UIT por cada infracción siendo
+un total de 150 IUT9 10 11 equivalente a S/. 701,500.00 (Setecientos Un Mil Quinientos
+y 00/100 Soles), sin aplicar la reducción por reconocimiento. En ese sentido, la multa
+a imponerse antes de la reducción por reconocimiento es la siguiente:
+9
+10
+11
+
+El Decreto Supremo N° 392-2020-EF fijó la UIT para el ejercicio 2021 en S/ 4,400.00.
+El Decreto Supremo N° 398-2021-EF fijó la UIT para el ejercicio 2022 en S/ 4,600.00.
+El Decreto Supremo N° 309-2022-EF fijó la UIT para el ejercicio 2023 en S/ 4,950.00.
+
+24
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+1.
+
+Multa de 10 UIT equivalente a S/ 44,000.00 (Cuarenta y Cuatro Mil y 00/100
+Soles) por la no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 30 de setiembre
+de 2021.
+
+2.
+
+Multa de 10 UIT equivalente a S/ 44,000.00 (Cuarenta y Cuatro Mil y 00/100
+Soles) por la no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de octubre de
+2021.
+
+3.
+
+Multa de 10 UIT equivalente a S/ 44,000.00 (Cuarenta y Cuatro Mil y 00/100
+Soles) por la no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 30 de noviembre
+de 2021.
+
+4.
+
+Multa de 10 UIT equivalente a S/ 46,000.00 (Cuarenta y Seis Mil y 00/100
+Soles) por la no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de enero de
+2022.
+
+5.
+
+Multa de 10 UIT equivalente a S/ 46,000.00 (Cuarenta y Seis Mil y 00/100
+Soles) por la no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de enero de
+2022.
+
+6.
+
+Multa de 10 UIT equivalente a S/ 46,000.00 (Cuarenta y Seis Mil y 00/100
+Soles) por la no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 28 de febrero de
+2022.
+
+7.
+
+Multa de 10 UIT equivalente a S/ 46,000.00 (Cuarenta y Seis Mil y 00/100
+Soles) por la no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de marzo de
+2022.
+
+8.
+
+Multa de 10 UIT equivalente a S/ 46,000.00 (Cuarenta y Seis Mil y 00/100
+Soles) por la no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 30 de abril de
+2022.
+
+9.
+
+Multa de 10 UIT equivalente a S/ 46,000.00 (Cuarenta y Seis Mil y 00/100
+Soles) por la no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de julio de
+2022.
+
+10. Multa de 10 UIT equivalente a S/ 46,000.00 (Cuarenta y Seis Mil y 00/100
+Soles) por la no comunicación como hecho de importancia del reporte de la
+posición mensual en instrumentos financieros derivados al 31 de octubre de
+2022.
+11. Multa de 10 UIT equivalente a S/ 49,500.00 (Cuarenta y Nueve Mil
+Quinientos y 00/100 Soles) por la no comunicación como hecho de
+importancia del reporte de la posición mensual en instrumentos financieros
+derivados al 30 de abril de 2023.
+
+25
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+12. Multa de 10 UIT equivalente a S/ 49,500.00 (Cuarenta y Nueve Mil
+Quinientos y 00/100 Soles) por la no comunicación como hecho de
+importancia del reporte de la posición mensual en instrumentos financieros
+derivados al 31 de mayo de 2023.
+13. Multa de 10 UIT equivalente a S/ 49,500.00 (Cuarenta y Nueve Mil
+Quinientos y 00/100 Soles) por la no comunicación como hecho de
+importancia del reporte de la posición mensual en instrumentos financieros
+derivados al 30 de junio de 2023.
+14. Multa de 10 UIT equivalente a S/ 49,500.00 (Cuarenta y Nueve Mil
+Quinientos y 00/100 Soles) por la no comunicación como hecho de
+importancia del reporte de la posición mensual en instrumentos financieros
+derivados al 31 de julio de 2023.
+15. Multa de 10 UIT equivalente a S/ 49,500.00 (Cuarenta y Nueve Mil
+Quinientos y 00/100 Soles) por la no comunicación como hecho de
+importancia del reporte de la posición mensual en instrumentos financieros
+derivados al 31 de agosto de 2023.
+56. Que, respecto a los Cargos N° 16 al 29 por las
+infracciones referidas a la comunicación extemporánea e incompleta de hechos de
+importancia y la presentación extemporánea de información financiera, las cuales
+tienen la naturaleza de infracciones leves, considerando que el Nuevo Régimen de
+Gradualidad de Sanciones entró en vigencia el 01 de enero de 2024 y el presente
+PAS se encuentra en trámite (fase sancionadora) corresponde analizar si esta nueva
+normativa resulta más beneficiosa o no para la determinación de la sanción a
+imponerse, en virtud al Principio de Retroactividad Favorable, establecido en el
+numeral 5 del artículo 248 del TUO de la LPAG;
+57. Que, de la revisión de los Criterios Especiales de
+Sanción y el Nuevo Régimen de Gradualidad, coincidimos con lo determinado por la
+IGCC en el Informe, que en todas las infracciones leves materia de cargos resulta
+más favorable la aplicación de los Criterios Especiales de Sanción, vigentes al
+momento de la comisión de las infracciones, por lo que respecto a las referidas
+infracciones corresponde imponer una multa total de 33.65 UIT equivalente a S/ 162,
+941.63 (Ciento Sesenta y Dos Mil Novecientos Cuarenta y Uno y 63/100 Soles), de
+acuerdo al siguiente detalle:
+1.
+
+Multa de 0.32 UIT equivalente a S/ 1,449.00 (Mil Cuatrocientos Cuarenta y Nueve
+y 00/100 Soles) por la comunicación extemporánea del hecho de importancia
+referido a la designación de Gaveglio, Aparicio y Asociados Sociedad Civil de
+Responsabilidad Limitada como la Sociedad Auditora.
+
+2.
+
+Multa de 0.63 UIT equivalente a S/ 2,898.00 (Dos Mil Ochocientos Noventa y
+Ocho y 00/100 Soles) por la comunicación extemporánea como hecho de
+importancia del reporte de la posición en instrumentos financieros derivados al
+31 de mayo de 2022.
+
+3.
+
+Multa de 3.15 UIT equivalente a S/ 14,490.00 (Catorce Mil Cuatrocientos
+Noventa y 00/100 Soles) por la comunicación extemporánea como hecho de
+importancia del reporte de la posición en instrumentos financieros derivados al
+30 de junio de 2022.
+
+26
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+4.
+
+Multa de 3.15 UIT equivalente a S/ 14,490.00 (Catorce Mil Cuatrocientos
+Noventa y 00/100 Soles) por la comunicación extemporánea como hecho de
+importancia del reporte de la posición en instrumentos financieros derivados al
+31 de agosto de 2022.
+
+5.
+
+Multa de 3.15 UIT equivalente a S/ 14,490.00 (Catorce Mil Cuatrocientos
+Noventa y 00/100 Soles) por la comunicación extemporánea como hecho de
+importancia del reporte de la posición en instrumentos financieros derivados al
+30 de setiembre de 2022.
+
+6.
+
+Multa de 3.15 UIT equivalente a S/ 15,592.00 (Quince Mil Quinientos Noventa y
+Dos y 00/100 Soles) por la comunicación extemporánea como hecho de
+importancia del reporte de la posición en instrumentos financieros derivados al
+31 de diciembre de 2022.
+
+7.
+
+Multa de 3.15 UIT equivalente a S/ 15,592.00 (Quince Mil Quinientos Noventa y
+Dos y 00/100 Soles) por la comunicación extemporánea como hecho de
+importancia del reporte de la posición en instrumentos financieros derivados al
+31 de enero de 2023.
+
+8.
+
+Multa de 3.15 UIT equivalente a S/ 15,592.00 (Quince Mil Quinientos Noventa y
+Dos y 00/100 Soles) por la comunicación extemporánea como hecho de
+importancia del reporte de la posición en instrumentos financieros derivados al
+28 de febrero de 2023.
+
+9.
+
+Multa de 1.58 UIT equivalente a S/ 7,796.25 (Siete Mil Setecientos Noventa y
+Seis y 25/100 Soles) por la comunicación extemporánea del hecho de
+importancia referido a la designación de Gaveglio, Aparicio y Asociados
+Sociedad Civil de Responsabilidad Limitada como la Sociedad Auditora.
+
+10. Multa de 0.32 UIT equivalente a S/ 1,599.25 (Mil Quinientos Noventa y Nueve y
+25/100 Soles) por la comunicación extemporánea como hecho de importancia
+del reporte de la posición en instrumentos financieros derivados al 31 de marzo
+de 2023.
+11. Multa de 0.32 UIT equivalente a S/ 1,599.25 (Mil Quinientos Noventa y Nueve y
+25/100 Soles) por la comunicación extemporánea como hecho de importancia
+de la aprobación de los Estados Financieros Intermedios Consolidados al 31 de
+marzo de 2023.
+12. Multa de 3.15 UIT equivalente a S/ 15,592.00 (Quince Mil Quinientos Noventa y
+Dos y 00/100 Soles) por la comunicación extemporánea como hecho de
+importancia de la aprobación de los Estados Financieros Anuales Auditados
+Consolidados al 31 de diciembre de 2022.
+13. Multa de 2.15 UIT equivalente a S/ 10,654.88 (Diez Mil Seiscientos Cincuenta y
+Cuatro y 88/100 Soles) por la presentación extemporánea de los Estados
+Financieros Intermedios Consolidados al 31 de marzo de 2023.
+14. Multa de 6.30 UIT equivalente a S/ 31,185.00 (Treinta y Un Mil Ciento Ochenta
+y Cinco y 00/100 Soles) por la presentación extemporánea de los Estados
+Financieros Anuales Auditados Consolidados al 31 de diciembre de 2022.
+5.2
+
+Del concurso real de infracciones
+58. Que, respecto al concurso de infracciones el
+
+27
+
+PERÚ Ministerio
+
+SMV
+
+de Economía y Finanzas
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+artículo 29 del Reglamento de Sanciones, señala: “Cuando una misma conducta
+califica como más de una infracción, se aplica la sanción prevista para la infracción
+de mayor gravedad. Asimismo, cuando varias conductas califican como más de una
+infracción, se impone la sanción que corresponde a la infracción más grave.”;
+59. Que, en el presente PAS se ha determinado la
+responsabilidad del Emisor por quince (15) infracciones graves y catorce (14) leves,
+razón por la cual resulta aplicable el concurso real a que se refiere la norma
+mencionada. En consecuencia, corresponde imponer las sanciones de las
+infracciones graves, subsumiéndose de esta manera las sanciones correspondientes
+a las infracciones leves;
+60. Que, considerando lo expuesto precedentemente
+se debe imponer como sanción una multa al Emisor por los incumplimientos
+cometidos, de acuerdo a los Criterios de Sanción analizados en la presente
+Resolución, así como de la evaluación efectuada por esta Superintendencia Adjunta,
+por lo que corresponde imponer al Emisor una multa total de 150 IUT12 13 14
+equivalente a S/. 701,500.00 (Setecientos Un Mil Quinientos y 00/100 Soles) por las
+veintinueve (29) infracciones cometidas;
+5.3
+
+Sobre la aplicación de condición atenuante de la responsabilidad
+por infracciones
+
+61. Que, como se señaló previamente, el Emisor
+manifestó en su escrito de alegatos, que asumía su responsabilidad en forma
+expresa, incondicional y por escrito de la infracción materia de cargos; por lo que
+resulta de aplicación la reducción del treinta por ciento (30%) del total de la multa a
+imponerse. En ese sentido, corresponde aplicar al Emisor una multa total de 105 UIT
+equivalente a S/ 491,050.00 (Cuatrocientos Noventa y Un Mil Cincuenta y 00/100
+Soles) por las veintinueve (29) infracciones cometidas;
+62. Que, se le recuerda al Emisor que se debe informar
+como hecho de importancia las resoluciones firmes de sanciones impuestas por parte
+de las autoridades competentes, en el marco de lo dispuesto en el artículo 5 del
+Reglamento de Hechos de Importancia, y;
+Estando a lo dispuesto en los numerales 12, 13, 14 y 36
+del artículo 43 del Reglamento de Organización y Funciones de la Superintendencia
+del Mercado de Valores, aprobado por Decreto Supremo N° 216-2011-EF;
+RESUELVE:
+Artículo 1º.- Declarar que Unión de Cervecerías
+Peruanas Backus y Johnston S.A.A., ha incurrido en quince (15) infracciones de
+naturaleza grave tipificadas en el inciso 2.10 del numeral 2 del Anexo I del
+Reglamento de Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01, por
+la omisión en la comunicación de hechos de importancia.
+Artículo 2º.- Declarar que Unión de Cervecerías
+Peruanas Backus y Johnston S.A.A., ha incurrido en catorce (14) infracciones de
+12
+13
+14
+
+El Decreto Supremo N° 392-2020-EF fijó la UIT para el ejercicio 2021 en S/ 4,400.00.
+El Decreto Supremo N° 398-2021-EF fijó la UIT para el ejercicio 2022 en S/ 4,600.00.
+El Decreto Supremo N° 309-2022-EF fijó la UIT para el ejercicio 2023 en S/ 4,950.00.
+
+28
+
+PERÚ Ministerio
+
+de Economía y Finanzas
+
+SMV
+
+Superintendencia del Mercado
+de Valores
+
+Documento electrónico firmado digitalmente en el marco de la Ley N° 27269, Ley de Firmas y Certificados Digitales, su Reglamento y modificatorias. La integridad del documento y la autoría
+de la(s) firma(s) pueden ser verificadas en https://apps.firmaperu.gob.pe/web/validador.xhtml
+
+“Decenio de la Igualdad de Oportunidades para Mujeres y Hombres”
+"Año del Bicentenario, de la consolidación de nuestra Independencia, y de la conmemoración de las heroicas batallas de Junín y Ayacucho"
+
+naturaleza leve tipificadas en el numeral 3, inciso 3.1 del Anexo I del Reglamento de
+Sanciones, aprobado por Resolución SMV N° 035-2018-SMV/01, por la
+comunicación extemporánea e incompleta de hechos de importancia y la
+presentación extemporánea de información financiera.
+Artículo 3º.- Sancionar Unión de Cervecerías
+Peruanas Backus y Johnston S.A.A., con una multa total de 105 UIT equivalente a
+S/ 491,050.00 (Cuatrocientos Noventa y Un Mil Cincuenta y 00/100 Soles) por lo
+dispuesto en los artículos 1° y 2° de la presente Resolución.
+Artículo 4º.- La presente Resolución no agota la vía
+administrativa, pudiendo ésta ser impugnada ante esta Superintendencia Adjunta de
+Supervisión de Conductas de Mercados mediante la interposición del recurso de
+reconsideración o apelación, recursos administrativos reconocidos en el artículo 218
+del Texto Único Ordenado de la Ley N° 27444, Ley del Procedimiento Administrativo
+General, aprobado por Decreto Supremo N° 004-2019-JUS, dentro del plazo de
+quince (15) días hábiles contados a partir del día siguiente de su notificación. En caso
+la presente Resolución no sea impugnada, podrá acogerse al régimen de reducción
+de la sanción correspondiente.
+Artículo 5º.- En caso que la presente Resolución no
+sea objeto de impugnación, deberá ser publicada en la “Página Institucional de la
+SMV en la Plataforma Digital Única del Estado Peruano para Orientación al
+Ciudadano (www.gob.pe/smv)”, en observancia de lo dispuesto por el numeral 1 del
+artículo 7 de la “Política sobre difusión de proyectos normativos, normas legales de
+carácter general, agenda temprana y otros actos administrativos de la SMV”,
+aprobada por Resolución SMV N° 014-2014-SMV/01, y por lo dispuesto en el último
+párrafo del artículo 14 del Reglamento de Sanciones, aprobado por Resolución SMV
+N° 035-2018-SMV/01.
+Artículo 6º.- Transcribir la presente Resolución a
+Unión de Cervecerías Peruanas Backus y Johnston S.A.A.
+Regístrese, comuníquese y publíquese.
+
+Carlos Rivero Zevallos
+Superintendente Adjunto
+Superintendencia Adjunta de Supervisión de Conductas de Mercados
+
+29
+
+
