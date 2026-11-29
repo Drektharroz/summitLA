@@ -1,0 +1,34 @@
+{
+ "codigo_y_nombre": {
+  "fechas": [
+   "17/11/2026"
+  ],
+  "empresas": [
+   "SCOTIA SOCIEDAD TITULIZADORA S.A."
+  ],
+  "paginas": 1,
+  "eco_desde": "17/11/2026"
+ },
+ "solo_nombre_todos": {
+  "fechas": [],
+  "empresas": [],
+  "paginas": 1,
+  "eco_desde": "29/11/2026"
+ },
+ "solo_nombre_vacio": {
+  "fechas": [],
+  "empresas": [],
+  "paginas": 1,
+  "eco_desde": "29/11/2026"
+ },
+ "codigo_todos": {
+  "fechas": [
+   "17/11/2026"
+  ],
+  "empresas": [
+   "SCOTIA SOCIEDAD TITULIZADORA S.A."
+  ],
+  "paginas": 1,
+  "eco_desde": "17/11/2026"
+ }
+}
